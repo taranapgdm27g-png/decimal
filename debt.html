@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarana Bansal | Debt markets, retirement funds and research</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tarana Bansal | Debt markets, retirement funds and research">
+<meta property="og:description" content="Live desks for bond pricing, an EBP book, a PF trust against the investment pattern, technical research and valuation, built for Darashaw &amp; Co.'s capital markets roles.">
+<meta property="og:url" content="https://taranapgdm27g-png.github.io/investment-banking/">
+<meta property="og:image" content="https://taranapgdm27g-png.github.io/investment-banking/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://taranapgdm27g-png.github.io/investment-banking/og-card.png">
+<meta name="description" content="Tarana Bansal. Bond pricing, EBP book building, PF trust portfolios, technical research, valuation and portfolio tools, built live in the browser for Darashaw &amp; Co.">
+<meta name="theme-color" content="#F3EDE2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0A1320" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1628'/%3E%3Cpath d='M14 44l12-12 8 8 16-18' fill='none' stroke='%23D4AF6A' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3EDE2;--card:#FBF8F1;--ink:#13213A;--ink2:#3A4458;--muted:#6F6A5F;--line:#E0D6C3;--tint:#ECE3D2;--gold:#9C7430;--gold2:#B8893B;--goldt:rgba(184,137,59,.14);
+  --d0:#EDE4D3;--d1:#FBF8F1;--d2:#F6F0E4;--d3:#E7DCC6;--dl:rgba(19,33,58,.12);--dt:#13213A;--dm:#6F6A5F;--up:#1E7A52;--dn:#B23A48;--blue:#2F5DA8;--violet:#7A5BC7;
+  --navy:#13213A;--navy2:#1B2D4D;--hero-glow:rgba(184,137,59,.22);--grid:rgba(19,33,58,.05);--shadow:0 1px 2px rgba(19,33,58,.05),0 14px 40px rgba(19,33,58,.08);
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1320;--card:#0F1C2E;--ink:#ECE7DB;--ink2:#C9C3B6;--muted:#9A9689;--line:#22324A;--tint:#13243A;--gold:#D4AF6A;--gold2:#D4AF6A;--goldt:rgba(212,175,106,.14);
+  --d0:#07111F;--d1:#0B1A2E;--d2:#10233C;--d3:#16304F;--dl:rgba(255,255,255,.09);--dt:#E7ECF3;--dm:#93A3B8;--up:#34C38F;--dn:#F07167;--blue:#6EA8FE;--violet:#B79CFF;
+  --navy:#060B12;--navy2:#0D1626;--hero-glow:rgba(212,175,106,.16);--grid:rgba(255,255,255,.04);--shadow:0 20px 60px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{
+  --bg:#0A1320;--card:#0F1C2E;--ink:#ECE7DB;--ink2:#C9C3B6;--muted:#9A9689;--line:#22324A;--tint:#13243A;--gold:#D4AF6A;--gold2:#D4AF6A;--goldt:rgba(212,175,106,.14);
+  --d0:#07111F;--d1:#0B1A2E;--d2:#10233C;--d3:#16304F;--dl:rgba(255,255,255,.09);--dt:#E7ECF3;--dm:#93A3B8;--up:#34C38F;--dn:#F07167;--blue:#6EA8FE;--violet:#B79CFF;
+  --navy:#060B12;--navy2:#0D1626;--hero-glow:rgba(212,175,106,.16);--grid:rgba(255,255,255,.04);--shadow:0 20px 60px rgba(0,0,0,.35)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.12;font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.eb{font-size:.8rem;font-weight:700;color:var(--gold);margin:0 0 .55rem;display:flex;align-items:center;gap:10px}
+.eb .no{font-family:var(--serif);font-style:italic;font-weight:600;font-size:1rem}
+.eb .ln{height:1px;width:40px;background:var(--gold);opacity:.6}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:62ch}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.8em 1.25em;border-radius:999px;border:1px solid var(--gold2);background:var(--gold2);color:#13213A;text-decoration:none;font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .15s,filter .2s,background .2s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{background:var(--tint)}
+.btn svg{width:16px;height:16px}
+.dl{display:inline-flex;align-items:center;gap:.45em;padding:.5em .85em;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:.86rem;font-weight:600;background:var(--card);color:var(--ink);cursor:pointer}
+.dl:hover{border-color:var(--gold)}
+.dl small{color:var(--muted);font-weight:500}
+.dl svg{width:14px;height:14px}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;padding-top:env(safe-area-inset-top,0px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.s{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.mark{font-family:var(--serif);font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink);white-space:nowrap}
+.mark i{font-style:normal;color:var(--gold2)}
+.nav ul{list-style:none;margin:0 0 0 auto;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a.nl{display:block;padding:.42em .72em;border-radius:999px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--ink2);white-space:nowrap}
+.nav a.nl:hover,.nav a.nl.on{color:var(--ink);background:var(--tint)}
+.nav .cvb{padding:.5em .95em;font-size:.86rem}
+.tt{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;height:34px;padding:0 12px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;flex:none;font-size:.8rem;font-weight:600}
+.tt svg{width:15px;height:15px}
+@media (max-width:860px){.nav .cvb{display:none}.tt span{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:calc(64px + clamp(56px,8vw,110px)) 0 0;background:var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 70% 30%,#000 25%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 25%,transparent 78%);animation:drift 50s linear infinite}
+@keyframes drift{to{background-position:44px 44px}}
+.hero::after{content:"";position:absolute;width:760px;height:760px;right:-200px;top:-260px;background:radial-gradient(circle,var(--hero-glow),transparent 62%)}
+.hero .wrap{position:relative;z-index:1}
+.hg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,60px);align-items:center}
+@media (max-width:900px){.hg{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(3.2rem,8.4vw,6.4rem);letter-spacing:-.03em;line-height:.95;color:var(--ink)}
+.rot{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3vw,2.3rem);color:var(--gold);height:1.4em;margin:1rem 0 1.2rem;position:relative}
+.rot span{position:absolute;left:0;top:0;opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s;white-space:nowrap}
+.rot span.on{opacity:1;transform:none}
+.hero .sub{max-width:58ch;color:var(--ink2);font-size:1.06rem;margin:0 0 1.8rem}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.live{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:var(--shadow);transition:transform .3s,border-color .3s;min-height:230px;position:relative;overflow:hidden}
+.live::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--gold2),transparent)}
+.live:hover,.live:focus-visible{transform:translateY(-4px);border-color:var(--gold2)}
+.live .lh{font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:8px}
+.live .lh i{width:8px;height:8px;border-radius:50%;background:var(--up);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(52,195,143,.55)}70%{box-shadow:0 0 0 10px rgba(52,195,143,0)}100%{box-shadow:0 0 0 0 rgba(52,195,143,0)}}
+.live .ld{font-weight:700;color:var(--gold);font-size:.9rem;margin-top:6px}
+.live .lv{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3rem);color:var(--ink);font-weight:600;line-height:1.05;font-variant-numeric:tabular-nums}
+.live .ls{color:var(--ink2);font-size:.92rem}
+.live .lb{display:flex;gap:5px;margin-top:8px}
+.live .lb i{flex:1;height:3px;border-radius:2px;background:var(--line)}
+.live .lb i.on{background:var(--gold2)}
+.live .lc{font-size:.84rem;color:var(--ink);font-weight:600;margin-top:auto}
+.fx{animation:fx .5s ease}
+@keyframes fx{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(40px,6vw,70px);border-top:1px solid var(--line)}
+.hstats div{padding:18px 18px 22px}
+.hstats div+div{border-left:1px solid var(--line)}
+.hstats b{display:block;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.3rem);color:var(--ink);font-variant-numeric:tabular-nums}
+.hstats span{font-size:.84rem;color:var(--muted)}
+@media (max-width:760px){.hstats{grid-template-columns:1fr 1fr}.hstats div:nth-child(3){border-left:0}.hstats div:nth-child(n+3){border-top:1px solid var(--line)}}
+.tape{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card);overflow:hidden;white-space:nowrap}
+.tape .run{display:inline-flex;gap:44px;padding:12px 0;animation:tape 52s linear infinite;font-size:.86rem}
+.tape:hover .run{animation-play-state:paused}
+@keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tape .it{display:inline-flex;gap:10px;align-items:baseline;color:var(--ink2)}
+.tape .it b{color:var(--ink);font-weight:700;letter-spacing:.03em}
+.tape .it .u{color:var(--up);font-weight:700}
+.tape .it .d{color:var(--dn);font-weight:700}
+/* studio */
+.studio{background:var(--bg)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.kbd{font-size:.8rem;color:var(--muted)}
+.kbd b{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin:0 2px;color:var(--ink);font-weight:600;background:var(--card)}
+.app{display:grid;grid-template-columns:230px minmax(0,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--d2);box-shadow:var(--shadow);color:var(--dt)}
+.rail{background:var(--d0);border-right:1px solid var(--dl);padding:12px 10px}
+.rail .rg{font-size:.7rem;font-weight:700;color:var(--dm);margin:10px 10px 4px}
+.rail .rg:first-child{margin-top:2px}
+.rail button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;color:var(--dm);padding:.62em .75em;border-radius:10px;cursor:pointer;text-align:left;font-weight:600;font-size:.9rem}
+.rail button i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--dl);font-size:.74rem;color:var(--dt);flex:none}
+.rail button small{display:block;font-weight:500;font-size:.72rem;color:var(--dm)}
+.rail button span{color:var(--dt)}
+.rail button:hover{background:var(--dl)}
+.rail button[aria-selected="true"]{background:var(--d3);box-shadow:inset 3px 0 0 var(--gold2)}
+.rail button[aria-selected="true"] i{background:var(--gold2);color:#13213A}
+@media (max-width:960px){.app{grid-template-columns:1fr}.rail{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--dl)}.rail .rg{display:none}.rail button{width:auto;white-space:nowrap}.rail button small{display:none}}
+.desk{padding:clamp(16px,2.4vw,26px);min-width:0}
+.desk[hidden]{display:none}
+.dh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start;margin-bottom:14px}
+.dh h3{font-size:1.45rem;color:var(--dt)}
+.dh p{margin:.3rem 0 0;color:var(--dm);font-size:.92rem;max-width:72ch}
+.tag{font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--goldt);color:var(--gold);white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--d1);border:1px solid var(--dl);border-radius:12px;padding:11px 13px;min-width:0}
+.kpi span{display:block;font-size:.74rem;color:var(--dm)}
+.kpi b{display:block;font-family:var(--serif);font-size:1.35rem;color:var(--dt);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi small{font-size:.72rem;color:var(--dm)}
+.kpi b.u{color:var(--up)} .kpi b.d{color:var(--dn)} .kpi b.g{color:var(--gold)}
+.dg{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:1100px){.dg{grid-template-columns:1fr}}
+.panel{background:var(--d1);border:1px solid var(--dl);border-radius:12px;padding:12px 14px;min-width:0}
+.panel+.panel{margin-top:12px}
+.pt{font-weight:700;font-size:.9rem;color:var(--dt);margin:0}
+.ps{font-size:.78rem;color:var(--dm);margin:2px 0 8px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.g2>.panel+.panel{margin-top:0}
+@media (max-width:760px){.g2{grid-template-columns:1fr}}
+.ctl{margin:0 0 11px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--dm);margin-bottom:2px}
+.ctl output{color:var(--dt);font-weight:700;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--gold2);margin:0}
+.seg{display:inline-flex;border:1px solid var(--dl);border-radius:999px;overflow:hidden;margin-bottom:10px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;color:var(--dm);padding:.4em .8em;font-weight:600;font-size:.8rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--gold2);color:#13213A}
+.chk{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--dt);margin:5px 0;cursor:pointer}
+.chk input{accent-color:var(--gold2);width:16px;height:16px}
+.tw{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:.82rem;font-variant-numeric:tabular-nums}
+table.t th,table.t td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--dl);white-space:nowrap}
+table.t th:first-child,table.t td:first-child{text-align:left}
+table.t th{font-size:.72rem;color:var(--dm);font-weight:600}
+table.t td{color:var(--dt)}
+table.t tr.tot td{font-weight:700;border-top:1px solid var(--dm)}
+table.t td.hl{outline:2px solid var(--gold2);outline-offset:-2px;font-weight:700}
+table.hm td,table.hm th{padding:5px 5px;font-size:.78rem}
+table.hm td{font-weight:600}
+.chart{width:100%;height:auto;display:block;overflow:visible}
+.chart text{font-family:var(--sans);font-size:11px;fill:var(--dm)}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:.76rem;color:var(--dm);margin-top:6px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.nt{font-size:.76rem;color:var(--dm);margin:.5rem 0 0}
+.bot{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;background:var(--d0);border:1px solid var(--dl);border-radius:8px;padding:10px 12px;max-height:190px;overflow:auto;color:var(--dt);line-height:1.55}
+.bot .ok{color:var(--up)} .bot .w{color:var(--gold)} .bot .x{color:var(--dn)}
+/* work */
+.tombs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tomb{all:unset;cursor:pointer;position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px 22px 20px;text-align:center;display:flex;flex-direction:column;gap:8px;min-height:250px;transition:transform .3s,box-shadow .3s}
+.tomb::before{content:"";position:absolute;inset:7px;border:1px solid var(--gold2);opacity:.45;pointer-events:none;transition:opacity .3s}
+.tomb:hover,.tomb:focus-visible{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tomb:hover::before{opacity:.9}
+.tomb .k{font-size:.72rem;font-weight:700;color:var(--gold)}
+.tomb .n{font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--ink)}
+.tomb .d{font-size:.9rem;color:var(--ink2);line-height:1.45}
+.tomb .v{font-family:var(--serif);font-size:1.15rem;font-weight:600;margin-top:auto;font-variant-numeric:tabular-nums;color:var(--ink)}
+.tomb .f{font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+@media (max-width:900px){.tombs{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.tombs{grid-template-columns:1fr}}
+dialog.dd{border:0;border-radius:12px;padding:0;max-width:min(720px,94vw);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog.dd::backdrop{background:rgba(19,33,58,.55)}
+.dd-in{padding:26px 28px}
+.dd-in .k{font-size:.78rem;font-weight:700;color:var(--gold)}
+.dd-in h3{font-size:1.8rem;margin:.3rem 0 .8rem}
+.dd-in p{color:var(--ink2)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+.facts div{background:var(--tint);border-radius:8px;padding:10px 12px}
+.facts b{display:block;font-family:var(--serif);font-size:1.25rem;font-variant-numeric:tabular-nums}
+.facts span{font-size:.78rem;color:var(--muted)}
+.dd-f{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:14px 28px;background:var(--bg)}
+.dd-f .dls{display:flex;gap:8px;flex-wrap:wrap}
+.x{border:1px solid var(--line);background:transparent;border-radius:8px;padding:.45em .9em;cursor:pointer;font-weight:600;color:var(--ink)}
+/* ledger */
+.ledger{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ledger .row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 120px 110px;gap:12px;align-items:center;padding:12px 18px;border-top:1px solid var(--line)}
+.ledger .row:first-child{border-top:0}
+.ledger .hd{background:var(--tint);font-size:.74rem;font-weight:700;color:var(--muted);padding-top:9px;padding-bottom:9px}
+.ledger b{font-weight:600}
+.ledger small{display:block;color:var(--muted);font-size:.8rem}
+.st{font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap;justify-self:start}
+.st.e{background:rgba(30,122,82,.12);color:var(--up)}
+.st.p{background:var(--goldt);color:var(--gold)}
+.vf{font-size:.82rem;font-weight:600;color:var(--gold);text-decoration:none}
+@media (max-width:720px){.ledger .row{grid-template-columns:1fr auto}.ledger .row>:nth-child(2){grid-column:1/-1;order:3}.ledger .hd{display:none}.ledger .row>:nth-child(4){display:none}}
+.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pipe div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative;overflow:hidden}
+.pipe i{font-style:normal;font-size:.7rem;font-weight:700;color:var(--gold);display:block;margin-bottom:4px}
+.pipe b{display:block;font-size:.95rem;line-height:1.35}
+.pipe span{font-size:.8rem;color:var(--muted)}
+@media (max-width:960px){.pipe{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pipe{grid-template-columns:1fr}}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.note .dt{font-size:.76rem;color:var(--muted)}
+.note h3{font-size:1.1rem;margin:.3rem 0 .4rem}
+.note p{font-size:.9rem;color:var(--ink2);margin:0}
+@media (max-width:900px){.notes{grid-template-columns:1fr}}
+.indw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table.ind{width:100%;border-collapse:collapse;font-size:.88rem;min-width:640px}
+table.ind th,table.ind td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.ind th{font-size:.74rem;color:var(--muted);background:var(--tint)}
+table.ind td:first-child{font-weight:700;white-space:nowrap}
+.note .tk{margin-top:8px;font-size:.86rem;color:var(--ink)}
+.note .tk b{color:var(--gold)}
+.fortag{margin-top:18px;display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold2);padding:10px 14px;border-radius:10px;font-size:.9rem;color:var(--ink2);max-width:640px}
+.fortag[hidden]{display:none}
+.fortag b{color:var(--ink)}
+.fortag a{color:var(--gold);font-weight:700}
+.fortag button{border:1px solid var(--gold2);background:transparent;color:var(--gold);border-radius:999px;padding:.35em .9em;font-weight:700;font-size:.82rem;cursor:pointer}
+.fortag button:hover{background:var(--goldt)}
+/* navy bands */
+.band{background:var(--navy);color:#E9E4D8;--dt:#E7ECF3;--dm:#9FB0C6;--dl:rgba(255,255,255,.1)}
+.band h2{color:#fff}.band .eb{color:#D4AF6A}.band .eb .ln{background:#D4AF6A}.band .lede{color:#B8C4D4}
+.og{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(24px,5vw,56px);align-items:center}
+.orv ul{color:#B8C4D4;padding-left:1.1em;margin:1rem 0 1.4rem}
+.band .btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.qr{display:block;background:#fff;color:#13213A;border-radius:16px;padding:16px;text-decoration:none;box-shadow:0 20px 50px rgba(0,0,0,.45);transition:transform .25s}
+.qr:hover{transform:translateY(-4px) rotate(-.5deg)}
+.qr svg{width:100%;height:auto;display:block}
+.qr b{display:block;margin-top:8px}
+.qr span{display:block;font-size:.8rem;color:#555;line-height:1.4}
+.oshots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.oshots figure{margin:0;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.oshots figcaption{font-size:.8rem;color:#9FB0C6;padding:8px 2px 0}
+@media (max-width:860px){.og{grid-template-columns:1fr}.qr{max-width:260px}.oshots{grid-template-columns:1fr}}
+.exp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,56px)}
+.exp .role{font-family:var(--serif);font-size:1.4rem;font-weight:600}
+.exp .meta{color:var(--muted);font-size:.92rem;margin:.2rem 0 1rem}
+.exp ul{margin:0;padding-left:1.1em;color:var(--ink2)}
+.exp li{margin:.45em 0}
+@media (max-width:860px){.exp{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,.9fr);gap:clamp(22px,4vw,48px);align-items:start}
+.about .pic{width:200px;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--tint);box-shadow:var(--shadow)}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.about p{color:var(--ink2)}
+.creds{list-style:none;margin:0;padding:0}
+.creds li{padding:9px 0;border-top:1px solid var(--line);font-size:.92rem}
+.creds li:first-child{border-top:0}
+.creds small{display:block;color:var(--muted)}
+@media (max-width:960px){.about{grid-template-columns:1fr}.about .pic{width:160px}}
+.contact h2{font-size:clamp(2.2rem,5vw,3.8rem)}
+.ways{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.5rem}
+.ways a{display:inline-flex;align-items:center;padding:.8em 1.2em;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;font-weight:600}
+.ways a:hover{background:rgba(255,255,255,.08)}
+.ways a.p{background:#D4AF6A;border-color:#D4AF6A;color:#13213A}
+footer{background:var(--navy);color:#9FB0C6;font-size:.8rem;border-top:1px solid rgba(255,255,255,.08)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:16px;padding-bottom:22px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140px);background:var(--ink);color:var(--bg);padding:.65em 1.1em;border-radius:999px;font-size:.9rem;z-index:90;transition:transform .3s,visibility .3s;visibility:hidden}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.more{grid-template-columns:minmax(0,1fr)}}
+.mc{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:12px;padding:20px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.mc:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.10)}
+.mc .k{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.mc b{font-family:var(--serif);font-size:1.3rem;line-height:1.2}
+.mc span:not(.k){color:var(--ink2);font-size:.93rem;flex:1}
+.mc i{font-style:normal;font-weight:700;color:var(--gold);font-size:.9rem}
+.regw{margin-top:clamp(28px,4vw,44px)}
+.exp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);margin-top:clamp(28px,4vw,44px)}
+@media (max-width:860px){.exp2{grid-template-columns:minmax(0,1fr)}}
+.ledger .row.gh{display:block;padding:9px 18px;background:var(--tint);font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+@media (max-width:700px){
+ .regw table.ind,table#ind{min-width:0}
+ .regw table.ind thead,table#ind thead{display:none}
+ .regw table.ind,.regw table.ind tbody,.regw table.ind tr,.regw table.ind td,table#ind,table#ind tbody,table#ind tr,table#ind td{display:block;width:100%}
+ .regw table.ind tr,table#ind tr{padding:12px 16px;border-bottom:1px solid var(--line)}
+ .regw table.ind tr:last-child,table#ind tr:last-child{border-bottom:0}
+ .regw table.ind td,table#ind td{padding:2px 0;border:0;white-space:normal}
+ .regw table.ind td:first-child,table#ind td:first-child{font-size:1rem;margin-bottom:4px;white-space:normal}
+ .regw table.ind td::before,table#ind td::before{font-weight:700;color:var(--muted)}
+ .regw table.ind td:nth-child(2)::before{content:"A debt desk asks: "}
+ .regw table.ind td:nth-child(3)::before{content:"What I built: "}
+ .regw table.ind td:nth-child(4)::before{content:"Result: "}
+ table#ind td:nth-child(2)::before{content:"Credit drivers: "}
+ table#ind td:nth-child(3)::before{content:"Priced on: "}
+ table#ind td:nth-child(4)::before{content:"Example: "}
+}
+.sec.tight{padding:clamp(52px,6.5vw,88px) 0;border-top:1px solid var(--line)}
+section[hidden]{display:none!important}
+.fitg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:1100px){.fitg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.fitg{grid-template-columns:minmax(0,1fr)}}
+.fc{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:12px;padding:18px}
+.fc .k{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold)}
+.fc b{font-family:var(--serif);font-size:1.2rem;line-height:1.25;color:var(--ink)}
+.fc span:not(.k){color:var(--ink2);font-size:.9rem;flex:1}
+.fc button,.fc a{all:unset;cursor:pointer;font-weight:700;color:var(--gold);font-size:.88rem;margin-top:4px}
+.fc button:hover,.fc a:hover{text-decoration:underline}
+.fc button:focus-visible,.fc a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:4px}
+a[hidden],button[hidden]{display:none!important}
+.dg>div,.g2>div{min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+.chips button{border:1px solid var(--dl);background:transparent;color:var(--dm);padding:.38em .8em;border-radius:999px;font-weight:600;font-size:.8rem;cursor:pointer}
+.chips button:hover{border-color:var(--gold2);color:var(--dt)}
+.chips button[aria-pressed="true"]{background:var(--gold2);border-color:var(--gold2);color:#13213A}
+</style>
+
+<style>a[href*="Internship_Report"]{display:none!important}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-dl" viewBox="0 0 16 16"><path d="M8 2v8m0 0L4.8 6.8M8 10l3.2-3.2M3 13h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="mark" href="index.html">← Tarana Bansal<i>.</i></a>
+  <ul>
+    <li><a class="nl" href="#about">About</a></li>
+    
+    <li><a class="nl" href="#work">Work</a></li>
+    <li><a class="nl" href="#studio">Markets Studio</a></li>
+    <li><a class="nl" href="#experience">Experience</a></li>
+    <li><a class="nl" href="#credentials">Credentials</a></li>
+    <li><a class="nl" href="#notesWrap">Market notes</a></li>
+    <li><a class="nl" href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn cvb" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
+  <button class="tt" id="tt" aria-label="Switch between light and dark mode"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg><span id="ttL">Dark</span></button>
+</div></header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap"><div class="hg"><div>
+    <p class="eb"><span class="ln"></span>Finance and Analytics, Great Lakes Gurgaon</p>
+    <h1>Tarana Bansal</h1>
+    <div class="rot" id="rot" aria-live="polite"><span class="on">I read credit.</span><span>I price bonds.</span><span>I build portfolios.</span><span>I chart markets.</span></div>
+    <p class="sub">Debt markets, retirement funds, research and portfolios, built as working desks you can use right here: price a bond, run an EBP book, test a PF trust against the 8.25% hurdle and read a chart. Every number moves when you do.</p>
+    <div class="ctas"><a class="btn" href="#studio">Enter the Markets Studio</a><a class="btn ghost" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
+    <div class="fortag" id="forTag" hidden></div></div>
+    <button class="live" id="live" aria-label="Open this desk in the Markets Studio"><span class="lh"><i></i>Live from the Markets Studio</span><span class="ld" id="lvD"></span><b class="lv" id="lvV"></b><span class="ls" id="lvS"></span><span class="lb" id="lvB"></span><span class="lc">Open this desk →</span></button></div>
+    <div class="hstats">
+      <div><b class="cnt" data-to="8" data-f="0">0</b><span>live desks in the Markets Studio</span></div>
+      <div><b class="cnt" data-to="30" data-f="0">0</b><span>hours a month saved by my committed-vs-realised cash framework at Paytm</span></div>
+      <div><b class="cnt" data-to="0.728" data-f="3">0</b><span>Sharpe ratio of our optimised portfolio</span></div>
+      <div><b class="cnt" data-to="395" data-f="0" data-p="₹">₹0</b><span>Dabur target price in my initiation (HOLD)</span></div>
+    </div>
+  </div>
+  <div class="tape" aria-hidden="true"><div class="run" id="tape"></div></div>
+</section>
+
+<section class="sec" id="about" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(48px,6vw,80px) 0"><div class="wrap">
+  <div class="about">
+    <div class="pic"><img src="data:image/webp;base64,UklGRnBHAABXRUJQVlA4IGRHAAAQ1wGdASruAqkDPkkij0YioaEkoRCY2JAJCWlu8ZWZ5XeBh7H+XcznsGkQg53AnROlpPZfxPacf6WObMuJl4PyTh6v1nvs+dX08ynk50/jn2g8U/PZ7l92uANyKfl34Z/df47kH+geod+Uf1L/c/mpxloCPr//0vFj/1PT77O/9L3A/6D/av+F7D+Gb94/73sC/zn/Cf9//De7h/jf+//b+j/64/+H+j+BT+h/3b/w/4vsuejmGgV8OrjON7Ps/xUbrBn9BEq96h+es13AorQzzI1x65I+pfNiIoQaD1sY4ZqrviCEyYqhcEQF63g3ThD1tEy4dD8i8QRgYCzu9qvQ06++/ZvmyS5KUEMUX3WZ9QX5cGbJF62BSXASwJEPx6xwfYEHWl3WItc+dYtBwgh4ktR61mYsNYBFmZcCnbCW+cj0NtkFDZJnLIKjcGbJF8ii9djjyapQRB32wdTUjSgut1acBExYX7WLM5dnwEHy5JvpF75cGabhrvqPPAldkjBdE8TFuplphTQITDQjlvKUUB2zME/zQBQ4k+NfNUywqpPyEhqgR3dadKYpcFoOBgnIJlgK8QIJS/LgzYrTCCKL0ZGaV0B8UOVaCwhAdolTCc88mO4zWSK6OqIBgO8KgGn4eLGaeWLC9ZBJR+PWatZzf55oyuq/5v/ZD2LBiq7CRDxP3ExDpNm3jqoX4XEyGNk3ykBXiBgxksNetO5NHLrbov0TXEiyrq2tVE8sBO20YIP6AjZKCQqtz2ZkGx4zBZY8x7CJYGm26P9NTZhotWh8JJIYA7shDUKf6huS3JPYDOc7OfcaxA20JjrxggIgL1exoR5tSHQy4dk4qFwAWP/ld5Rhu3bi+NmL0CQ8VIJo35bbyzCMTwHDEgDbL5XIE2mwi2bL8X4S1YEiIJhf5sM2S0R6ZxzmY52nzcKfI2pZh1ko/mYBW89GE5DyGtgdDIYxGBW07ziOT1roLz3murl5JnRVM9qz8+W8uCf7DaEZoVdvrAssKNdiYwuzTL7zJzLjnUMan/hdCGlSnq3LYeFsjcupbh1DARCMTBAF7Ps7tiTr9g3HtG40Syo6TkDsOpYdaG701ZQ9dFuDNRzjnFBXC3K5vxklCg1kp1WafCbwgrweSFWrOao7NNYybIY8Gyx5U9UyPyIXFIsLvkP/1XIgtVpc44u/B8848Q2DQkfmQeGAPRhxn3LkR3RDsqcSuLHFWYrtLTT5auzzKYAUNq0AXQysMgq2qpwvAnIEYe2I9mDynFMDEUUweMIssONboXoefLZRem6EyC5G13vYvL0wfp7rPT/VTkDAQN40ULo0YL6w7eYCzXTLgzaY0u7y8BHqkiSResctrMKOXVT2pRLBi+StyitxQSdPqmULKX/VXvRc/vHEMvtjnc+CQW3h9kxDxlcnwIvuhIZTb3Bk0PvEWeHhH41ZxfiebIndW2Ia1mYsL1eIEC+VEMGE1uWmU1/03LcDkX+tsHTcg/GN2X3P628IVQkf0XPqFgvl+r1tdmBFXwFVR72qSYgDPSunzzD2tt5QsgkNqg4vS4sDBYFHysKGyReuybLQJGqntuD+gLG+hJ1H+D3mSKygOQeab7ZZpZCKKgFRm86vJlnFsO9Qz+v508T8bziBf5E8/LhRF8WJNYS+X4B2GwvpJmnoLCResgobTTjfWB7meqYQCnaTy1IjVIB4OqY3khC1ZX3i+yQcdMoPlA1OwynmD51rmb99RSoF/M4+8mjG+gSMbDNEIAX67zWbS6ZnEkHtgyOntwbRVxYhB0Zfl31gheTORLyhhMjHogSApDpPCJDVgEZamcN2t3sj+6deMCATyM9lda5YZImopXAMPVpiwvWQfU5RQffjAE+dKRqBxgB5k4I8Diq7tvWvB7URcNoS1eHBr0S81/jBtNRqU5faSjprhwkeHTucCZ4iE35piSLC9djozHSlg06vZUKKLwEI09joiNxgfJJ/36VDQCKCl/fQuZKj3LiTxiUAGJ21kerX1brypsLDtGlH9VU5weewfEmAjGSm8EVCZcCxodISSInjprbHiNa83YQIgoHqUfeYt96brr7wScNhU32O6T42C/vCmGxAPJgKbfg6EoIZbM209GxD0Lm30pyu+ONLRz30++CNmEKnkhl4oOXnclXwgbSJ1Zw7unUn5h0yMEl/ObTYgFEot+6r1esKN1Xlm4wrf24Mjg0TQ34E2xVOwN68fQc4AU4YUd4oAR5obW3Izikf+wo1m68DlGGlAo6fsuZzLK1PUJQQcHOMrSsrSphfEDl1aNg9VUUshbS14RrGy0+KuDNLpIWLGdSppGYAgYqBgGn8RJfRsp0vO8I0HOmAQKYKghpxsleYnBHpMjXF6ca23Mbjf0SINijH1cChLEs9TE9ZxWE1Fiiaca4U4BQjXYu4m+Db0wEfKv/Oqt+Wv0xHQSYj/JwQ2ohM8SXmfbWt113iu+BdzzVDvBD+G1YLBmk1BbrfrZ5E+FSXlkw52dkFDfgprUPpAyPBve0LjBAYdjQlhg4mGClb1WBvtHz4rlqJTpmgUF50dcZiUgxSv3aa1GeovqGPkCMNpBNWdDodub3uXUvsrRXVrw46FPmTnZecPgJUCd2sU00HqzoC/3yz3aTTLQ9/v6S/0ZFLvymlRvhs/RZMbnBGv/P0RNsM7r/DggKlnTWbtcGYHWjMvaaHR1Gt8JUJPcDDgeAowRlhFNyfvBQH5SKn4mjRKRGl+WEcFV+K3e6ZFCngACN1RLgkNNW+anaPrdFe3pgbAdUlfHILERRXfTjxzstct0teB3icRXcD8DSgCw48AoFasxM1sCMJdrqTavOxu4XU4mRGePohbgehkjyxUkn2kt0o3Wk9L1pEiJJv5f8jsXauCqIYB0oTcLYc5ahwX5GlfGEylHmsSiFbQmq4pL5LE2iKpZ+DrIFJX7cT4PaZzmFlKCnMq6oT9OqdYBrvnbcpNZJzg7CYObm8GsT8qTGOJ2SDsKRW27D0I+s2hShHARIXjK37MduYn1sVp3c0pyzt4UZ/Cv+l0WUrMY1UbPRo6PovdYyaHc29Uso7JYDhczEU2LMCHK7whjT4JaUlbIG5sIfadjKFcGKPG+t8uR3vyvcNnHCLXPRb08pjPGnEyH380IJBa0cqN1jin/8phn6cHKeqrvwIZwT+izZZucX21ej321+A/o3UjjBTgXHETznnz8v2z/ZhVD8qOxiKRh/qZhgNm3b7nmsVZ9pDy5pvHP7WwIdD9omc+bfE1c+i5ijoYhdCjErkNA0v76/CuKFRSM0oM5CNI0fX50T7QJ70DtbG1kRyMwZL9MG6p7rXTFApzN+G/hfyfR18jth8gqqT6dLY/1oO4vVPv83FcRtcPqLsaskIrJ/gz29u8bNEUb3R0wzJgcDfJnHakGwytx9ZSdw6a3Au1qL9mfDNDFsVIuCZPggHTV/pABoOYRY1bAbhYaOe0JiwyNVqvcSz+1nLhoUS/cW+co/A3arunp5nF7ynFQKeghy06iaPqxQIbgBQkSxdP1MNi/EYws3ZxMxE6zEgPKUJPIa1kVisLmnppSMZ0RoEG8PG0yE11DceWAszcCBZ95si4hwtiT+p+wABTDnoGyMLSuJll1QW3PaQfV5V5Zl9bCPSZs4rFLnAeFv9stGrWABTDIuFOu/zR430vpYVxBYll+EJOrirxtZlj5rD1rVOoMGaMDBoujiiOqq96QMQ8RppPrBCv8qTK95Nh8i0c8CPvqwRbPmBG860wqF/ZFOvfz5lLFgfBnZZcvnL28bl/bBwGwbe1x6No7Fii0tNrH5+e6VkV1nHZtsN1uAoTTmE3uDicxfhvYdJbYyxMkeDlB4CpG9PfeiMN3nS5plyGOhWKoV6L/0y1aL5UG9G0rFkxSNwnOL86YlLnXzfXQ9RgrvHhLuvpGAB3JnxfGOZWzl2hIgZoUkeOOiAJ3LYn5kHNEiQ/c2JtzPZkzukUhkxnkyASm/T7/z/YRJP2CXtjBFT9lYUZ9T4OYBmFwzNT8ePJm7cihQTZy3A7WTbQLkIjtP9Et4uuTpHCXGzqp4BLW2hXp4j1mY/xZGYMY4NUEGEnr9WtmkuRR6scX9n0AqZryM+dMggUEnyYua/6fzWTVZkuS2ABUsZUhsNpuysaJnEAQfckfo/LOWRNkL1lgTMF6N1j7Izod/kCdxPE+c9DnjUh1hS5h6jpYEqczB0t8Rhx/9HdWBZ3cSbzuYUdN2iMT5oBns9NneYrU2dysYh3GeUe5Jf25vhwHt/TKGSzoAGl8J1tPAUg2yReu4z2We7jCSwYC1qp2wePAZgFV3dhCeLlY1O+aL7BMTGt1MJiT29kjJgLZlVU9FuN6qsI6dr5wZska1libwWhmOcYO22Jal53VX3FF8vCbI0ICzDTzaDZqGbqZ97DWsYw/BWz2ZaUjRUeVhsssYcfXuPT3Clp/ImZP3urYTw5CGoWmby5cGbev8ZXdvc3p/Hn6lzNWlnBXyhnbzEelpGO+b1Nw+0lhQIB6q4HQ7Bnkg0NX/09wp+D0l9NeF4/STWjpZfxtTkQT/SPoudwp1iA7NGngLCCaUpH8XN9JF8ijPfGdSAnd17y5S6VgZ2IFDh6mkeQbNyBLnjf1xfOKdKE/XCMgEn2dgP9Zq1RycOUfflTry7GV1lGM8DziCpafypvr+ZDbSdAbgySGeMv8VK6echxbNbASM79KM5DeO/cyRET12wMdHWPWCWUV9InXDeAARY1q6TlK1xf89ZN9FnaQd2eZUG0drqRd4D/ICVMwh1/wrFiio9wq4SS3NEI/8AmXsV8TbxvU8cgtlN5fxu4A1tNsgyWnxKGo1MkQQD4CVAYSuD2FIsckXsTBHipppEeYcASftPg4Qp4xQxQWcwg5q0++LdnlhjZlXAEhsjCCJoY2SIHfLKBeTwDahx2ZtydlQlpMnvAfv7YBfOEKiRAalxdMl2L1207m936DmdqNhmcIMGKdjo0wb0OjZagYI9iux9A8Xqc7PKDMimIxUAaX1yAtLdBdeV3JKveBYuFr5BvYVbpl2xuAAA/ugZOtMuRpKxXtIQNLl9JhoX6xh9yJDQFaMFn7NAQGvhJOl2AdRhxpRISLbMRMnjinOyIju9M3V0txq8gUcI0zDoxCAb632h7ChK8tXZ8NBt8rffQKk//mH6mP42IV3pVZpw4MiAk5wsaZt862grj+46BtODukyxkXZNAvhvztRFBBbKXXT5iqLRdG2nCT0mVEWsvOkyrzRRu5vQIKRLZ6t3zLp8hk/keM4K4zhm9qBLJiRkRgu+ClC6Znnwn6vj+m0cqwVGvI3eZ2R1TQiU+/r4ArgyvA1/demby9EGHUa+4pRhdtzgP2jHzTfkwb1a83LwO+AAKegpWwinqBQ9SQFQhtv7cF6dCxWKscJlrn4HJCDC1gAA8eFDnBZ82KbBCyVibOeIc4ptwN99BLKTlGzbfiCaC4K2HYMfudn0LyNcHmwG10M2a7gxTzHeqYppJpfug39yYO+c70BgJMhBcY4R6L/I/Hobv/vL312WYPax+DO+y2JVvgcvGAr1wP2npjb5SLRZq5Z378W6dAzo7MQqMPQdaOGuLKKomLrrqdaRwpdM94X81Z44keD3QhSjQW5ESa6CvFWsYkgr0rC8Ekooksic5GMHActKicZcgzwLUyYswxojC5EYGDMEQtwjBNvHxsxhPSDiF20aX796leS0uFyOMtgtm6dC4zvqwMqtTIWTuZ6DILqlU4Nnq9pT2olXeRh5Z/NsCwl/E1HoXOQXuudGCiC/rYlCHkdxzhQ7jC2n+pPQU5rT2SIUum4lleokKguwBXrDsNYE4AN1tXqWt0WL7ApP0EHO57AgNatW1OVL/QBXnr/BVAdHuC4G8F0tmYYPtK12uDpAXJWfFqy/gY3qlqnf1t4aUYZDbe3weZbBJldmVV5lgU5p0M7xmYzCXoaM8KTHesPB0FAZPdDf+xNOwwYzn+3hG7gW53VStPvrJ9YbvePPLyIAP8ESy15+FehLZgznPInRjvvjR3UEv7jhDqwjZOzk682hzmE6txTeNu2NObBcJKRSBK4pWhlNA48RxAfDm4b2MNXHaRT3/dYS7SlT1PDg+9Xt8cKKYxVwuIsb9Q+DmClSv6V67cqog/eKc7etZlym3bMVrWHcr2xgcAIO4xj98eMCTKcJ/ECzbePte1b4jutfEzA1IM3t49cBJ7VEU96gdnYEnSkR4T0vp2505iQlABhHcJBRIEyJwmeWV4FpbeM182AXG2V4mbyHvwKK6o0kqKCdxfQPIw4ITlgoCvoEYcYujjyaxeI502qD/wf9eqRcH8YiqwV2V+UkmBXO9ozjZ9QGKG6uMrg9LcnbJyDxLlVAfjvx8amaG9xEa24p2c/YYHOoVu/Xq5IDiPs45KhhuD0ewJOdoe3+X8qsyjps0XGnHSW0XkfjZziOVveazEHfWkjjbCGYSyfNG5ElQDGxCePSeRznIv0P0OaZ7pczS4/lBKAkWq7vmAW+zCYvJcFhrDzghkDDu5sqJ5f2C5eK6IqTNi26B9Z4iXbG8lw35b1gwCzfGZQWu71zebHbajAmWF9yJUUXiO5AElAeGFlCdpkuFAZrcaPj+AgvppBiqZWZPgkDR1O3iDycFXJ99+OsuJ99dSuzrMrqNSC/lIlActHYQhQLldJ0Lcc9Jn//aHBLTNWlFWmTP2GCkyweewJpbaOc8eFJSDz/jYM0ZvRWx/IWgkQKoCXY54hf9tQgpKvkf1LNJLZWcq3ZRUHi6QzuWozg1YHUabNvpDloVeobk62ErSXltEAR/c+ZPqnxsQn1zFYB3r+0jtzD0Wju37cNAHCeMhvxHu8Y/U3byUmGNi5E1iwBoyCp8CgmFFOtL48XTbVBMZB/7CEb9YavRLKXUvOgMjdNqGu6mlOvOz4HT52LhEQisYZ3Wzmt5fnshwbp+6gXDYfbAmjbxWPzFVQFCGJ+ReMnJiwsNI16vP9relX/Joi0Sl8+8cR97F1qd4byNZDT91dM0RuqQOBVsJz2CKZMvA8uvYf/Eal2thW28WmeQ6Y0dRnEJnxeo6aZzChm3TBOuY2IvRh7LLTg8s63nNCllE0KDS7QaC8jfF91wvZRn5ZCes681I/oaon+/QF28qEbUVqQ7w5S4T5KLrHHWq6AqIY11gwHsfyFNC4I3BWSVxz3Xqu+pVSMPlkt0PItdVMdnj3JTHmAeKb8HOevmOxkyaVO1jIrHjA+F/EYMsB8ToM2PHnZGQW5JbTASd7pxbgw5qAsXbtMoZXfFCUiwope17VvzcItuzt4dfy9AjcJ3qpfe3brLri+i9sENigRMYbFm+18FEBFD/MxknP+vaA/ZmfQDLxGhuJ6Q044+r2F6ptlzsdcEglWlYcN0wQFKsf4scRTchy8e0NGq0H1rPDukcUNyqzo+dMaVse1X2u0XBnXuYR0hMD11UB1S+WR26tPySbGmnxbV8IfeUbohoG56xv3XcOCl6xgpRuqv7ulQ8YQQ6KcLI2wQPXmmBniKVBSMJ+3mq8fsSx2XCMMeD/NEfvwYIcm4I0vAu8DyW6shhDdsuqeXuor0j+wlvRzjcivIrP1VmutIa1vmr+0pCIWJgBLgEOdkO7QGf2/1J+jqltmM0fYt5UJ71EXZp6S+j2OEdssVoua+mghHLF6Iu1MAEcGxC1dVs91cSqUf4WA5kmLIKCqq5Z69myf4zX8F/Hd8O/QIiCI46sZxTMxY8zbiUz2qkDCw3cHyJfaTrydDMZ6l9XpeKfse/zspmYnWc6SfJGsu5hc1mT605JO+MlZNfVd55ZXcimm16roDbSpuRaSoU/E7BZzDCw4s9ZZNh6m3EvEWu50ZD1CB1jROg4FRwosC2Zvs8ri552GUJXozvbizD+KgVFm2iXkax6CATLasceFn0FhTRCfynjvgRNrK7O4LtdbKiUY3N5ReH/YFNvoxL7tPIQ6Nb4yaL6rt58xAwbJ+RRBy7KGKvD9XrLxob0T7Osu2+YMSV18pKU7JC4fW9kWc5YipwjwnaTvyC3cnTO+s7d295FP/6yOyEqBk+JHFiNsy0SJeo5ot1mdZwbShIH7h3jeH3q1MYS1kSVZc8g6bYNyvnZihYtnR5gATSFywVnFtraDhlKU5nZy7x/U0n/OdmHz59yXUwiay0E1vh5V/ogjbeR3VnO74HwwVMI0878I8fVNDugfYReCcXCiwdu1le38OXbmb2ASL6P45JJESX+Oy5y3vVqmVrU7ac2Jr6eQrd64/ZMO6enIsHFA63yc8ojg6nW7SmvJrcncfLnp6v9DUCbDvmZVu5TE2U8ytMPuNcz+pQbSXizrh+rT/OWVRJJJ28ybdFt2mLkYc4ProwhR1MjPNKlXSxMzkI1oOqagm8aOOYpRYDoBYuF0qMWZOu1KX/Vp1nnloRzIHeAgVrzMnVpi8sDub2DllooCY0MZieBVXcvTW+xzI3rvUMTUGAlcV6nCOykI6K6hUPfgXDmzU8cFohdAwk4kl8Da6j2IonGHTLi2mxhRR9zPehLFGC8grYYa1xL80r17r/8lzp96O7qZ42/aThdYqO2p/J92jBFcz8PWK7qUCtKnT0BnvJ2k/iPBtB44xZSQrrDTZfY/0pg0rJRw8KekSE3c4C3jP9sUMxCF5119xeXGoNK4uExJikW6WXQavJGuf6boVBYRtu3FyL866yE9V4rSjC+/BxacnYkv6UoEoWtcRzgmx9FsvgsD9sPEkui2S9TUo7+2Rv94xyLIlkk9CtwdtCG+bOslVw/kvaxqFVXIKKC9qEvtQfbdyzx4j22Uwj+ibKSE0GjvACd+YgLtQEODFKuK4K2eflwx3v1DwkV2j8ipLC78cTjyxyhzes0NVitP/sMZOxHWcIFv8J31zbC5QYEI+04xL1Qp+mNJWvc9/4rmTgGJlX/NBa5b3NRX3JMiR4zzb8SPV+n7+LLVcYh5JoxXzBbMCdWzwNrMuPymlX/O781NN2jCFiiisz/QUgBK6UII8ZzkdmsYinhcpw/i5TtagidsRkiCaiCsxdod5IJ6mpkTX1Gcpp1pBF5kI3fUUWmVwq3RyE19ea127zwrwoPt+FOvx3NPDU5Fon9ttKt3ZQWqHE8w4ljUkN4PgmF0WThm/Ox7vs917XBjs9mQVJJuutVDLYN/vO5IJkN4a3FOtYiDRARbceaOdtXgq2prtkulj3shKCKDrWslURyCCE6qjvPBrcXIb1hvniC9Ks1tEZwOxfQgZRzsEf1FAClMycLlvgERGWTePWm97WJryTfq9+nBxitg+Dzb7/EsIKZ79qrGJt7hCIbdT64ZnkWzYLbRAAOL76vy0udHIDT7VaRmMgzhntS+NR8ecJUwGRjPp0RdV2qYzSR2yQQNIAOBbdrUrYLNsDLlo3lbXUiCeRolDFzivHD/pJjpUgWNb3QjuZC6xPyUhY5wFaG4MtwZ9SvvptvZHqXpd4/nzeETfiUQWE8DXtIAoCxbBYskg7sZxGTdpyvPl2riNAR+uT1eAp+zCOvndKh9bMRaSuVE9OKyrNf7DqDrp64v2MP9MhuDT9nc7ReN9pUtF+8UPmaEQ1K4eqrrd7Ne2kek/TedcTfDNdxtqWx1ylIVbigASEFKKExSHxH5+9dunZtopA3a6npMZSuulecJ9pgQwuSz+xWpLFCQ6QBXDL9e88YRCZq0N01PH8ObnUlPue1p1kuSDRNNlgTRhw2TTN/Kla1dzVuwDzOlLhR9wbBPhfsWjYX2hypU4FRKoa2Nnr024HCpKeGQZvajXpzi15romNqfzoYkUdXFaiwRJPl/O9CgUzNxELkSbaMfkif+ITVaiGwkqryEtjKiEZR4a/Sja7yNsBXo+Ez50sTk+4wWCfwdXo8iGaHRKgBfn5BCx3SehXm8PLRkMIaDrlc8jR62giJckuXfh3QdQSMDYzcOxs+3WWFWPBvvx+LDA8DcXRrLDgiFZIX8QWoA85/eEbKoqjSL5Z2B5Fa6398ILVmfWXvAd5AW83TwkVX33yTcvn7DdNeFA8p/VYPPjSIT7WdbAxcdIrW4Ha42gwLhNr4tmkW9/jcASwCX+up0Z0ZVfDFUqpVlDUFTF9O4LbM9GBZtJhV2/aCRNRpz39w/FBsIg+BUAHPUh/JuhLB8Bv8o4/l68r9dQbqcxkt5AwioUmd/c25C/cuye5cpKoowEdazgYOrUk3jzp50+pivxyu8w7KxuUl5aDQse6nTsHOcVM86pndsSUMsSiSesDaOfzAFBU1zlrlVsUhVq4quri49OGQJrIrnFLjK0wsLw/aeUVq9a/gJaMeYg7ATE38hSNa0AIh4vNMi7ZbSypQFjhAVauWnzNhh1yW/TI2dip+NESP7T6SQwfOQGQXkGrSJX7QkKe0QdXDFafKtiN2zcww88APZ2vODk9zMGnJm2kZFJoiwEVXs94IMeLVzI6jF47oiB1MCUygpRRPXB3Ylq3JhpCdVilwA/ef6/33zvAOQmPhXUuv28Okq+VevMOKVAH/jq4lkI5eQblGF3NsnktRUOHUzqPKbBYlaKi4zfYZw4GUXUjwTjATAWA98tiWFLmUvKMNUgaVO2AUPilWx/N5V1ajCeChhHjdPiMCA1zPRg+9Xzd7G+d5acjB6fbqRdXz51/TCBCM0iN4Yak52b5XbGoj+Dnd8caycKKVk7lt6GI2eowKYeD549CKH8RoKuE7pMpRgvaCJyLCy64P1NToV0RszQOOsYdHTbR5ItmXEQg9hs+11m25IyOWvytOv1NymNWq200yj3pH7g/cJG0f9bK14CdYjPKQBD/X1oTHjfP/EG+JQURkucWjm+1WmX67ki7DF5TkI5VBBtBgIxMD9AMJg7GX3azo4KYll6cDikEoGDJ3O5anxBa6lDI7MISU2why9n/ghxwzA6d4MTsTPLg3AN2P4EGJJ21tolP12x5Vpq6VzcwgXqWeGZYAQfFo6H2uQKSG0BBIu301Ydqd4CNfyKR2Y4qgCSeBjjDxXm50D0qgkGFtIF26aMcdHwnkPAPR5WP740o2uLjMirgvDoslaiTyAkCIASXMJvBQykRwxEakV8u3DkV6KMvs+Mdf3mxRdKDLBMZo34W1FBUwds0zFW68gQx2u+QdidCAgmCKE5LE4AdK4+WRvzhtD9fd8cmwiCyIhUJgdfd/TcKWts7mkK90G7iQ6sxKerFPQ2Mr9EUKlun+SaaQfJNkB1KHAcTyw+b7oNwm45DBPh3V9tAsCnLEMnPlpGWMKZtadBeOyNhzcqEsYIHhsxQobUfwOUZ/YOLgZgcSWu6J+pqL0vrK/F6rIgivO8tROTDbDuaCO0l65SMlajXntHg7TDPyVQX2PXufwnS199JUdUCqgDDM64+i8tJxhJO6MnN9oa4IFl+1lOzEeDkNgrHMQBf0dvUWTqIo+RJk4lOgU6ppfuWJHznYJD+nkp6lxP0rp+u+AkqbC9LUjaWbUJWLFdjnOrMu8EA6llIEYnkfFFzOM8jNcMK4LR1zVCxAkTSPXhGAK0NJ6Y8VVoyHJG88G4KIr5TLIZm4uPREbJhzMRWbfiQvlD+bklMYgSU4I61slUhlp9JS/mZlboCeDfrgg1ThZ9+7/Xog6WxgI7R3v9vYRlsly6gBEvSeyfIqjSgPzsP+IwM6dAkHC2m75o2OE354EV8gRQjrsAg2NprIsJ5WBBeddh4Mh6WNIJICwmOXMV1StZ6naNCJlaXopkl61iq91rLhB++MGP2ABrBUDhRm+sQEYuSFpYQt9PlLq7wNtFxD7kIaGbdpY0pHQSfv9swuyRgNnYTz/DX0JuEw2zMaJ9GsFVnWzbgoy7HGQ3pIq+rogWIYF6KqsOq4AFrHx+tdck9gVbYUUKidTxG6uIJUgs08wXI2qGnys4jafknLyYMqUuD+lKtCNlE5K4i5C1+1iaqj8TrBFaxErVxoFsxk/2LKoNCUzmMbicjVTaXalVais+U815bCcmARHTTCtIv0/tYFkAdLUePgP4Us2gkuGClLMTPN+Hv8V/I14PVR1KgGAG4zeqovQkvIlVxljil5wyRbza8l4nzRG/loviDrET9yg5fMtc4OBJjAqf6n0Qjh6Awd5O/LKeWCEn6dE2XjHkDkovXrOTV0euAwElR77hkYNHix7fyBLdReKHq1dx9IYWRo/KK3AXQr/Ywkr2gG8KM2a2SqNeByCuoBazWhM1o1woz4QJtcqitizSJQrQnF6KpPe5FSI7E19TJM4ZOoLPUeVydhy/XI0MAAl6pytPrTtF8I2AAkPbnvyA60T32wim8GHk8o+woXCUpYPcXqAyrYf5/D5rHAH2x5o2toQ+jqt+V07R7YrTxjfEZzIWqL1B9GPEySWPK5rYf9AzwTsu3zfRjhtEfD7ci9bTVf5VMw4mdc2UHSaYRr+6lFE3h6andJJ/YRyYwwdlJPiu6mNZTpMuVKwk3wkKng7LP3T006ZeKxgh1a/yT8BYZb590jFQyjy5fVDD8Ku1h5UjsPz9SSLtGijIod+Aj4jMpRQfX4gNnS39d1aSoFOajCGF3h/mtk0wR5Ndop+2h1w+oQteg5J9WCEZ04KBE0IMpa+w508uGzt+3GtVVt6bx4RILOwfZWufVs1jtQInHC4IrgFECFHjVpzV0fXjTJEOdN2h3PxPKgOe2OrXffUy7YfD2A+2iWFvIeLSD3TFDGlTaJJzgZFhj5b0vXJIDGIPS+PKM8dHMWXS0t1zLRPavEhkfqgS0QOtj3lde2rnF+DmrGTJypkYBdH42/BAJ3CNrxAhvYYS9cZJd1mUYN1qwuCg7OZaMnZor0hYRqlWbaU6f2Z05/XSOVpnutLGdmHXV5srhUZCVHtuSie7KKAaeQLnd1YT/ay99dvYCyiXfN2RNAIIbA3NON5nUgGgksILw8ikeiODe9C5c1mMyRPxHpthQkyWaSeFRrS/LGbhBcyTfF0ndnCA+pxOus7Vsg6zl48C6SoJU4D558y1nDxLZmqBMQDZ8LuMH6MVYXg/nxgVgyj5hK075N4RwUu+mZ5Qkf5O6pGZwJ9KvwkzvP0PweuVlp9ZZyB3oqbQkBVwSpw1cdPeS2ttq2ajz8zT9l+mxBTGPDtGon6Z0LtKwr+suGaUe6FvE2lGQY0DtEQN1GHwkVU/RdaXb71iL8PDg22YsOevM3iV3D6cs7pyGA5JV5PUPOR0B/MxelPSJJ8ziuU0y4Eh0bDe4NvjsV0fUsxyqEsAe3WIoQEMB9b6RZHj0wZYmBYL78Zsr9kclMal/4MHiUusCSxR3pPjTJtCwh1EttSE4xDkYwi2gHhc3IrO9FS/7M7JbSM1XeCpMDU2YpRLmH/gAnh8doA2t6+8uhs37jVzmQ4VbAHDdhob9gBKxCg2aQLrjgCXhocsn8lq77BdVxH3p3YMnYiup31bTC6Ov2G0KMyp9sp0Kp7qVRJWej/+trNZivK9qRKr/Yi0ieBfctsobgOVIpQhVJRKg/sMaAAx8jmpaIddGLZX9w+RqevlOYBP2Rkfd3jeu6If3+EXXxUWn8W4p2Qpci3AxKu1cxwAmwgebW+b5EVQGPVYx+cAZcX2PQdgKS2VNMnmaHbCAJCmBJXqm/+CRjfgEm9PCVJX9dDx+2V9E1KDw8p0zsx4rQogN1OHJUK6mmaVffyEMDbhlcuEJqQCfTybgkaq//7oeCnmaT7SxLd4VOeenR/WlAlyZBVjcl7PHAsD1g/H/XxJ4U4up6L3MVSMqFGHwX6G3JtkibsKOyRoGyYfpP33pN8OztT/qP/ZqI5HhfzGrKxsZiBVnqfe9riowWXHSDhVux9bW6F8/eCEi3GaPOtQudIdA2Rutz3fxvzl98LKtH65Faz9OSnKWgc5hxs5no0sUNnCbCCHJm5RupSBlrWsDweL3ARMdPQmy+3Nr4uLauJuQH/5j9o9Bewt4BXvQYulFgfE6/4USeg39hxX01U2gV78g9imhsKsitPhGCqLU7QC8FhTtU+MhcQtGPRkGWG9GEzeRIw0tO5r5gmqVpauUjhnH0r4mgydtgku0wL8dW94gXMjo2p2n5N/5GXd/Kp7IeX6Y198pK0fRkAHlC2/tcJ2xiOFeCjCaYHi6SvOZpY/G0zo8cTZkuugjSLFeAsmcOYiT00tdQeFkRAtM76Fe7u/PTWEK3riHLlOKKfxydrDfYTe/Z6T2BOfnNxX9LtHrnHpipTLNpneA5xoDHiJ7XiBm33wC1jysyF8o1zfIoBOzuTqWoBtiWcQYQr4E0uiyWardRiHji6C3553xzUfIAf8+7m9m3eD7K8ny35JY0gAGuqLBxhB1Fvboe2TFeBh4SLbNvjCI4SgPUjnHTxQVESpR/x6KAwULMn/py2PY6kq2xLWM2rzUylY4jFvIX3tGSlnKp8FyRS3OFi+qPioK5vhGAv/pEER1WgEQt0f6AU0HBSRlHNxlCzlF4OKNYEeSu6v7LBjaHjwuDCJT+2CnmdBeL3ifauYWc1uaOmvpXmSSryJrdnNN8WrBPo7KyCzUz20Y/dgr50D36hsbQKPIJBp1XKQ0TopMcgwCiIYKoAqqXPTVpa/h3uXjVEKqwU2d5MNa3y7TDPQnQ1eXUTCH89C8eVVu9pFU43JbXjHkiZnXB70FwwoUyP2W2KfBV7c8NtadLlJtb3fogfhanyOT+P3VgCizadzqs6kuK6CASTUWoEyvk1vYbaLX9ru8UjrULeJhWRFbfi9IkVB0Nb41Q0wyin4GwHxMfvmXSccPM3VyujVEtnftaKZMZKEk0oq3OMngTYrQ1hmi+2GYv5DVJpo6sEPzFACefL07YXoDkU/9iim5NSvba4fMA1JiKL5Y5PRXYBTAqWmmFXb1mFJYzeogpSkAZ7IqE2q/4rK1W09L+zqnSAlK//5nkKjXSvTn+L1Ru8Yk6GyscarwimY6VgpXGodk71qmuTcaJT6AjWZLL1z6gj/hifeHcNmfJyrcljfvG64dDCvL/7HFxFstL492+FArymzj0aRW0HcUQV+ib1yeSSGDkBd/nkHvWFSxXVL/D5OXH3B0Ei6lerYUUlkjnV47YRB+cXK1dXwaRh9cW2OG/XMnlzZy5B9QyEC4qmSiSX3spOaLJ9nbAl3MamEvwtjKrN+Mrkqy9YrYtWUiPdpZobdTLRS3myx0ZCdWKRCdzh5MQNy7o258vRFDBSt+Z3HkD4DOHfpVodmnn2P5SNpIKRA5s3Us+kCgrjc2nSGcIIERRCteHyq4yEnA0OLH4YSICM7agrpTgi0FA+36JikEgcf9s8c39h/Do8eB1FNFMCGHgswDXnzvWgrVIGC/fkaNl12fRistJVH6zYWoSrLf51Jhal717GCjvjc5bIiPIVLOEX7l/lUVihv/fEMXJz1MivFNbFpTZgeqmj6tLwgFCKi/SZjTCHb/ULD/qkI6uIvizgFPELdKzi51o5IHKToVOW+9LNdskHofrCGxni5nEQyfNPXGptUQ8CrBbj0CJ0LDqWjn0Xbz/7u/mYePCUnU7moQ199W5C0NAOxPYM1qdDvDn5mAzgzUHi9SeGbEkqi9eRavvN07Yvb/RiHcRxatBVvrKXIAbzS78oJZMglyWe8KcqqCPAUZrSf7krngD4V21+IsrTo6abfcFVnF7/tLSxzETBEK49Mxnceg39it2fH/4kAFXwgogs43G+vtJI1/2nio1JZFQeViuXYBV6IecmbrsveA8tJgI5IS1/LY6hPSexTrDMyvW1KxhPeSBf4izdJwxnQ2WTvVCwdPiPAo2OxhN1uMZumTi8Y5Sh4rbui0CcNXjGxNmSupUqGejwGr8I+PNzeHFZbmxx8Z3kkZlItHem1Hny2g5jWqTc28vb2WqinJLyD9k09Rymb/r9Dxf/R7GsEzRknED5+gdkiZZ16HgKV9K0JrtY5NpwajkTx7CvepJPrRa6pxl2w8mHGyWS2ODLOMwFJhgNbIsR+WiDyvcTHNLm/EiKZSg+W/7gyE1UQHoSpPbxk4b9+kzD8atFxpbu4YIVcyZSxLM70QZcIC2pCHeq/t2q2qCfzJORdYj0DiPJT8G/jO3f6m1zeLi7sCwARuxTkdYIhw3Zb1o4nj9wWIWRa4g+P9UofePxB+t8I87CIKGEmg6DrO2sSJfsDH3EUgo4pn3lub0tqhKIf82p7ryfTunYFBFV8OHuJP8Gmd/LlE5rRwfzmLLbdcHyUwQw4zVi8Tx4R2DN1TZiByK6oIInnoah0nBULkLlf6D3lp+VuaK+bnF40baiOx2Eticf7XtJEqmoSS09yYUQGsRNjCj4yUVBi5p30jWhmQ+rA3tJ7eAV0lacl0dwzQLUb8NOExiDg971FsHXtZ65tWhmM2Y8v1SWNML1BvrnkPhAhq5CNa6iGU3yLZJRcMrHTL855yO2VLkNZNkaE1bkPYFr8Q19MvPnP0ISpHiWab1QY1TNPz/QpaZukjP91qKXoBOFmBa/E5FMlpNfSp3NlurgpSiZksBqz5pU+IVf2wsuo+3EqVQ6orFbFYxQZFIDKMRDQv4zu9KNsKEdy6m9+06IAMILlaxOHEH+7kfxzo4JXfYgEEnCPi+44P9vZe+PsbI7J5+QFOe+kwIfhroDWwhJj8UP5SKIkbqLT5bakKkrBNGBAbjixAfk1vFVa2myUt1UMtiug+d9d28TDx/lmXd+mEyI98I8Uf5vdQ91YWn+ijGx+/mnUE+ssXzRomwgwuJSy9uTr8v7cY7d+f9pnb9UHoXhxPqNnHbCHrivSd5Hxh2jdVIAdO6FdL20BphSE/jqLgwvv5qsaMg14NPVmeC0J3r4JcqsD+P3cpomBK5GN5dIx/cpbkuP/VcOOLR5g36wY7emBYWl9bPXKUmSkbKeKtGMHfpdT6c1tnOXJ5jw/fZ967asywSpkB/N2JPZBql2CJfDrNuoIXScKIR5EcmU8myxWs2UwNB47p+uB5SM5fHCAd0+4znL9I+sFcKAVq+GNDDWNtLB3m3+wndd7j64IDCGwC/25JrMgtwIz0QfkFCGcygxkYnXkiTDdolUH8RUlaeLsgRvd4GrXt4LoSKvvXoKThLmxl568XYAnxZpACb0zXxTO2YNsQAv4ZgOYyAYF0CToMo5MPtwzylTy5L3Zd3Z0+o0IRiJqRQKMkDaUZtYVRfPk8HqDMKOCrgokgiBeB3E/rvOeUdrs1aS8Lm7JRRMczUp7qaxTeiMTgF7DkKlwI14wY9IRxydeo7ednT8wQP9jF2fb/kZ0Ml889M84/PdVKZv2Xk5Wl+QVnxa/1kGirztNNzeRd4PkxrK4LcWyoW/kHaFKKSE3USZzbFBqSvWbzi/TNh0KScyO+bqSbuAVlBs4l/C6nYXNkR62tDOD0qIKw2NVFUfsdW7KavaOTVNeMQuW65Td3xHmcOiP4f/wFAqVRNyG4gDrLBoeFGWTMzbudj/flwm3DZrqx+vwSVbQbz4irg7VaPtMK1OuLSVdzJT0J2wJbqf62bdAbGeoqOaU4kAHRr/2vOylRjBFL8+S7vtapOBAA8sSqguR9w9mN94XMYtDgxc6yOY/QtwBi8ff9YBTsCorzGX8DO5/wSNCO7gJWdKCunp5mpU89L6H+XWTuAiOzixRjAHDQ41GBfvvuIdSWzZmU+ZSYPfcxYi4BJZba0ebMh97zUiBHGCQuofUEbuhnXBP0p0iEbT/DILz26+CEqqH3uByHmZYHmVYkgb9jcd0YC2Qm3xyFQ9/YZ5rUODwNCviqQdWnvcF8Txk5BGuefmKIq50efm1tWofW6JXavl4QTYDNTIHGS4GWByMS/aIP3LGfWk+o+rp5wQdYDFfhJP8N65x72m0YiCwszUH+Gwd/8wjbkPBRacqkwvCRZ9X5U4QCb8zsLAewIEuf9rX3x7FUsf6Rn5yo0ccie24REx+wtOdXnj23rzUkNsGFFtSVxOf8doM3/H3wdmKuVkXx+Bt6qABZ6jFDup6YcO5+qk4+w1lWGpAHbAkH/U+x3+UkZZFR6nX+kbG3VEVebPpEY6Hf3jMphPsNgLn+ikxiEDlXWubONCvw7tIw/eh15UX/5GT+dhysxYoterbuhYyb7lem9cfAe6YveMVY80qDRNuQtKGpY8T684jYs+oPqtEuBxW+2E2F70ZIehV4CMZknK4Ub7/SBLdgKefzv5eUpO7k5JX4/ypvQtZAF6E9K0OCta42LURZCobTIqbeEyfdgcm0FN85rPs6oQox11Nc7dyzuBLqjM3mwLsGVNy/mJfAjmbbCzFvTlMLtz9Utv9KpRrOjnjhgZo6/Ajv3qVNLEw+ScyJgxhxy5M/a5qqWUTvD73QOXZd9UFM+YkVfIM3PD/0q0gPxmNKVsn1uu6IZGUPtFAJPN7ZDxBZc3/sEPHcs2J3tSff1mlhDcFF77Bcp9ZX/LKpRxXeeYyTC10/6sWwRHrE8Ei2kRW3Sxam0Njk6kGJ7txA2BYzq1DaFMHY50sm+Bl8MGDtu/ffu4tbHibK/K38Yh/yc/QlyHjDsmlmSvfCXDVl+cbCbi4WhovQqkh0cXVmNh75GUZKugOecYNnShZ6PbKne/KgTsr0LEOvBdRqSsvP1s7B897J4hk/bwZprugzemKB0XS8b/n6OnUVldE3hjCfDDucSJQYKr/h807TEwnak1pPodkwLcoZ+EvphkD1FcI4wIeQ2NelzvTLSbqThqH/ziIXEiN9iBUcwwLVEB4BQ8wizA7NVY5INaq3RF9OzaBNm+dfryVJYgeNAEw2E6Auux4CpNqEeZhjX9nqhCKJ3b0SeYKOiDbV3PFaELifUAR+A2gZi2fbGQxuP6AhA7ybRZMDl+v0vhg/7BXBYx2bZJdxEIrMepif1aY2C7PeiGhJu2mHn21mVf/QcEeIllThZViyaBPL4QYxqgumfKmUP87WsomSrUY+bjNZZhv2gslnd++oyyRDsmnuYtepb8jT04MgQrtv3di2rzEWfhKAtu8p2+7VHx8EBBSQUEDSqi6Pb52qrZmqNpX+22ab6K6ZsnfclgT1vDYyZXa4B0evLPjSmoreQb/qCOa54GMXsTbFG2CDhezrpL+fiHv1ejCpZrDGT5u7sShhdNvoxuTSbhOeOrBVtJnWGjwo6nUSUUbazfz9BJvIyKI9geXcGzuSdiQbNBB8Uhr6CgNaYpjUwJWDB+rQbrAmWw5s6Fzie1Tx1CuxYBkNY//GWTZvEgseX56c7FE5dVlfIR8JnHnFEkIR8Oy1RejSWaeSrtISW+UUej8NWzgT9pZ8mKVTde0yNypITPQGcMPmEFrDJ2ZblHgqQ66sQ1cW47+44fedGGAQ2CTeQ7vO2Dw0efBIEM0IsehpcCZjMQO43zeNspY6VXxSIC43+FIacXcicCNulUI6SjW+b40uyODkVIuptp/TTtBnoBx/Z77PQNYPjC10uLASRxvaK+kIHDGxd5ae2crqBeQISjFz3hCyte9O90/9jyYnY7+kxufiDutwa3gmws8SuRM+vankN/lTmWzaRJaBED/o7ylXZM3ZpAxG1HGT+EvGPy5enA0KnWzR+2wRCkqIQfUIoRwpIL9aoItDptxoiirXzyQOW/7YtFss+fNSOrJSE3HPywWsi8WEka1XRzVPJ4+YvIw/0Jp3yc/BHutNMFAXxnOTaEHp8z4dDDnDs1+HIDqsC6M1FntedPLygoKkOMSJj502oXc7kLXgsMpDrylKQpnuOisESjwOS5+bAiId1iZcZaG1tbbpoI8cD6sa6pUNP1xsIaaKSK4OkJaO1iyJyvAGTZs1oc3RpM0TLERznflJZr0ZIbAX4XntF+2LJkevx1L4zXmrmZQSPHlOazUkK2jgEWpA+VvjNfHYnwBINZ/nL006HsGPhooRtz58GeY4169Ix2qEvsc296aSOjaLDoAZQhhwyvcMciNQOEjNB8NlY3Al1QLoTLWraa0PK6r8HDD9S1h0fXrG3JuQ6UymZfG+5hGxBXE0KPLpmv468gyBvlKpP5R4aMlYp0Xgp1Qw/D+RhvQwyAy287khcJs+t3IE2VPfIWl2zxResxEnZA1PcWQ3mZ9tp0F8cYcVq97o7jrESnnmK7OJbocVzA3h6c7SOFyIIQIlE4ePb/7htYs4j0TdAK7bHfiwsOQ9l/TUiX81gxa8fLC6r03MgrAogjsmt9Mvj4koFH1DZMBSjAxN6gcwGsqCso88ewa459PISZTDHwxxfGRXHw1iZfEtES3y3TSARV+a3CgS1TJ3bKTRfpmZPb8HNVZwSQ8a8jJXnDDGc0pEOTsBnsjAyIEL6D/etNUs2OARzvM9MQlSadaJZU3XBa5VLyjApSCHgON/eo21OhKDUi+TsC1igmsSIIUfLQRnQ8k3dyC32/6c17fuGUAQFnTWp1/SYlSqlRZdkZdqnIwSnGWyMX2c9PwOc5ecMMBceO5GYS6auZpabD9xG79etaTlfbFQ2tAVvhjFuv1FR2J6WS6SkNvVpsiGW/f2gmylue+PMpdQwobDB9ahE0Wr1vxN/QQ3PGmLuf7Ivr9QO+9lsIe2gdmX5P+HQQxB2POjJZfFM4VA1hz9NgjjOC1PQK3z8I6Rxx90/iOESgXwAVKkJi4uRqOyqrN7mMF9uBMSdm9ndXysuX/C/hoY5k5bQUVALfhGu2V6fbicmy1/STefDeaLGk8PVKrC6RyeWY3o9OFBlFqhovS5W3CJB4BjGOT1F9wCPj6jI2GZav6AQ8BeynJJZIMqmvc5p/qcv4V5B1gy2il2Zt9XBvAgEaE0c59hQZ6CbY0ll9hVFVMYoScWf4f97i8utLeZmRN5YwiGI5G5BnS8dMQafsWaxn+M9gfodhpwblt9j65atgJQsfTiTmu8WWx5+7W4+ibaukxXRmoIYs/KctvcICmt7C3fRMP7s9NMp/aon2QYoCtyCGBQ+GkNB/1hBqvGla5M3lNbSIGe17lWirAuq3zUKek8L8QD/6cbxce5NtgXVSAgG1uPhCbGQh+m1GrC7UBk+YB3TsHrt/iboYg5BAgFxLsfpNu04TXj0zc8NYAi8qrHnA+74SjkSvqk24sZ7xX9PuE8L2DKEZCH4pshmbdmTS9a6+UOfD+tFBQhy+W+0p+mTLXAxO9fMleYTteG89TdZ3yQq7zOROjcrhsIgsaM1y06B03Dlf8XK4zLEDw8RA54Y7jmVNKOgQfRS6LRZgK7PuPKQv4qOjaFmp7JPHn4t4l0/1ahEvsr2s9Z3YAdvo7eQv2ccgsJmij1nWmcKOPIyHKmm0MiU6MDsfcJFhqO1HaDBcoatrCmJm84x3KkOHK4pb4K9WjduATWESiw8slHLqk7iJcuv4JdtXmEmPcCe6rnzUvPYndafC2nVoW34jwxMkT794T1M7OxCHiIZgeuT9oTjzZSX74AcyYmakipouGeuFfinLiLOvIkydP8Io/Db1UtWRbYeeli2+c3l04dzAEmOyYpxiPbPU1zKLb40tuRDaGoSZMXFBAHY7auoy1Xa5wI5WgwNFcaN0x2suLxloLWtxp3ZVPWhvtyfUyLY9SpR9oQGcG0x8Di/8krddbN6C7uNcyXJe58EnmzbJjfMTgiMGKFe6tuJRGxab36hzOXs1Kejb4Ryhx8r2iIuz+rHj8t+61/+OTjub82VrXb5oxuwtMPId2U2QZZqNMxKU6i3JG5/kL0AP+Zwxw/52ulYckyoj9iYvGsYTfbx0tHDCpTODllxju16ZhpNgzPh2M55/hCTSJkxXLUyhbdGmhbSeJC1DLN+KcMqxGsQFkxzAAdv8BEAHLAHGkxwq7sU3aIJrLNOFR+TkPbGkP9RfE4qBCxXyOA7HcPcLHnvnwFETA1VVbAbgec/j69CdhbYFGHpJAp6N9hQFIazN73F/tCik0v2bFs4BC6oQSu8+W0WFBLuQIYG0G7zniNYQjE8ILcigccpNG0XwpXMOcdU5e1kAtizmIfYspxaQrdDBHnAXFDEZCHzQhDSSvvswfPVCnxxha8+UxBKprSPrMMUGFsdfn8b6mbfynCswOE8Sky/zFZyRLW/cl9bFYCYFZ/1R0H09VY9zEOLMUZkapGOMUJPF8yq0PmaT7phCM5nYaEmHMe2Dfe+W7zF1ayyCJ6eWwS6zrGDVWkid3QHTKiGhI3mqfEXWgpkGJ0p3R+/UJ/IHzN9Q1/lZ/7Ooma+A2350du20vZmFJNzuPtTz6GjnKpXfyPTgHqNgK3pZHdumv/b03KjNWUxD4ucD/xarEdc2TsWrfYwv3G2Kdf62IF0ktDhNDwpWpe3w/ZNphlil9HwTCl+rAv9gnPdPSj8fukayO3mpX9v+yymc9EUraZAp08V2pnHbs43JPl7ODM6GRBDNBoHuEXu1LFyFL+LAyRISM7/BDUWac5Y/N+AqMkSEC+CP4nBnzkrmVlcfe3mtX5ERmfFCsfQ9qItlLnDmuDtMMZBMHpsgdN6ufLN8gy4kR+ibsSeOFpq4TU8CJg3rUf5OkVZMYxKIAdpJevHEPs91EZVF3wSUo+ZMSCjxPmBegBqpz5r428Hh16nWs19jskcx7MvBZGHXtKF1pKO5aiMJ33eyscMqeiymkeFqdchzfnqw3gj39dptoYBXfjBi8hcLJdJ0AUorz7rGif7tROUT/soihwzgudTlVx7OVypbMW0exf1uUJL7IhaQ68eZ/R83JbpRnaQb/l4AexTbDneyUTVb4tVfzR3df1SjX65iAvIGH8x8mv17wLdRk9LDT5fAFoIHIC0bWPCaZItKQC7bxZp8xHJfH60kvaALuuF35yFmtN9986OJUX8DgYeX6b90YuAG4b4RFE6lHITczKWFMuwSgtY+aZyf/5jaeQu1qGDJvp5TqkoG1EiD5CNlhGsBRmJUCbyfisbFapSZZdYGElODGbbJtKjeUXXpS8jC8QAvzdrz/KEC/CiTVYThmFnPBMuUBfasGbNX4zqCtvElQ9B1gm5Jkh6r+eAlgtuADVXM0QSkIHYKuR0vOGguV3BY9GmpP4TvXrcvvPoEfjQG4ckCshUMjs+wlpTfJlxBs89FtsnXAW2Q+yqaDlvEtiTwi4rPcaPKBQlTqohlAeHPWG5LGY4BG38Oc9MMx1mxbm9eyBWB1FUMSRIvRpOj53fXoBvpLr4K4SjCe6DTO3EYC1WBG5r6ahbR2B6/mPnvD4nUwil8Oyc996WeV1Rlasge1Sz4waNWwr2SRRXewT6ELUFxvUCdld/XFLkZPY5r3LvvpaIOk8hb3yPwUHL3/9nmOkwfxvsr3OW6SIrwcFSr3R12utPoVXwfimH0p/PxjNEZwstpJr7zUvi89IfYipeH2ipIJemx+LvBB3nXIU4G46B3AI5nWCAUnG+eJz2k8IH/hWVgqI4GrINz82CoX0w8teVHA8jv7IumJFFyj7Jx8PRNCqkWIJRGuHpStIKOtguxJ8Z2UqyApwe91RnfP8eAjWlJhLhy7BLMvHyUr9rurOzEoa8emPQdmrX+YTGPbTRabOKCH3a7QtlCfpDP/oPFUs7DsFlGhsuEb/GBlIiLwqUE79q4RdbyCL2g9aKoEu4QWLFBBTeNafQpWTiLkgc3/GhZ7gqLTb6q+lmpmdijYvrZtgSP+qR+2VI1YZPlP/L41KL2i3T4cSezq4OAe7SSIUJEanraNkwLmQa5vX+WXSBgB8/2rVsiPgqU6fkxz5o374Zr9v9DuF4wK+VwvVF9PGIdkARE6rhyIscyOGLuBzdeQpYIxT9LQ49/+qrqxL9tejK0RhTCxx3H7n2s0wLZ1HfU7UdOFkffHhcAibGOsMox7ukv9W0hK2YZiMQjvRUdw5cjow8Bber6O1kEys1oaJRG/PP9o2eRgxisclPKWPSMiJNEv6Yra/Ff/M3RUcEqOWE+xk1Jsu7q7b93DeNH3a+slx/xqgKCmHWEBeQU1BFixPSiGkb+G/wq7WMdJulqgYISA/QSJ7K0uYW2xotDc3zTIfL1uwcNQT65mt1W1oBDbSzacbVF2h2YH081nnwna2OVbXJ4Hq9DF3wS8w9Amra6KFtolwy59AgoehUPGIAbwJbm76CppKT/T/a7cLKYb0WcwruIJy205dm2TlvI7GqfeluwoEpZI3aFI0FQDnhKFvqZbgGNg8HhlG+zrSqj/JsJDSyEA5q4QBOG/l82V4rxSUQNzY73mk59ameXGQ39qwqDZPo9a67cP8rZSTLlO/Y0r3jLnworKyQSI1mQzp1FLXanS+VuP0WnBpTPK5IbKYdQfqFWg/EGYH72NJ9wA/4VhDmS9FG3oOodJAODNqfxXFLaDPrRxdQ5Iw4BwKU1c5Wd3jMvw37aJJO9FsYWigl47eQkOEywaiqXF3CH+MbWdQyZsUIFFJK473uihtuVqCvZJKbTM1kn7BGiSZ0+a23DoWvOyVR784j7mi0fuh5hJyrOBst4jKBSiNHivje5HM8Y52GBeOSjiCFxgAA=" alt="Tarana Bansal" loading="lazy"></div>
+    <div class="rv"><p class="eb"><span class="ln"></span>About me</p><h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">A finance mind with a writer's ear</h2>
+      <p style="margin-top:1rem">I'm Tarana, a PGDM Finance and Analytics candidate at Great Lakes Gurgaon (Class of 2027). I came to finance from English Honours at Delhi University, so I care as much about explaining a number as calculating it.</p>
+      <p>I learn by building: the eight desks below, from bond pricing and an EBP book to a PF trust checked against the investment pattern. At Paytm I tracked what corporate client accounts committed against the cash that actually arrived, which is how a debt investor reads an issuer. I follow India's rates and bond markets every day, and global markets and commodities alongside them; my notes are further down this page.</p>
+      <p>Off the clock: photography, and badminton, for its instant feedback and clear scoreboard.</p></div>
+    <div><p class="eb">At a glance</p><ul class="creds">
+      <li>PGDM, Finance and Analytics<small>Great Lakes Institute of Management, Gurgaon, 2027</small></li>
+      <li>Equity Research and Financial Modeling Analyst<small>FLP live project: Dabur India</small></li>
+      <li>Revenue Assurance Intern, Paytm<small>April to June 2026</small></li>
+      <li>B.A. (Hons) English<small>Maharaja Agrasen College, University of Delhi, 2024</small></li>
+      <li>Top 15, Crest x Grant Thornton; Treasurer, Self Interest Club<small>Great Lakes Gurgaon</small></li></ul></div>
+  </div>
+</div></section>
+
+
+
+
+
+
+<dialog class="dd" id="dd"><div class="dd-in" id="ddIn"></div><div class="dd-f"><div class="dls" id="ddDl"></div><button class="x" id="ddX">Close</button></div></dialog>
+
+
+
+
+
+
+<section class="sec work" id="work"><div class="wrap">
+  <div class="rv" style="margin-bottom:32px"><p class="eb"><span class="no">02</span><span class="ln"></span>Selected work</p><h2>Models I've built</h2><p class="lede" style="margin:.7rem 0 0">Presented the way banks announce their deals. Open any card for the detail and the working files.</p></div>
+  <div class="tombs" id="tombs"></div>
+</div></section>
+
+<section class="sec studio" id="studio">
+  <div class="wrap" style="max-width:1320px">
+    <div class="sh rv"><div><p class="eb"><span class="no">03</span><span class="ln"></span>The Markets Studio</p><h2>Eight desks. All live.</h2><p class="lede" style="margin:.7rem 0 0">Debt capital markets, retirement funds, research and portfolios: price a bond, run an EBP book, test a PF trust against the investment pattern and the 8.25% hurdle, read a chart, value a company and build a portfolio. Every input moves every number.</p></div>
+      <p class="kbd">Shortcuts: <b>1</b> to <b>8</b> switch desks</p></div>
+    <div class="app">
+      <nav class="rail" role="tablist" aria-label="Desks">
+        <p class="rg">Debt capital markets</p>
+        <button role="tab" aria-selected="true" data-d="dcm"><i>1</i><span>Bonds and credit<small>Price, duration, PV01, credit view</small></span></button>
+        <button role="tab" aria-selected="false" data-d="ebp"><i>2</i><span>EBP book<small>Bids, cut-off yield, allotment</small></span></button>
+        <p class="rg">Retirement benefits</p>
+        <button role="tab" aria-selected="false" data-d="rb"><i>3</i><span>PF trust<small>Pattern check and the 8.25% gap</small></span></button>
+        <p class="rg">Research</p>
+        <button role="tab" aria-selected="false" data-d="ta"><i>4</i><span>Technical lab<small>Averages, RSI, MACD, Bollinger</small></span></button>
+        <p class="rg">Equity and wealth</p>
+        <button role="tab" aria-selected="false" data-d="val"><i>5</i><span>Valuation<small>Dabur India, DCF and comps</small></span></button>
+        <button role="tab" aria-selected="false" data-d="port"><i>6</i><span>Portfolio<small>Frontier and rebalancing bot</small></span></button>
+        <button role="tab" aria-selected="false" data-d="wealth"><i>7</i><span>Wealth<small>Goal planner, Monte Carlo</small></span></button>
+        <p class="rg">Infrastructure</p>
+        <button role="tab" aria-selected="false" data-d="pf"><i>8</i><span>Project finance<small>DSCR, debt sizing, IRR</small></span></button>
+      </nav>
+      <div>
+        <div class="desk" data-d="dcm" id="d-dcm"></div>
+        <div class="desk" data-d="ebp" id="d-ebp" hidden></div>
+        <div class="desk" data-d="rb" id="d-rb" hidden></div>
+        <div class="desk" data-d="ta" id="d-ta" hidden></div>
+        <div class="desk" data-d="val" id="d-val" hidden></div>
+        <div class="desk" data-d="port" id="d-port" hidden></div>
+        <div class="desk" data-d="wealth" id="d-wealth" hidden></div>
+        <div class="desk" data-d="pf" id="d-pf" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="sec" id="experience"><div class="wrap">
+  <div class="exp">
+    <div class="rv"><p class="eb"><span class="no">04</span><span class="ln"></span>Experience</p><p class="role">Revenue Assurance Intern, Paytm</p><p class="meta">One97 Communications, Noida. April to June 2026. Reporting to the General Manager, Revenue Assurance and Collections.</p>
+      <a class="dl" href="Tarana_Bansal_Paytm_Internship_Report.pdf" download data-file="report"><svg><use href="#i-dl"/></svg>Internship report <small>PDF</small></a></div>
+    <ul>
+      <li><b>Credit monitoring:</b> B2B receivables across advertising, FMCG, D2C, government and other client accounts, reviewed monthly by ageing bucket, DSO and expected credit loss provisioning, with balances over 90 days flagged in the leadership MIS.</li>
+      <li><b>Committed vs realised cash:</b> an ETA vs collections framework that tracks what each account committed against what arrived, sorts shortfalls into performance bands and sends one-click escalations to HODs and portfolio leads. It replaced a 4-day manual cycle with daily exception monitoring, saves 30 hours a month and was replicated by the PPSL Revenue Assurance team.</li>
+      <li><b>Reconciliation:</b> daily payment application in SAP by UTR, resolving short payments, TDS and unapplied or excess receipts; the debtors book reconciled to the general ledger at Matched status in March 2026.</li>
+      <li><b>Leadership reporting:</b> 23 separately maintained receivables trackers, a control and data-quality gap, rebuilt as one VBA-automated reporting layer that also writes the monthly management commentary for every portfolio, cutting 4 hours to under a minute (99.6%).</li>
+      <li><b>Recovery and follow-up:</b> the recovery notice workflow redesigned end to end, with data compilation, annexures and approval routing automated (3 hours to 30 minutes each, 83% faster, 40 a quarter), and a role-based ticketing system with defined ownership, ETA-breach alerts and escalation, built with another intern for the GM's team.</li>
+      <li><b>Result:</b> about 80 hours a month freed across five frameworks, presented to all Revenue Assurance teams at Paytm's Automation Friday.</li>
+    </ul>
+  </div>
+  <div class="regw rv"><h3 style="font-size:1.25rem;margin:0 0 12px">From receivables to bonds: the same questions</h3><div class="indw"><table class="ind">
+    <thead><tr><th>At Paytm I asked</th><th>A debt desk asks</th><th>What I built</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>Which accounts are slipping into older ageing buckets?</td><td>Which issuers are drifting towards a downgrade?</td><td>A monthly review of bucket migration and DSO in the leadership MIS</td><td>90+ day balances flagged every month</td></tr>
+      <tr><td>Did committed collections arrive on time?</td><td>Are coupons and redemptions arriving, and is the issuer's cash flow on plan?</td><td>An ETA vs collections framework with performance bands and escalations</td><td>30 hours a month saved</td></tr>
+      <tr><td>How much provision does the book need?</td><td>What spread pays for the expected loss?</td><td>Provisioning reviewed under the expected credit loss framework</td><td>Tracked every month</td></tr>
+      <tr><td>Does the debtors book agree with the ledger?</td><td>Do holdings agree with the custodian and depository?</td><td>Daily payment application in SAP and GL reconciliation</td><td>GL Matched, March 2026</td></tr>
+    </tbody></table></div></div>
+  <div class="exp2">
+    <div class="rv"><p class="eb">Earlier roles</p><ul class="creds">
+      <li>CRM and Accounts Manager, Perfect Solutions<small>White-goods retail, 2024. Customer relationships, accounts and balances; follow-ups lifted retention 12%</small></li>
+      <li>AI and coding instructor, APS Noida with Rotary International<small>December 2023 to April 2024. Taught Class 7 students AI and coding fundamentals</small></li>
+      <li>Store Manager, Haryana Electricals<small>2021. Ordering, sales and daily cash reconciliation</small></li></ul></div>
+    <div class="rv"><p class="eb">Leadership and recognition</p><ul class="creds">
+      <li>Treasurer, Self Interest Club, GLIM-G<small>2026. Budgeting and financial oversight</small></li>
+      <li>Led a 15-member team for a 3-day cultural festival<small>2,000+ attendees</small></li>
+      <li>Top 15, Crest x Grant Thornton case competition<small>Root-caused a 65% cycle-time variation across 100 hospital transport trips</small></li>
+      <li>Secured recruiters for GLIM-G's summer internship drive<small>Through proactive outreach</small></li>
+      <li>Academic Excellence Award<small>Subject topper in Informatics Practices (Class XII) and English (Class X)</small></li>
+      <li>Volunteer, Sanatan Dharma Organisation<small>Orphanage welfare</small></li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec tight" id="credentials"><div class="wrap">
+  <div class="rv" style="margin-bottom:26px"><p class="eb"><span class="no">05</span><span class="ln"></span>Credentials</p><h2>Certifications, live projects and job simulations</h2><p class="lede" style="margin:.7rem 0 0"></p></div>
+    <div class="ledger" id="ledger"></div></div></section>
+
+<section class="sec tight" id="notesWrap" hidden><div class="wrap">
+  <div class="rv" style="margin-bottom:26px"><p class="eb"><span class="no">06</span><span class="ln"></span>Market notes</p><h2>What I'm watching in India's debt markets</h2><p class="lede" style="margin:.7rem 0 0">Rates, bonds and retirement funds: what happened, the numbers, and my view.</p></div><div class="notes" id="notes"></div>
+    <h3 style="font-size:1.3rem;margin:34px 0 12px">Debt market map: who issues, and how credit is read</h3><div class="indw"><table class="ind" id="ind"></table></div>
+    <p class="nt" style="color:var(--muted)">For educational purposes only; not investment advice. Market levels as of 15 October 2026 from public reports; check the latest before relying on them.</p></div></section>
+
+
+
+<section class="sec contact band" id="contact"><div class="wrap">
+  <p class="eb"><span class="ln"></span>Contact</p>
+  <h2>Let's talk numbers.</h2>
+  <p class="lede">Happy to walk you through any model on this page, or build the next one with you.</p>
+  <div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume.pdf" download data-file="resume">Download résumé</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Tarana Bansal</span><span>Dabur and L&amp;T figures come from my own models; other desks use illustrative inputs; market levels as of 15 October 2026. Educational content, not investment advice.</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const NS="http://www.w3.org/2000/svg";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function el(t,a,p){const e=document.createElementNS(NS,t);if(a)for(const k in a){const v=a[k];if((k==="fill"||k==="stroke")&&typeof v==="string"&&v.indexOf("var(")===0)e.style[k]=v;else e.setAttribute(k,v)}if(p)p.appendChild(e);return e}
+function tx(p,x,y,s,a){const t=el("text",Object.assign({x,y},a||{}),p);t.textContent=s;return t}
+const grp=(n,d)=>Number(n).toLocaleString("en-IN",{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+const rs=(n,d)=>"₹"+grp(n,d);
+const crs=(n,d)=>"₹"+grp(n,d==null?0:d)+" Cr";
+const pc=(n,d)=>(n>=0?"":"−")+grp(Math.abs(n),d==null?1:d)+"%";
+const lakh=n=>n>=1e7?"₹"+grp(n/1e7,2)+" Cr":"₹"+grp(n/1e5,1)+" L";
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),2400)}
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function gauss(R){let u=0,v=0;while(!u)u=R();while(!v)v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+/* slider builder: specs [key,label,min,max,step,fmt] */
+function sliders(box,specs,state,on){box.insertAdjacentHTML("beforeend",specs.map(s=>`<div class="ctl"><label for="${box.id}-${s[0]}">${s[1]}<output id="${box.id}-o-${s[0]}"></output></label><input type="range" id="${box.id}-${s[0]}" min="${s[2]}" max="${s[3]}" step="${s[4]}" value="${state[s[0]]}"></div>`).join(""));
+  const upd=()=>specs.forEach(s=>{state[s[0]]=+$("#"+box.id+"-"+s[0]).value;$("#"+box.id+"-o-"+s[0]).textContent=s[5](state[s[0]])});
+  specs.forEach(s=>$("#"+box.id+"-"+s[0]).addEventListener("input",()=>{upd();on()}));upd()}
+function kpis(box,arr){box.innerHTML=arr.map(k=>`<div class="kpi"><span>${k[0]}</span><b class="${k[3]||""}">${k[1]}</b>${k[2]?`<small>${k[2]}</small>`:""}</div>`).join("")}
+function heat(v,lo,hi){const t=Math.max(0,Math.min(1,(v-lo)/((hi-lo)||1)));const a=[240,113,103],b=[52,195,143];return `rgba(${Math.round(a[0]+(b[0]-a[0])*t)},${Math.round(a[1]+(b[1]-a[1])*t)},${Math.round(a[2]+(b[2]-a[2])*t)},.55)`}
+function axisY(svg,min,max,L,R,T,B,W,f){const span=max-min||1;const st=(()=>{const raw=span/4,p=Math.pow(10,Math.floor(Math.log10(raw))),m=raw/p;return (m<2?1:m<5?2:5)*p})();const y=v=>T+(max-v)/span*(B-T);
+  for(let v=Math.ceil(min/st)*st;v<=max+1e-9;v+=st){el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"var(--dl)"},svg);tx(svg,L-6,y(v)+4,f(v),{"text-anchor":"end"})}return y}
+
+/* downloads */
+/* tailoring: ?for=jpmorgan, ?for=darashaw, ... */
+const FORS={darashaw:{n:"Darashaw & Co.",d:"dcm",l:"Debt capital markets, retirement benefits and technical research first, in the order of your Campus Placements 2027 roles.",notes:/rate|bond|trust|EBP|yield/i}};
+const FOR=FORS[(new URLSearchParams(location.search).get("for")||"").toLowerCase().replace(/[^a-z]/g,"")]||FORS.darashaw;
+const DESKNAME={dcm:"Bonds and credit",ebp:"EBP book",rb:"PF trust",ta:"Technical lab",val:"Valuation",port:"Portfolio",wealth:"Wealth",pf:"Project finance"};
+const FILES={ccm_pdf:"CCM_Project_Deck.pdf",er_dabur:"Dabur_India_Initiation_Report.pdf",xl_pf:"Project_Finance_Model_Solar.xlsx",xl_bond:"Bond_and_Credit_Model.xlsx",resume:"Tarana_Bansal_Resume.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",dabur:"Dabur_Financial_Model.xlsx",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",gt:"Healthcare_Transport_Case.pptx"};
+const MIME={pdf:"application/pdf",xlsx:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",pptx:"application/vnd.openxmlformats-officedocument.presentationml.presentation"};
+let cap;function getCap(){if(cap!==undefined)return cap;cap=(window.claude&&typeof window.claude.use==="function")?window.claude.use("downloads").catch(()=>null):Promise.resolve(null);return cap}
+async function save(name,blob){const c=await getCap();if(c){try{await c.save({filename:name,data:blob});toast("Saved "+name);return}catch(e){if(e&&e.code==="declined")return}}
+  const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-file]");if(!a)return;const n=document.getElementById("blob-"+a.dataset.file);if(!n)return;e.preventDefault();
+  const b=atob(n.textContent.trim());const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);const f=FILES[a.dataset.file];save(f,new Blob([u],{type:MIME[f.split(".").pop()]}))});
+
+/* nav, theme, reveal */
+addEventListener("scroll",()=>$("#nav").classList.toggle("s",scrollY>20),{passive:true});
+const nl=$$(".nav a.nl");const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("main section[id]").forEach(s=>nio.observe(s));
+function curTheme(){return document.documentElement.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}
+function setTL(){$("#ttL").textContent=curTheme()==="dark"?"Light":"Dark"}
+try{const t=localStorage.getItem("tb_ds_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}
+setTL();
+$("#tt").addEventListener("click",()=>{const n=curTheme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("tb_ds_theme",n)}catch(e){}setTL()});
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.12});$$(".rv").forEach(x=>ro.observe(x));
+
+/* hero: rotating line, counters, tape */
+(function(){const sp=$$("#rot span");let i=0;if(!RM)setInterval(()=>{sp[i].classList.remove("on");i=(i+1)%sp.length;sp[i].classList.add("on")},2600);
+  const T=[["REPO","5.50% after the 7 Oct hike","d","+25 bps"],["10Y G-SEC","about 7.40% (12 Oct)","d","3-year high"],["BRENT","about $106 (14 Oct)","d","war premium"],["GOLD","₹1,47,825 per 10 g (14 Oct)","u","safe haven"],["EPFO","8.25% for 2025-26","u","the hurdle"],["BOND DESK","Price, duration, PV01","u","live"],["EBP DESK","Bids, cut-off, allotment","u","live"],["PF TRUST DESK","Pattern check, 8.25% gap","u","live"],["TECH LAB","RSI, MACD, Bollinger","u","live"],["L&T","Interest cover 22.4x","u","credit read"],["DABUR","HOLD, target ₹395","u","initiation"],["PORTFOLIO","Sharpe 0.452 → 0.728","u","▲ 61%"],["PAYTM","Committed vs realised cash","u","30 hrs/month"],["PROJECT FINANCE","DSCR and debt sizing","u","live"]];
+  const one=T.map(t=>`<span class="it"><b>${t[0]}</b>${t[1]}<span class="${t[2]}">${t[3]}</span></span>`).join("");$("#tape").innerHTML=one+one;
+  const cnt=$$(".cnt");const go=()=>cnt.forEach(c=>{const to=+c.dataset.to,f=+c.dataset.f,p=c.dataset.p||"";if(RM){c.textContent=p+grp(to,f);return}const t0=performance.now(),D=1600;
+    (function fr(n){const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);c.textContent=p+grp(to*e,f);if(k<1)requestAnimationFrame(fr)})(t0)});setTimeout(go,300)})();
+
+/* tombstones */
+const DEALS=[
+ {k:"Credit and valuation",n:"Larsen & Toubro",d:"Debt-servicing capacity, three statements, regression beta, WACC and DCF",v:"Interest cover 22.4x",f:"Group project, Financial Statement Analysis and Valuation",
+  body:`<p>A ten-year three-statement model with working capital and capex schedules, read first the way a lender would: net debt of ₹79,163 crore against FY26 EBITDA of ₹68,263 crore (1.16x), interest cover of 22.4x and debt to equity of 1.24x. The consolidated debt includes the borrowings of the group's lending arm, L&amp;T Finance, so a credit analyst would split the engineering business from the lender before judging leverage.</p><p>We estimated beta by regressing 52 weekly L&amp;T returns on the Nifty 50 (raw 1.20, Blume-adjusted 1.13), built a 12.77% WACC and valued the shares at ₹2,426 by FCFF DCF against a ₹3,600 market price, cross-checked with EV/EBITDA, EV/EBIT and EV/Revenue multiples for KEC International, Kalpataru Projects, NCC and RVNL.</p>`,
+  facts:[["1.16x","net debt to EBITDA"],["22.4x","interest cover"],["₹2,426","DCF value per share, against ₹3,600"]]},
+ {k:"Portfolio construction",n:"Five-client mandate",d:"Risk profiling and mean-variance optimisation across a 14-asset Indian universe, from government bonds to gold",v:"Sharpe 0.452 → 0.728",f:"Group project, portfolio management",
+  body:`<p>Profiled five investors' risk aversion and goals, built a covariance matrix and the efficient frontier for a 14-asset Indian universe spanning government and corporate bonds, equity, gold, a REIT and a long-short AIF, and ran 5,000 random-weight scenarios with weights capped at 40%.</p><p>The tangency portfolio lifts the Sharpe ratio from 0.452 for the minimum-variance portfolio (40% government bonds, 40% corporate bonds) to 0.728; each client was then given the utility-maximising allocation for their risk aversion and checked against their goal. The same discipline, a mandate, limits and a hurdle, runs a retirement fund.</p>`,
+  facts:[["5,000","scenarios simulated"],["0.728","Sharpe, tangency portfolio"],["40%","cap on any one asset"]],dl:[["wm_model","Optimisation model","XLSX"],["wm_deck","Client presentation","PPTX"]]},
+ {k:"Credit monitoring and cash flows",n:"Paytm (One97)",d:"Receivables credit monitoring, committed against realised cash, reconciliation and leadership reporting",v:"30 hrs a month saved",f:"Internship, Revenue Assurance",
+  body:`<p>Worked on Paytm's B2B receivables across advertising, FMCG, D2C, government and other client accounts: monthly ageing and DSO reviews, provisioning under an expected credit loss framework, and daily payment application in SAP, with the debtors book reconciled to the general ledger at Matched status in March 2026.</p><p>Built an ETA vs collections framework that tracks what each account committed against the cash that arrived and escalates shortfalls automatically (30 hours a month saved; adopted by a second team), consolidated 23 trackers into one leadership view, and automated the monthly MIS commentary from 4 hours to under a minute. Together the five frameworks freed about 80 hours a month.</p>`,
+  facts:[["30 hrs","saved a month by the cash framework"],["99.6%","faster MIS commentary"],["2 teams","using the frameworks"]],dl:[["report","Internship report","PDF"]]},
+ {k:"Equity research",n:"Dabur India Ltd",d:"Initiating coverage: HOLD, target ₹395. Three statements, FCFF DCF, peer comparables and a reverse DCF",v:"HOLD | Target ₹395",f:"FLP live project and research report",
+  body:`<p>Built Dabur's statements from the annual report and exchange filings, forecast to FY31E, and valued the business by DCF and peer multiples. At a WACC of 10.35% and 5% terminal growth, the DCF gives ₹203.04 a share. Peer multiples (P/E, EV/EBITDA, P/S across Hindustan Unilever, Nestle India, Colgate-Palmolive India, Marico and Godrej Consumer) give a blended ₹585.81.</p><p>The six-page initiation report (October 2026) weighs the DCF and peers equally for a ₹395 target against a price of about ₹380, and shows through a reverse DCF that the price needs about 7.8% growth for ever. Open the Valuation desk to move WACC and growth and switch peers on and off.</p>`,
+  facts:[["₹395","target price, HOLD"],["₹203.04","DCF value per share"],["7.8%","perpetual growth implied by ₹380"]],dl:[["er_dabur","Research report","PDF"],["dabur","Financial model","XLSX"]]},
+ {k:"Controls analytics",n:"Continuous controls monitoring",d:"Six procure-to-pay control tests run on every invoice in a year, reported in a Power BI dashboard",v:"₹25.5 Cr flagged",f:"Academic project, Power BI",
+  body:`<p>Designed six exception tests (duplicate payments, approval threshold avoidance, Benford's Law, three-way match, segregation of duties and after-hours postings) and ran them on all 12,095 invoices, worth ₹123.8 crore, in a synthetic FY26 vendor ledger built for academic use, instead of on a sample. 1,152 invoices failed at least one test, worth ₹25.5 crore, and four of the six tests exceeded performance materiality of ₹92.9 lakh.</p><p>A four-page Power BI dashboard drills from the test summary to vendor risk and single transactions, and the findings memo gives each issue's root cause and fix, from blocking duplicate invoices to routing second approvals on a vendor's daily spend rather than per invoice. Threshold avoidance carried the most money (₹12.9 crore), though Benford's Law raised the most exceptions: count and value tell different stories, as they do in a bond book.</p>`,
+  facts:[["12,095","invoices tested, ₹123.8 Cr"],["1,152","exceptions, 9.5% of invoices"],["₹25.5 Cr","flagged, 20.6% of spend"]],dl:[["ccm_pdf","Project deck","PDF"]]},
+ {k:"Strategy case",n:"Crest x Grant Thornton",d:"Root cause of hospital transport cycle-time variation and a new operating model",v:"Top 15",f:"Case competition",
+  body:`<p>Analysed 100 hospital transport trips and traced a 65% variation in cycle time to a missing operating mechanism; recommended a central queue, urgency-based dispatch, SLA monitoring and escalation.</p>`,
+  facts:[["Top 15","placement"],["100","trips analysed"],["65%","cycle-time variation"]],dl:[["gt","Case deck","PPTX"]]}];
+(function(){const g=$("#tombs");DEALS.forEach((d,i)=>{const b=document.createElement("button");b.className="tomb rv";b.innerHTML=`<span class="k">${d.k}</span><span class="n">${d.n}</span><span class="d">${d.d}</span><span class="v">${d.v}</span><span class="f">${d.f}</span>`;b.addEventListener("click",()=>od(i));g.appendChild(b);ro.observe(b)});
+  const dd=$("#dd");$("#ddX").addEventListener("click",()=>dd.close());dd.addEventListener("click",e=>{if(e.target===dd)dd.close()});
+  function od(i){const d=DEALS[i];$("#ddIn").innerHTML=`<span class="k">${d.k}</span><h3>${d.n}</h3>${d.body}<div class="facts">${d.facts.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}</div>`;
+    $("#ddDl").innerHTML=(d.dl||[]).map(x=>`<a class="dl" href="${FILES[x[0]]}" download data-file="${x[0]}"><svg><use href="#i-dl"/></svg>${x[1]} <small>${x[2]}</small></a>`).join("")+(d.go||[]).map(g=>`<a class="dl" href="${g[0]}" target="_blank" rel="noopener">${g[1]}</a>`).join("");
+    dd.showModal?dd.showModal():dd.setAttribute("open","")}
+})();
+
+/* hero live card */
+(function(){const L=[["dcm","Bonds and credit desk","6.81","modified duration of a 10-year 7.50% bond at 7.85%"],["ebp","EBP book desk","₹500 Cr","AAA base issue with a ₹500 crore green shoe"],["rb","PF trust desk","8.25%","EPFO's rate, the hurdle every exempted trust must credit"],["ta","Technical lab","4 tools","moving averages, Bollinger Bands, RSI and MACD"],["val","Valuation desk","₹203.04","Dabur DCF value per share, against about ₹380"],["port","Portfolio desk","3,000","simulated portfolios on the efficient frontier"],["wealth","Wealth desk","1,000","market paths behind every goal plan"],["pf","Project finance desk","1.25x","target DSCR for a 100 MW solar loan"]];let i=0;
+  const bar=$("#lvB");bar.innerHTML=L.map(()=>"<i></i>").join("");function show(){const d=L[i];["lvD","lvV","lvS"].forEach(id=>{const e=$("#"+id);e.classList.remove("fx");void e.offsetWidth;e.classList.add("fx")});$("#lvD").textContent=d[1];$("#lvV").textContent=d[2];$("#lvS").textContent=d[3];$$("#lvB i").forEach((x,k)=>x.classList.toggle("on",k===i))}
+  show();if(!RM)setInterval(()=>{i=(i+1)%L.length;show()},3200);$("#live").addEventListener("click",()=>{openDesk(L[i][0]);$("#studio").scrollIntoView({behavior:RM?"auto":"smooth"})})})();
+/* studio shell */
+const DESKS={};const inited={};
+function openDesk(k){$$(".rail button").forEach(b=>b.setAttribute("aria-selected",b.dataset.d===k?"true":"false"));$$(".desk").forEach(d=>d.hidden=d.dataset.d!==k);if(!inited[k]&&DESKS[k]){inited[k]=1;DESKS[k]($("#d-"+k))}}
+$$(".rail button").forEach(b=>b.addEventListener("click",()=>openDesk(b.dataset.d)));
+document.addEventListener("keydown",e=>{if(e.target.closest("input,select,textarea")||e.metaKey||e.ctrlKey||e.altKey)return;const m=["dcm","ebp","rb","ta","val","port","wealth","pf"][+e.key-1];if(m){openDesk(m);const s=$("#studio").getBoundingClientRect();if(s.top>innerHeight||s.bottom<0)$("#studio").scrollIntoView({behavior:RM?"auto":"smooth"})}});
+
+(function(){if(!FOR)return;if(FOR.cv)document.querySelectorAll('[data-file="resume"]').forEach(x=>x.dataset.file=FOR.cv);if(FOR.cvf)document.querySelectorAll('[data-file="resume"]').forEach(x=>x.setAttribute("href",FOR.cvf));const t=document.getElementById("forTag");if(!t)return;t.hidden=false;
+  t.innerHTML=`<span>Prepared for <b>${FOR.n}</b>${FOR.n.endsWith(".")?"":"."} ${FOR.l}</span><button type="button">Start with the ${DESKNAME[FOR.d]} desk →</button>`;
+  t.querySelector("button").addEventListener("click",()=>{openDesk(FOR.d);document.getElementById("studio").scrollIntoView({behavior:"smooth"})});
+  document.title=document.title+" | for "+FOR.n})();
+
+/* ===== Desk 1: Dabur valuation (figures from my model) ===== */
+DESKS.val=function(box){
+  const F=[1428.61,1593.23,1792.84,2045.76,2236.18],Y=["FY27E","FY28E","FY29E","FY30E","FY31E"],BW=10.35318,DEBT=1800,INV=4300,SH=177.23,CMP=380,EPS=11.82731,EBD=2778.3552,RPS=80.39211,NDA=2500,TTM=36.05;
+  const P=[["Hindustan Unilever",55,35,9],["Nestle India",65,40,8.5],["Colgate-Palmolive India",42,28,8],["Marico",48,32,6.5],["Godrej Consumer Products",50,30,6]];const on=P.map(()=>true);const st={w:10.35,g:5};
+  box.innerHTML=`<div class="dh"><div><h3>Dabur India: DCF and peer comps</h3><p>FCFF, WACC, cash and peer multiples are taken from my model. Move WACC and terminal growth, and switch peers on or off.</p></div><span class="tag">From my model</span></div>
+  <div class="kpis" id="vK"></div>
+  <div class="dg"><div><div class="panel" id="vIn"><p class="pt">Assumptions</p><p class="ps">Model base: WACC 10.35%, terminal growth 5.0%</p></div>
+    <div class="panel"><p class="pt">Peer set</p><p class="ps">Multiples as used in the model</p><div id="vP"></div></div>
+    <div class="panel" style="display:grid;gap:8px"><a class="dl" href="Dabur_India_Initiation_Report.pdf" download data-file="er_dabur" style="width:100%;justify-content:center"><svg><use href="#i-dl"/></svg>Research report: HOLD, ₹395 <small>PDF</small></a><a class="dl" href="Dabur_Financial_Model.xlsx" download data-file="dabur" style="width:100%;justify-content:center"><svg><use href="#i-dl"/></svg>Download the model <small>XLSX</small></a></div></div>
+  <div><div class="panel"><p class="pt">Football field, ₹ per share</p><p class="ps">DCF range spans the live sensitivity grid; peer ranges span the selected peers; dots are the central estimates</p><svg class="chart" id="vFF" viewBox="0 0 720 230"></svg></div>
+    <div class="g2"><div class="panel"><p class="pt">FCFF and present value, ₹ Cr</p><svg class="chart" id="vF" viewBox="0 0 360 200"></svg><div class="lg"><span><i style="background:var(--gold2)"></i>FCFF</span><span><i style="background:var(--blue)"></i>PV at WACC</span></div></div>
+    <div class="panel"><p class="pt">Sensitivity, ₹ per share</p><p class="ps">WACC across, terminal growth down; green above CMP</p><div class="tw"><table class="t hm" id="vS"></table></div></div></div>
+    <div class="panel" style="margin-top:12px"><p class="pt">Trading comparables</p><div class="tw"><table class="t" id="vC"></table></div></div></div></div>`;
+  $("#vP").innerHTML=P.map((p,i)=>`<label class="chk"><input type="checkbox" data-i="${i}" checked>${p[0]}</label>`).join("");
+  $$("#vP input").forEach(c=>c.addEventListener("change",()=>{on[+c.dataset.i]=c.checked;if(!on.some(Boolean)){on[+c.dataset.i]=true;c.checked=true;toast("Keep at least one peer")}draw()}));
+  sliders($("#vIn"),[["w","WACC",8.35,12.35,.05,v=>grp(v,2)+"%"],["g","Terminal growth",3,7,.1,v=>grp(v,1)+"%"]],st,draw);
+  function dcf(wd,g){const w=(BW+(wd-10.35))/100,gg=g/100;if(w<=gg+.002)return null;let pv=0;const pvs=F.map((f,i)=>{const v=f/Math.pow(1+w,i+1);pv+=v;return v});const tv=F[4]*(1+gg)/(w-gg),ptv=tv/Math.pow(1+w,5),ev=pv+ptv,eq=ev-DEBT+INV;return {pv,pvs,tv,ptv,ev,eq,ps:eq/SH}}
+  function draw(){const r=dcf(st.w,st.g);if(!r){$("#vK").innerHTML=`<div class="kpi"><span>Check inputs</span><b class="d">WACC must exceed growth</b></div>`;return}
+    const sel=P.filter((p,i)=>on[i]);const avg=k=>sel.reduce((s,p)=>s+p[k],0)/sel.length,mn=k=>Math.min(...sel.map(p=>p[k])),mx=k=>Math.max(...sel.map(p=>p[k]));
+    const pe=avg(1)*EPS,ee=(avg(2)*EBD+NDA)/SH,psv=avg(3)*RPS,bl=(pe+ee+psv)/3,up=r.ps/CMP-1;
+    kpis($("#vK"),[["DCF value per share",rs(r.ps,2),"model base ₹203.04","g"],["Market price (model)",rs(CMP),"market cap ₹67,347 Cr"],["DCF vs price",pc(up*100),up<0?"implied downside":"implied upside",up<0?"d":"u"],["Enterprise value",crs(r.ev),"PV of FCFF plus terminal value"],["Terminal value share",grp(r.ptv/r.ev*100,0)+"%","of enterprise value"],["Blended peer value",rs(bl,2),sel.length+" peers selected",bl>CMP?"u":"d"]]);
+    // sensitivity
+    const ws=[-1,-.5,0,.5,1].map(d=>st.w+d),gs=[-1,-.5,0,.5,1].map(d=>st.g+d);const grid=gs.map(g=>ws.map(w=>{const q=dcf(w,g);return q?q.ps:null}));const vals=grid.flat().filter(v=>v!=null);
+    $("#vS").innerHTML=`<thead><tr><th>g \\ WACC</th>${ws.map(w=>`<th>${grp(w,2)}%</th>`).join("")}</tr></thead><tbody>`+grid.map((row,i)=>`<tr><td style="color:var(--dm)">${grp(gs[i],1)}%</td>${row.map((v,j)=>v==null?"<td>n/a</td>":`<td class="${i===2&&j===2?"hl":""}" style="background:${heat(v,CMP*0.3,CMP*1.2)}">${grp(v,0)}</td>`).join("")}</tr>`).join("")+`</tbody>`;
+    // FCFF chart
+    const s=$("#vF");s.innerHTML="";const W=360,H=200,L=40,R=6,T=10,B=H-22;const y=axisY(s,0,Math.max(...F)*1.15,L,R,T,B,W,v=>grp(v,0));const bw=(W-L-R)/5;
+    F.forEach((f,i)=>{el("rect",{x:L+i*bw+6,y:y(f),width:bw/2-6,height:y(0)-y(f),rx:2,fill:"var(--gold2)"},s);el("rect",{x:L+i*bw+bw/2,y:y(r.pvs[i]),width:bw/2-6,height:y(0)-y(r.pvs[i]),rx:2,fill:"var(--blue)"},s);tx(s,L+i*bw+bw/2,H-6,Y[i],{"text-anchor":"middle"})});
+    // comps table
+    $("#vC").innerHTML=`<thead><tr><th>Company</th><th>P/E</th><th>EV/EBITDA</th><th>P/S</th></tr></thead><tbody>`+P.map((p,i)=>`<tr style="opacity:${on[i]?1:.35}"><td>${p[0]}</td><td>${grp(p[1],1)}x</td><td>${grp(p[2],1)}x</td><td>${grp(p[3],1)}x</td></tr>`).join("")+
+      `<tr class="tot"><td>Selected average</td><td>${grp(avg(1),1)}x</td><td>${grp(avg(2),1)}x</td><td>${grp(avg(3),1)}x</td></tr><tr><td>Dabur India (TTM)</td><td>${grp(TTM,2)}x</td><td></td><td></td></tr><tr><td>Implied value per share</td><td>${rs(pe,2)}</td><td>${rs(ee,2)}</td><td>${rs(psv,2)}</td></tr></tbody>`;
+    // football field
+    const f=$("#vFF");f.innerHTML="";const rows=[["DCF (sensitivity)",Math.min(...vals),Math.max(...vals),r.ps,"var(--blue)"],["Peer P/E",mn(1)*EPS,mx(1)*EPS,pe,"var(--gold2)"],["Peer EV/EBITDA",(mn(2)*EBD+NDA)/SH,(mx(2)*EBD+NDA)/SH,ee,"var(--gold2)"],["Peer P/S",mn(3)*RPS,mx(3)*RPS,psv,"var(--gold2)"],["Blended peers",null,null,bl,""]];
+    const FW=720,FH=230,FL=150,FR=20,FT=14,FB=24,hi=Math.max(900,...rows.map(q=>q[2]||0))*1.05;const x=v=>FL+v/hi*(FW-FL-FR);const rh=(FH-FT-FB)/rows.length;
+    [0,200,400,600,800].forEach(t=>{if(t>hi)return;el("line",{x1:x(t),x2:x(t),y1:FT,y2:FH-FB,stroke:"var(--dl)"},f);tx(f,x(t),FH-6,"₹"+t,{"text-anchor":"middle"})});
+    rows.forEach((q,i)=>{const cy=FT+rh*i+rh/2;tx(f,0,cy+4,q[0],{fill:"var(--dt)","font-size":"12"});if(q[1]!=null){el("rect",{x:x(q[1]),y:cy-9,width:Math.max(2,x(q[2])-x(q[1])),height:18,rx:3,fill:q[4],opacity:.75},f);tx(f,x(q[1])-4,cy+4,grp(q[1],0),{"text-anchor":"end","font-size":"10"});tx(f,x(q[2])+4,cy+4,grp(q[2],0),{"font-size":"10"})}
+      el("circle",{cx:x(q[3]),cy,r:5.5,fill:"#fff",stroke:"var(--dt)","stroke-width":1.8},f);if(q[1]==null)tx(f,x(q[3])+10,cy+4,rs(q[3],2),{fill:"var(--dt)","font-size":"11","font-weight":"700"})});
+    el("line",{x1:x(CMP),x2:x(CMP),y1:FT-8,y2:FH-FB,stroke:"var(--dn)","stroke-width":1.6,"stroke-dasharray":"5 4"},f);tx(f,x(CMP)+5,FT+2,"Price ₹"+CMP,{fill:"var(--dn)","font-weight":"700"})}
+  draw()};
+
+/* ===== Desk 5: Wealth creation planner (Monte Carlo) ===== */
+DESKS.wealth=function(box){
+  const st={age:23,end:45,sip:25000,step:10,start:100000,goal:2,inf:6,eq:70};let seed=7;
+  box.innerHTML=`<div class="dh"><div><h3>Wealth creation: goal planner</h3><p>A monthly SIP that steps up each year, a stock and bond mix, and 1,000 simulated market paths. See the range of outcomes and the odds of reaching an inflation-adjusted goal.</p></div><button class="btn" id="wRe" style="padding:.5em .9em;font-size:.84rem">Re-run 1,000 paths</button></div>
+  <div class="kpis" id="wK"></div><div class="dg"><div class="panel" id="wIn"><p class="pt">Plan</p><p class="ps">Illustrative assumptions: equity 12% a year, 18% volatility; debt 7%, 4% volatility</p></div>
+  <div><div class="panel"><p class="pt">Projected corpus, ₹</p><p class="ps">Shaded band: 10th to 90th percentile of simulated outcomes. Line: median. Dashed: amount invested. Red: the goal in future rupees</p><svg class="chart" id="wC" viewBox="0 0 720 280"></svg></div>
+  <div class="g2"><div class="panel"><p class="pt">The cost of waiting</p><div id="wW"></div></div><div class="panel"><p class="pt">Outcome distribution at the goal age</p><svg class="chart" id="wD" viewBox="0 0 360 180"></svg></div></div></div></div>`;
+  sliders($("#wIn"),[["age","Current age",20,50,1,v=>v],["end","Goal age",25,70,1,v=>v],["sip","Monthly SIP",1000,200000,1000,v=>rs(v)],["step","Annual step-up",0,20,1,v=>v+"%"],["start","Starting corpus",0,5000000,50000,v=>lakh(v)],["goal","Goal, ₹ crore in today's money",0.25,20,0.25,v=>"₹"+grp(v,2)+" Cr"],["inf","Inflation",3,9,.5,v=>grp(v,1)+"%"],["eq","Equity share of portfolio",0,100,5,v=>v+"%"]],st,draw);
+  $("#wRe").addEventListener("click",()=>{seed++;draw();toast("Simulated a fresh set of 1,000 paths")});
+  function sim(p,delayYrs){const yrs=Math.max(1,p.end-p.age-(delayYrs||0)),m=yrs*12,w=p.eq/100;const mu=w*.12+(1-w)*.07,vol=Math.sqrt((w*.18)**2+((1-w)*.04)**2+2*w*(1-w)*.18*.04*.1);
+    const mm=Math.log(1+mu)/12-vol*vol/24,ms=vol/Math.sqrt(12);const R=mulberry32(seed*9973+(delayYrs||0));const N=1000,paths=new Float64Array(N),snap=[];const snaps=[];for(let k=0;k<=yrs;k++)snaps.push(new Float64Array(N));
+    let invested=p.start;const inv=[p.start];for(let i=0;i<N;i++)paths[i]=p.start;for(let i=0;i<N;i++)snaps[0][i]=p.start;
+    for(let t=1;t<=m;t++){const yr=Math.floor((t-1)/12);const sip=p.sip*Math.pow(1+p.step/100,yr);invested+=sip;for(let i=0;i<N;i++){paths[i]=paths[i]*Math.exp(mm+ms*gauss(R))+sip}
+      if(t%12===0){inv.push(invested);const s=snaps[t/12];for(let i=0;i<N;i++)s[i]=paths[i]}}
+    const pct=(arr,q)=>{const a=Array.from(arr).sort((x,y)=>x-y);return a[Math.min(a.length-1,Math.floor(q*a.length))]};
+    const bands=snaps.map(s=>[pct(s,.1),pct(s,.5),pct(s,.9)]);const goal=p.goal*1e7*Math.pow(1+p.inf/100,p.end-p.age);const hit=Array.from(snaps[yrs]).filter(v=>v>=goal).length/N;return {yrs,bands,inv,goal,hit,final:snaps[yrs]}}
+  function draw(){if(st.end<=st.age+1){st.end=st.age+2;$("#wIn-end").value=st.end;$("#wIn-o-end").textContent=st.end}
+    const r=sim(st,0),last=r.bands[r.yrs];const real=v=>v/Math.pow(1+st.inf/100,r.yrs);
+    kpis($("#wK"),[["Median corpus",lakh(last[1]),"at age "+st.end],["In today's money",lakh(real(last[1])),"after "+st.inf+"% inflation"],["Range, 10th to 90th","₹"+grp(last[0]/1e7,1)+" to "+grp(last[2]/1e7,1)+" Cr","simulated outcomes"],["Total invested",lakh(r.inv[r.yrs]),"SIP with "+st.step+"% step-up"],["Odds of reaching goal",grp(r.hit*100,0)+"%","goal "+lakh(r.goal)+" in future ₹",r.hit>=.6?"u":r.hit>=.4?"g":"d"]]);
+    const c=$("#wC");c.innerHTML="";const W=720,H=280,L=64,R=10,T=12,B=H-26;const top=Math.max(r.goal,...r.bands.map(b=>b[2]))*1.08;const y=axisY(c,0,top,L,R,T,B,W,v=>lakh(v).replace(".0 L"," L"));const x=k=>L+k/r.yrs*(W-L-R);
+    el("polygon",{points:r.bands.map((b,k)=>x(k)+","+y(b[2])).join(" ")+" "+r.bands.map((b,k)=>x(k)+","+y(b[0])).reverse().join(" "),fill:"var(--gold2)",opacity:.18},c);
+    el("polyline",{points:r.bands.map((b,k)=>x(k)+","+y(b[1])).join(" "),fill:"none",stroke:"var(--gold2)","stroke-width":2.4},c);
+    el("polyline",{points:r.inv.map((v,k)=>x(k)+","+y(v)).join(" "),fill:"none",stroke:"var(--blue)","stroke-width":1.6,"stroke-dasharray":"5 4"},c);
+    el("line",{x1:L,x2:W-R,y1:y(r.goal),y2:y(r.goal),stroke:"var(--dn)","stroke-width":1.4},c);tx(c,W-R,y(r.goal)-6,"Goal "+lakh(r.goal),{"text-anchor":"end",fill:"var(--dn)","font-weight":"700"});
+    const stp=Math.max(1,Math.round(r.yrs/8));for(let k=0;k<=r.yrs;k+=stp)tx(c,x(k),H-6,"Age "+(st.age+k),{"text-anchor":"middle","font-size":"10"});
+    const w5=sim(st,5);$("#wW").innerHTML=`<table class="t"><tbody><tr><td>Start now: median at ${st.end}</td><td>${lakh(last[1])}</td></tr><tr><td>Start 5 years later</td><td>${lakh(w5.bands[w5.yrs][1])}</td></tr><tr class="tot"><td>Cost of waiting</td><td>${lakh(last[1]-w5.bands[w5.yrs][1])}</td></tr><tr><td>Goal odds if you wait</td><td>${grp(w5.hit*100,0)}%</td></tr></tbody></table><p class="nt">Compounding rewards time in the market more than the size of any single contribution.</p>`;
+    const d=$("#wD");d.innerHTML="";const f=Array.from(r.final).sort((a,b)=>a-b);const lo=f[Math.floor(.02*f.length)],hi=f[Math.floor(.98*f.length)];const nb=24,bins=new Array(nb).fill(0);f.forEach(v=>{if(v<lo||v>hi)return;bins[Math.min(nb-1,Math.floor((v-lo)/(hi-lo)*nb))]++});
+    const DW=360,DH=180,bw=(DW-20)/nb,mx=Math.max(...bins);bins.forEach((b,i)=>{const mid=lo+(i+.5)*(hi-lo)/nb;el("rect",{x:10+i*bw+1,y:DH-24-b/mx*140,width:bw-2,height:b/mx*140,rx:1.5,fill:mid>=r.goal?"var(--up)":"var(--dm)",opacity:.8},d)});
+    tx(d,10,DH-6,lakh(lo),{"font-size":"10"});tx(d,DW-10,DH-6,lakh(hi),{"text-anchor":"end","font-size":"10"})}
+  draw()};
+
+/* ===== Desk 6: Portfolio optimiser and rebalancing bot ===== */
+DESKS.port=function(box){
+  const A=[["Indian large-cap equity",12,16],["Mid and small-cap equity",14.5,22],["International equity",11,15],["Gold",9,14],["Government bonds",7,4],["Corporate bonds",8,5]];
+  const C=[[1,.85,.45,-.05,0,.1],[.85,1,.4,-.05,0,.1],[.45,.4,1,.1,.05,.1],[-.05,-.05,.1,1,.15,.1],[0,0,.05,.15,1,.7],[.1,.1,.1,.1,.7,1]];const RF=6.5;
+  const hold=[550000,250000,100000,80000,40000,30000];let target="sharpe",tol=5,seed=11;
+  box.innerHTML=`<div class="dh"><div><h3>Portfolio: efficient frontier and rebalancing bot</h3><p>3,000 simulated long-only portfolios across six Indian and global asset classes. Pick a target, enter current holdings, and let the bot work out the trades.</p></div><span class="tag">Illustrative assumptions</span></div>
+  <div class="kpis" id="pK"></div>
+  <div class="g2" style="margin-top:0"><div class="panel"><p class="pt">Risk and return of 3,000 portfolios</p><p class="ps">Colour shows Sharpe ratio (risk-free ${RF}%); stars mark the maximum Sharpe and minimum risk portfolios</p><svg class="chart" id="pF" viewBox="0 0 360 260"></svg></div>
+  <div class="panel"><p class="pt">Target weights</p><div class="seg" id="pT"><button data-t="sharpe" aria-pressed="true">Max Sharpe</button><button data-t="minv" aria-pressed="false">Min risk</button><button data-t="bal" aria-pressed="false">60/40 balanced</button></div><div class="tw"><table class="t" id="pW"></table></div></div></div>
+  <div class="g2"><div class="panel"><p class="pt">Current holdings, ₹</p><div id="pH"></div><div class="ctl" style="margin-top:8px"><label for="pTol">Rebalance only if drift exceeds<output id="pTolO">5%</output></label><input type="range" id="pTol" min="1" max="15" step="1" value="5"></div><button class="btn" id="pRun" style="width:100%;justify-content:center">Run the rebalancing bot</button></div>
+  <div class="panel"><p class="pt">Bot log and trades</p><div class="bot" id="pLog">Press "Run the rebalancing bot".</div></div></div>`;
+  const n=A.length;function stats(w){let m=0,v=0;for(let i=0;i<n;i++){m+=w[i]*A[i][1];for(let j=0;j<n;j++)v+=w[i]*w[j]*A[i][2]*A[j][2]*C[i][j]}const s=Math.sqrt(v);return {m,s,sh:(m-RF)/s}}
+  const R=mulberry32(seed),pts=[];for(let k=0;k<3000;k++){let w=A.map(()=>-Math.log(R()+1e-12));const t=w.reduce((a,b)=>a+b,0);w=w.map(x=>x/t);pts.push(Object.assign({w},stats(w)))}
+  const best=pts.reduce((a,b)=>b.sh>a.sh?b:a),minv=pts.reduce((a,b)=>b.s<a.s?b:a);const balW=[.35,.15,.1,0,.2,.2];const bal=Object.assign({w:balW},stats(balW));
+  function tgt(){return target==="sharpe"?best:target==="minv"?minv:bal}
+  const f=$("#pF");const W=360,H=260,L=40,Rr=8,T=10,B=H-26;const sx=[Math.min(...pts.map(p=>p.s))*.9,Math.max(...pts.map(p=>p.s))*1.05],sy=[Math.min(...pts.map(p=>p.m))*.95,Math.max(...pts.map(p=>p.m))*1.03];
+  const X=v=>L+(v-sx[0])/(sx[1]-sx[0])*(W-L-Rr),Yf=axisY(f,sy[0],sy[1],L,Rr,T,B,W,v=>grp(v,1)+"%");const shs=pts.map(p=>p.sh),lo=Math.min(...shs),hi=Math.max(...shs);
+  pts.forEach(p=>el("circle",{cx:X(p.s).toFixed(1),cy:Yf(p.m).toFixed(1),r:1.8,fill:heat(p.sh,lo,hi)},f));[4,8,12,16,20].forEach(v=>{if(v>=sx[0]&&v<=sx[1])tx(f,X(v),H-6,v+"% risk",{"text-anchor":"middle","font-size":"10"})});
+  function star(p,c,l){const cx=X(p.s),cy=Yf(p.m);el("circle",{cx,cy,r:7,fill:c,stroke:"var(--dt)","stroke-width":1.5},f);tx(f,cx+10,cy-8,l,{fill:"var(--dt)","font-weight":"700","font-size":"10.5"})}
+  star(best,"var(--gold2)","Max Sharpe "+grp(best.sh,2));star(minv,"var(--blue)","Min risk");const bm=el("g",{},f);
+  function drawT(){const t=tgt();bm.innerHTML="";const cx=X(t.s),cy=Yf(t.m);el("circle",{cx,cy,r:11,fill:"none",stroke:"var(--dt)","stroke-width":1.5,"stroke-dasharray":"3 3"},bm);
+    kpis($("#pK"),[["Target",target==="sharpe"?"Max Sharpe":target==="minv"?"Min risk":"60/40 balanced"],["Expected return",grp(t.m,1)+"%","a year"],["Risk (volatility)",grp(t.s,1)+"%","standard deviation"],["Sharpe ratio",grp(t.sh,2),"vs risk-free "+RF+"%","g"],["Portfolios simulated","3,000","long-only"]]);
+    $("#pW").innerHTML=`<thead><tr><th>Asset</th><th>Exp. return</th><th>Risk</th><th>Weight</th></tr></thead><tbody>`+A.map((a,i)=>`<tr><td>${a[0]}</td><td>${a[1]}%</td><td>${a[2]}%</td><td><b>${grp(t.w[i]*100,1)}%</b></td></tr>`).join("")+`</tbody>`}
+  $("#pH").innerHTML=A.map((a,i)=>`<div class="ctl"><label for="ph${i}">${a[0]}<output id="pho${i}">${rs(hold[i])}</output></label><input type="range" id="ph${i}" min="0" max="1500000" step="10000" value="${hold[i]}"></div>`).join("");
+  A.forEach((a,i)=>$("#ph"+i).addEventListener("input",e=>{hold[i]=+e.target.value;$("#pho"+i).textContent=rs(hold[i])}));
+  $("#pTol").addEventListener("input",e=>{tol=+e.target.value;$("#pTolO").textContent=tol+"%"});
+  $$("#pT button").forEach(b=>b.addEventListener("click",()=>{target=b.dataset.t;$$("#pT button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));drawT()}));
+  $("#pRun").addEventListener("click",()=>{const t=tgt(),tot=hold.reduce((a,b)=>a+b,0),log=$("#pLog");if(!tot){log.innerHTML='<span class="x">No holdings entered.</span>';return}
+    const lines=[`<span class="ok">▶ Bot started.</span> Portfolio ${rs(tot)}, target: ${target==="sharpe"?"max Sharpe":target==="minv"?"min risk":"60/40 balanced"}, band ±${tol}%`];let turn=0,trades=0;
+    A.forEach((a,i)=>{const cw=hold[i]/tot,dw=cw-t.w[i];const flag=Math.abs(dw)*100>tol;lines.push(`${flag?'<span class="w">⚑</span>':'<span class="ok">✓</span>'} ${a[0]}: ${grp(cw*100,1)}% vs ${grp(t.w[i]*100,1)}% (${dw>=0?"+":"−"}${grp(Math.abs(dw)*100,1)} pts)`);
+      if(flag){const amt=(t.w[i]-cw)*tot;turn+=Math.abs(amt);trades++;lines.push(`&nbsp;&nbsp;→ <b>${amt>0?"BUY":"SELL"} ${rs(Math.abs(amt))}</b>`)}});
+    lines.push(trades?`<span class="ok">■ ${trades} trade${trades>1?"s":""}, turnover ${rs(turn/2)} (${grp(turn/2/tot*100,1)}% of portfolio).</span>`:`<span class="ok">■ All assets inside the band. No trades needed.</span>`);
+    log.innerHTML="";let k=0;(function step(){if(k<lines.length){log.insertAdjacentHTML("beforeend",lines[k++]+"<br>");log.scrollTop=log.scrollHeight;setTimeout(step,RM?0:90)}})()});
+  drawT()};
+
+
+/* ===== Desk 5: Bonds and credit (illustrative) ===== */
+DESKS.dcm=function(box){
+  const st={cpn:7.5,yrs:10,ytm:7.85,gsec:7.4,freq:1,ebitda:1200,debt:1300,cash:300,intr:100};
+  box.innerHTML=`<div class="dh"><div><h3>Bonds and credit: pricing, duration, rating view</h3><p>Price a corporate bond from its yield, see how sensitive it is to rates, and read the issuer's credit metrics the way a debt capital markets banker would.</p></div><span style="display:flex;gap:8px;align-items:center"><span class="tag">Illustrative bond</span><a class="dl" href="Bond_and_Credit_Model.xlsx" download data-file="xl_bond"><svg><use href="#i-dl"/></svg>Excel model <small>XLSX</small></a></span></div>
+  <div class="kpis" id="bK"></div><div class="dg"><div><div class="panel"><p class="pt">Coupon frequency</p><div class="seg" id="bF"><button data-f="1" aria-pressed="true">Annual</button><button data-f="2" aria-pressed="false">Semi-annual</button></div></div><div class="panel" id="bIn" style="margin-top:12px"><p class="pt">Bond and issuer</p><p class="ps">Price per ₹100 face value; issuer figures in ₹ crore</p></div></div>
+  <div><div class="panel"><p class="pt">Price against yield</p><p class="ps">The curve is convex; the dashed line is the duration estimate at today's yield</p><svg class="chart" id="bC" viewBox="0 0 720 250"></svg></div>
+  <div class="g2"><div class="panel"><p class="pt">Cash flows</p><div class="tw" style="max-height:260px;overflow:auto"><table class="t" id="bT"></table></div></div><div class="panel"><p class="pt">Credit view</p><div id="bR"></div></div></div></div></div>`;
+  $$("#bF button").forEach(b=>b.addEventListener("click",()=>{st.freq=+b.dataset.f;$$("#bF button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  sliders($("#bIn"),[["cpn","Coupon",0,15,.25,v=>grp(v,2)+"%"],["yrs","Years to maturity",1,30,1,v=>v],["ytm","Yield to maturity",2,16,.05,v=>grp(v,2)+"%"],["gsec","Government bond yield, same tenor",4,9,.05,v=>grp(v,2)+"%"],["ebitda","Issuer EBITDA",50,5000,10,v=>crs(v)],["debt","Issuer total debt",0,20000,50,v=>crs(v)],["cash","Issuer cash",0,5000,10,v=>crs(v)],["intr","Issuer interest expense",1,2000,1,v=>crs(v)]],st,draw);
+  function bond(cpn,yrs,y,f){const n=Math.round(yrs*f),c=cpn/f,r=y/100/f;let p=0,mac=0,cx=0;const cfs=[];for(let t=1;t<=n;t++){const cf=c+(t===n?100:0),df=Math.pow(1+r,-t),pv=cf*df;p+=pv;mac+=pv*t/f;cx+=cf*t*(t+1)/Math.pow(1+r,t+2);cfs.push([t/f,cf,df,pv])}
+    const D=mac/p,MD=D/(1+r),C=cx/(p*f*f);return {p,D,MD,C,cfs}}
+  function draw(){const b=bond(st.cpn,st.yrs,st.ytm,st.freq),up=bond(st.cpn,st.yrs,st.ytm+1,st.freq).p,est=b.p*(1-b.MD*.01+.5*b.C*.0001);const sp=(st.ytm-st.gsec)*100;
+    const nd=st.debt-st.cash,lev=nd/st.ebitda,cov=st.ebitda/st.intr;const band=lev<=1&&cov>=8?"AAA to AA":lev<=2.5&&cov>=5?"A":lev<=4&&cov>=3?"BBB":"Below investment grade";
+    kpis($("#bK"),[["Price",rs(b.p,2),b.p>=100?"at a premium to par":"at a discount to par",b.p>=100?"u":"d"],["Current yield",grp(st.cpn/b.p*100,2)+"%","coupon ÷ price"],["Macaulay duration",grp(b.D,2)+" yrs","weighted average time to cash"],["Modified duration",grp(b.MD,2),"≈ % price move for 1% in yield"],["Convexity",grp(b.C,1),"curvature"],["PV01, ₹100 Cr face",lakh(b.MD*b.p*1000),"value of 1 bp"],["Spread",grp(sp,0)+" bps","over government bond",sp<0?"d":"g"]]);
+    const s=$("#bC");s.innerHTML="";const W=720,H=250,L=48,R=10,T=12,B=H-26;const ys=[];for(let y=2;y<=16.001;y+=.25)ys.push([y,bond(st.cpn,st.yrs,y,st.freq).p]);const pv=ys.map(q=>q[1]);
+    const y=axisY(s,Math.min(...pv)*.97,Math.max(...pv)*1.02,L,R,T,B,W,v=>grp(v,0));const x=v=>L+(v-2)/14*(W-L-R);
+    el("polyline",{points:ys.map(q=>x(q[0]).toFixed(1)+","+y(q[1]).toFixed(1)).join(" "),fill:"none",stroke:"var(--blue)","stroke-width":2.4},s);
+    const x0=st.ytm,p0=b.p,sl=-b.MD*p0/100;const tl=[x0-4,x0+4].map(v=>[v,p0+sl*(v-x0)]).map(([a,c])=>[Math.max(2,Math.min(16,a)),p0+sl*(Math.max(2,Math.min(16,a))-x0)]);
+    el("line",{x1:x(tl[0][0]),y1:y(tl[0][1]),x2:x(tl[1][0]),y2:y(tl[1][1]),stroke:"var(--gold2)","stroke-width":1.6,"stroke-dasharray":"6 4"},s);
+    el("circle",{cx:x(x0),cy:y(p0),r:6,fill:"var(--gold2)",stroke:"var(--dt)","stroke-width":1.5},s);tx(s,x(x0)+10,y(p0)-10,rs(p0,2)+" at "+grp(x0,2)+"%",{fill:"var(--dt)","font-weight":"700"});
+    [2,4,6,8,10,12,14,16].forEach(v=>tx(s,x(v),H-6,v+"%",{"text-anchor":"middle","font-size":"10"}));
+    $("#bT").innerHTML=`<thead><tr><th>Year</th><th>Cash flow</th><th>Discount factor</th><th>PV</th></tr></thead><tbody>`+b.cfs.map(c=>`<tr><td>${grp(c[0],1)}</td><td>${grp(c[1],2)}</td><td>${grp(c[2],4)}</td><td>${grp(c[3],2)}</td></tr>`).join("")+`<tr class="tot"><td>Price</td><td></td><td></td><td>${grp(b.p,2)}</td></tr></tbody>`;
+    $("#bR").innerHTML=`<table class="t"><tbody><tr><td>Net debt</td><td>${crs(nd)}</td></tr><tr><td>Net debt / EBITDA</td><td>${grp(lev,2)}x</td></tr><tr><td>Interest cover (EBITDA / interest)</td><td>${grp(cov,1)}x</td></tr><tr class="tot"><td>Indicative rating band</td><td>${band}</td></tr><tr><td>If yields rise by 1%</td><td>${rs(up,2)} (${grp((up/b.p-1)*100,2)}%)</td></tr><tr><td>Duration and convexity estimate</td><td>${rs(est,2)}</td></tr></tbody></table><p class="nt">The rating band is a simple teaching heuristic on leverage and interest cover, not an agency methodology. Rating agencies also weigh business risk, scale, cash flow and liquidity.</p>`}
+  draw()};
+
+
+/* ===== Desk: Project finance, 100 MW solar (illustrative) ===== */
+DESKS.pf=function(box){
+  const st={mw:100,cuf:24,tariff:2.6,capex:4,om:0.06,gear:75,rate:9,tenor:18,dscr:1.25,sculpt:0};
+  box.innerHTML=`<div class="dh"><div><h3>Project finance: a 100 MW solar plant</h3><p>Size the loan the way infrastructure lenders do: from cash available for debt service and a minimum debt service coverage ratio (DSCR). Switch between annuity and sculpted repayment and see why lenders sculpt.</p></div><span style="display:flex;gap:8px;align-items:center"><span class="tag">Illustrative project</span>${'<a class="dl" href="Project_Finance_Model_Solar.xlsx" download data-file="xl_pf"><svg><use href="#i-dl"/></svg>Excel model <small>XLSX</small></a>'}</span></div>
+  <div class="kpis" id="pfK"></div><div class="dg"><div><div class="panel"><p class="pt">Repayment profile</p><div class="seg" id="pfS"><button data-s="0" aria-pressed="true">Annuity</button><button data-s="1" aria-pressed="false">Sculpted to DSCR</button></div></div><div class="panel" id="pfIn" style="margin-top:12px"><p class="pt">Project and loan</p><p class="ps">₹ crore unless stated; 25-year power purchase agreement</p></div></div>
+  <div><div class="panel"><p class="pt">CFADS against debt service, and DSCR</p><p class="ps">Bars: cash available for debt service and debt service; line: DSCR against the lenders' minimum</p><svg class="chart" id="pfC" viewBox="0 0 720 260"></svg><div class="lg"><span><i style="background:var(--gold2)"></i>CFADS</span><span><i style="background:var(--blue)"></i>Debt service</span><span><i style="background:var(--dt)"></i>DSCR</span><span><i style="background:var(--dn)"></i>Minimum DSCR</span></div></div>
+  <div class="panel" style="margin-top:12px"><p class="pt">What it means</p><p class="nt" id="pfN" style="font-size:.85rem"></p></div></div></div>`;
+  $$("#pfS button").forEach(b=>b.addEventListener("click",()=>{st.sculpt=+b.dataset.s;$$("#pfS button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  sliders($("#pfIn"),[["cuf","Capacity utilisation factor",15,32,.5,v=>grp(v,1)+"%"],["tariff","Tariff, ₹ per kWh",2,5,.05,v=>"₹"+grp(v,2)],["capex","Capex, ₹ crore per MW",3,6,.1,v=>"₹"+grp(v,1)+" Cr"],["gear","Debt share of capex",50,85,1,v=>v+"%"],["rate","Interest rate",7,12,.1,v=>grp(v,1)+"%"],["tenor","Loan tenor, years",10,22,1,v=>v],["dscr","Minimum DSCR",1.1,1.5,.01,v=>grp(v,2)+"x"]],st,draw);
+  function irr(cf){let lo=-.9,hi=1;const npv=r=>cf.reduce((s,c,i)=>s+c/Math.pow(1+r,i),0);if(npv(lo)*npv(hi)>0)return NaN;for(let k=0;k<100;k++){const m=(lo+hi)/2;if(npv(lo)*npv(m)<=0)hi=m;else lo=m}return (lo+hi)/2}
+  function run(){const N=25,capex=st.mw*st.capex,debt0=capex*st.gear/100,r=st.rate/100,tax=.2517,dep=capex/25,ds=debt0*r/(1-Math.pow(1+r,-st.tenor));
+    const yr=[];for(let t=1;t<=N;t++){const gen=st.mw*8760*st.cuf/100*Math.pow(1-.005,t-1)/1000;const rev=gen*st.tariff/10,om=st.mw*st.om*Math.pow(1.035,t-1),ebitda=rev-om;yr.push({t,rev,ebitda})}
+    // sculpted: debt service = CFADS/DSCR, iterate tax on interest
+    let debt=debt0;const rows=[];let opening=debt0;
+    for(const y of yr){let interest=opening*r,service,principal,tx,cfads;
+      if(y.t<=st.tenor){if(st.sculpt){tx=Math.max(0,y.ebitda-dep-interest)*tax;cfads=y.ebitda-tx;principal=Math.min(opening,Math.max(0,cfads/st.dscr-interest));if(y.t===st.tenor)principal=opening;service=interest+principal}else{service=ds;principal=service-interest;tx=Math.max(0,y.ebitda-dep-interest)*tax;cfads=y.ebitda-tx}}
+      else{interest=0;principal=0;service=0;tx=Math.max(0,y.ebitda-dep)*tax;cfads=y.ebitda-tx}
+      tx=Math.max(0,y.ebitda-dep-interest)*tax;cfads=y.ebitda-tx;rows.push({t:y.t,rev:y.rev,ebitda:y.ebitda,cfads,service,dscr:service>0?cfads/service:null,eq:cfads-service});opening=Math.max(0,opening-principal)}
+    const d=rows.filter(x=>x.dscr!=null).map(x=>x.dscr);const minD=Math.min(...d);
+    let pv=0;rows.forEach(x=>{if(x.t<=st.tenor)pv+=x.cfads/Math.pow(1+r,x.t)});const cap=pv/st.dscr;
+    const eqIrr=irr([-(capex-debt0),...rows.map(x=>x.eq)]);const prIrr=irr([-capex,...rows.map(x=>x.ebitda-Math.max(0,x.ebitda-dep)*tax)]);
+    return {rows,minD,avgD:d.reduce((s,v)=>s+v,0)/d.length,cap,capex,debt0,eqIrr,prIrr,leftover:opening}}
+  function draw(){const o=run();const ok=o.minD>=st.dscr-1e-6&&o.leftover<1;
+    kpis($("#pfK"),[["Capex",crs(o.capex)],["Debt raised",crs(o.debt0),st.gear+"% gearing"],["Minimum DSCR",grp(o.minD,2)+"x",ok?"covenant met":"below "+grp(st.dscr,2)+"x",ok?"u":"d"],["Debt capacity at minimum DSCR",crs(o.cap),"PV of CFADS ÷ DSCR",o.cap>=o.debt0?"u":"d"],["Equity IRR",isNaN(o.eqIrr)?"n/a":pc(o.eqIrr*100,1),"post-tax"],["Project IRR",isNaN(o.prIrr)?"n/a":pc(o.prIrr*100,1),"unlevered, post-tax"]]);
+    const s=$("#pfC");s.innerHTML="";const W=720,H=260,L=46,R=40,T=10,B=H-24;const mx=Math.max(...o.rows.map(x=>Math.max(x.cfads,x.service)))*1.1;const y=axisY(s,0,mx,L,R,T,B,W,v=>grp(v,0));const gw=(W-L-R)/o.rows.length;
+    o.rows.forEach((x,i)=>{const bx=L+i*gw+1;el("rect",{x:bx,y:y(x.cfads),width:gw/2-1,height:B-y(x.cfads),fill:"var(--gold2)",rx:1},s);if(x.service>0)el("rect",{x:bx+gw/2,y:y(x.service),width:gw/2-2,height:B-y(x.service),fill:"var(--blue)",rx:1},s);if(i%4===0)tx(s,bx+gw/2,H-8,"Y"+x.t,{"text-anchor":"middle","font-size":"10"})});
+    const dmax=Math.max(2,...o.rows.filter(x=>x.dscr).map(x=>x.dscr));const yd=v=>T+(dmax-v)/(dmax-0.8)*(B-T);
+    const pts=o.rows.filter(x=>x.dscr).map((x,i)=>(L+(x.t-.5)*gw).toFixed(1)+","+yd(x.dscr).toFixed(1)).join(" ");el("polyline",{points:pts,fill:"none",stroke:"var(--dt)","stroke-width":2.2},s);
+    el("line",{x1:L,x2:W-R,y1:yd(st.dscr),y2:yd(st.dscr),stroke:"var(--dn)","stroke-dasharray":"6 4"},s);[1,1.5,2].filter(v=>v<=dmax&&Math.abs(v-st.dscr)>.08).forEach(v=>tx(s,W-R+4,yd(v)+4,grp(v,1)+"x",{fill:"var(--dm)","font-size":"10"}));tx(s,W-R+2,T+2,"DSCR",{fill:"var(--dm)","font-size":"9"});tx(s,W-R+4,yd(st.dscr)+4,grp(st.dscr,2)+"x",{fill:"var(--dn)","font-weight":"700"});
+    $("#pfN").innerHTML=st.sculpt?`Sculpted repayment sets each year's debt service at CFADS ÷ ${grp(st.dscr,2)}x, so coverage stays flat and the loan fits the plant's falling output and rising costs. Debt capacity at this DSCR is ${crs(o.cap)} against ${crs(o.debt0)} raised.`:`With equal annuity payments, coverage starts at ${grp(o.rows[0].dscr,2)}x and falls to ${grp(o.minD,2)}x as panels degrade, O&amp;M costs rise and tax grows as interest shrinks. ${ok?"The covenant still holds.":"The covenant breaks in later years, which is why lenders sculpt repayments to cash flow."}`}
+  draw()};
+
+/* ===== Desk: EBP book building and allotment (illustrative bids) ===== */
+DESKS.ebp=function(box){
+  const RT={"AAA":{sp:45,anc:30},"AA+":{sp:110,anc:30},"AA":{sp:150,anc:30},"A":{sp:300,anc:40}};
+  const TYPES=[["Mutual fund",40,160,-4],["Insurer",50,250,2],["PF trust",10,80,6],["Bank treasury",50,200,0],["Corporate treasury",10,60,-2]];
+  const st={base:500,gs:500,gsec:7.40,tone:0,dem:1.6,rating:"AAA",method:"uniform",take:1,seed:7};
+  box.innerHTML=`<div class="dh"><div><h3>EBP book: bids, cut-off yield and allotment</h3><p>Run a private placement the way it happens on the exchanges' electronic book platform: set the issue, read the book, find the cut-off yield and allot. The platform is compulsory for issues of &#8377;20 crore or more since May 2025.</p></div><span class="tag">Illustrative bids</span></div>
+  <div class="kpis" id="eK"></div>
+  <div class="dg"><div><div class="panel"><p class="pt">Issuer rating</p><div class="chips" id="eR">${Object.keys(RT).map(r=>`<button data-r="${r}" aria-pressed="${r==="AAA"}">${r}</button>`).join("")}</div>
+      <p class="pt">Allotment basis</p><div class="chips" id="eM"><button data-m="uniform" aria-pressed="true">Uniform yield</button><button data-m="multiple" aria-pressed="false">Multiple yield</button></div>
+      <p class="pt">Green shoe</p><div class="chips" id="eG"><button data-g="1" aria-pressed="true">Retain</button><button data-g="0" aria-pressed="false">Base only</button></div></div>
+    <div class="panel" id="eIn" style="margin-top:12px"><p class="pt">Issue and market</p><p class="ps">&#8377; crore; yields in %</p></div>
+    <button class="btn" id="eNew" style="width:100%;justify-content:center;margin-top:12px">Run a new book</button></div>
+  <div><div class="panel"><p class="pt">The book: bids stacked from the lowest yield up</p><p class="ps">The cut-off is the yield at which the amount the issuer keeps is filled. Gold: accepted; grey: rejected</p><svg class="chart" id="eC" viewBox="0 0 720 260"></svg></div>
+    <div class="panel" style="margin-top:12px"><p class="pt">Bids and allotment</p><div class="tw" style="max-height:300px;overflow:auto"><table class="t" id="eT"></table></div><p class="nt" id="eN"></p></div></div></div>`;
+  const segs=(id,key,attr,cast)=>$$("#"+id+" button").forEach(b=>b.addEventListener("click",()=>{st[key]=cast(b.dataset[attr]);$$("#"+id+" button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  segs("eR","rating","r",v=>v);segs("eM","method","m",v=>v);segs("eG","take","g",v=>+v);
+  sliders($("#eIn"),[["base","Base issue",20,2000,10,v=>crs(v)],["gs","Green shoe",0,2000,10,v=>crs(v)],["gsec","G-sec yield, same tenor",5.5,9,.05,v=>grp(v,2)+"%"],["tone","Market tone vs fair yield",-30,30,1,v=>(v>0?"+":"")+v+" bps"],["dem","Investor demand",.5,3,.1,v=>grp(v,1)+"x"]],st,draw);
+  $("#eNew").addEventListener("click",()=>{st.seed++;draw()});
+  function book(){const R=mulberry32(st.seed*97+13),fair=st.gsec+RT[st.rating].sp/100,bids=[],cnt={};
+    for(let k=0;k<16;k++){const ty=TYPES[Math.floor(R()*TYPES.length)];cnt[ty[0]]=(cnt[ty[0]]||0)+1;
+      const amt=Math.max(5,Math.round((ty[1]+R()*(ty[2]-ty[1]))*st.dem/5)*5);
+      const y=Math.round((fair+st.tone/100+ty[3]/100+gauss(R)*.07)*100)/100;
+      bids.push({who:ty[0]+" "+String.fromCharCode(64+cnt[ty[0]]),type:ty[0],y,amt})}
+    bids.sort((a,b)=>a.y-b.y||b.amt-a.amt);return {fair,bids}}
+  function draw(){const {fair,bids}=book(),gsOk=st.gs<=5*st.base,keep=st.base+(st.take?Math.min(st.gs,5*st.base):0);
+    const total=bids.reduce((a,b)=>a+b.amt,0);let cum=0,cut=null;
+    for(const b of bids){if(cum+b.amt>=keep){cut=b.y;break}cum+=b.amt}
+    if(cut===null)cut=bids[bids.length-1].y;
+    const under=bids.filter(b=>b.y<cut).reduce((a,b)=>a+b.amt,0),at=bids.filter(b=>b.y===cut).reduce((a,b)=>a+b.amt,0);
+    const rem=Math.max(0,Math.min(keep,total)-under),ratio=at?Math.min(1,rem/at):0;
+    bids.forEach(b=>{b.al=b.y<cut?b.amt:b.y===cut?b.amt*ratio:0;b.s=b.y<cut?"Full":b.y===cut?(ratio>=.9999?"Full":"Pro rata "+grp(ratio*100,0)+"%"):"Rejected"});
+    const raised=bids.reduce((a,b)=>a+b.al,0),wavg=raised?bids.reduce((a,b)=>a+b.al*b.y,0)/raised:cut,cost=st.method==="uniform"?cut:wavg;
+    const anc=RT[st.rating].anc;
+    kpis($("#eK"),[["Bids received",crs(total),bids.length+" bids"],["Coverage",grp(total/st.base,2)+"x","of the base issue",total>=st.base?"u":"d"],["Cut-off yield",grp(cut,2)+"%","spread "+grp((cut-st.gsec)*100,0)+" bps over G-sec","g"],["Amount raised",crs(raised),raised<keep?"short of "+crs(keep):"as planned",raised<keep?"d":""],["Issuer's cost",grp(cost,2)+"%",st.method==="uniform"?"everyone at the cut-off":"each at its own bid"],["Anchor room",crs(st.base*anc/100),"up to "+anc+"% of the base"]]);
+    const s=$("#eC");s.innerHTML="";const nar=(s.getBoundingClientRect().width||720)<520,W=nar?400:720,H=nar?300:260,L=nar?44:56,Rr=nar?8:14,T=12,B=H-28;s.setAttribute("viewBox",`0 0 ${W} ${H}`);
+    const ylo=Math.min(bids[0].y,cut)-.05,yhi=Math.max(bids[bids.length-1].y,cut)+.05,amax=Math.max(total,keep)*1.08;
+    const Y=axisY(s,0,amax,L,Rr,T,B,W,v=>grp(v,0));const X=v=>L+(v-ylo)/(yhi-ylo)*(W-L-Rr);
+    for(let v=Math.ceil(ylo*20)/20;v<=yhi+1e-9;v+=.05){if(Math.round(v*100)%10===0)tx(s,X(v),H-8,grp(v,2)+"%",{"text-anchor":"middle","font-size":"10"})}
+    let c0=0;bids.forEach(b=>{const x0=X(b.y)-5,w=10,y1=Y(c0+b.amt),y0=Y(c0);el("rect",{x:x0,y:y1,width:w,height:Math.max(1,y0-y1),fill:b.al>0?"var(--gold2)":"var(--dm)",opacity:b.al>0?.9:.35},s);
+      el("line",{x1:X(b.y),x2:X(b.y),y1:y0,y2:B,stroke:"var(--dl)"},s);c0+=b.amt});
+    let pts=[[X(ylo),Y(0)]],cc=0;bids.forEach(b=>{pts.push([X(b.y),Y(cc)]);cc+=b.amt;pts.push([X(b.y),Y(cc)])});pts.push([X(yhi),Y(cc)]);
+    el("polyline",{points:pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" "),fill:"none",stroke:"var(--blue)","stroke-width":2},s);
+    el("line",{x1:L,x2:W-Rr,y1:Y(keep),y2:Y(keep),stroke:"var(--dt)","stroke-dasharray":"6 4","stroke-width":1.3},s);tx(s,L+6,Y(keep)-6,"Issuer keeps "+crs(keep),{fill:"var(--dt)","font-weight":"700"});
+    el("line",{x1:X(cut),x2:X(cut),y1:T,y2:B,stroke:"var(--gold2)","stroke-width":2},s);const cr=X(cut)>W*.7;tx(s,X(cut)+(cr?-6:6),T+12,"Cut-off "+grp(cut,2)+"%",{fill:"var(--dt)","font-weight":"700","text-anchor":cr?"end":"start"});
+    el("line",{x1:X(fair),x2:X(fair),y1:T,y2:B,stroke:"var(--dm)","stroke-dasharray":"2 4"},s);tx(s,X(fair)+4,B-6,"fair "+grp(fair,2)+"%",{"font-size":"10"});
+    $("#eT").innerHTML=`<thead><tr><th>Bidder</th><th>Bid yield</th><th>Bid</th><th>Allotted</th><th>Result</th></tr></thead><tbody>`+bids.map(b=>`<tr><td>${b.who}</td><td>${grp(b.y,2)}%</td><td>${crs(b.amt)}</td><td>${crs(b.al,b.al%1?1:0)}</td><td>${b.s}</td></tr>`).join("")+`<tr class="tot"><td>Total</td><td>${grp(cost,2)}%</td><td>${crs(total)}</td><td>${crs(raised,raised%1?1:0)}</td><td></td></tr></tbody>`;
+    $("#eN").innerHTML=(gsOk?"":"<b>Green shoe above 5 times the base is not allowed; capped at "+crs(5*st.base)+". </b>")+"Fair yield = G-sec plus an illustrative spread for the rating (AAA 45 bps, AA+ 110, AA 150, A 300). Bids at the cut-off are allotted pro rata. Anchors may take up to 30% of the base for AAA to AA-, 40% for A ratings; settlement is T+1 through the clearing corporation."}
+  draw()};
+
+
+/* ===== Desk: Retirement fund (PF trust) portfolio vs the investment pattern ===== */
+DESKS.rb=function(box){
+  const CAT=[["g","Government securities","G-secs, state loans, gilt funds",45,50,7.0,"Government securities","G-secs, SDLs"],["d","Debt and bank deposits","AAA/AA+ bonds, PSU bonds, multilateral rupee bonds",35,45,4.5,"Debt and deposits","Debt, deposits"],["m","Money market","T-bills, CP, CDs",0,5,.25,"Money market","Money market"],["e","Equity","Shares, ETFs, index funds",5,15,0,"Equity","Equity"],["a","Asset-backed, REITs, InvITs, AIFs","Category I and II AIFs",0,5,3,"ABS, REITs, InvITs, AIFs","ABS, InvITs, AIFs"]];
+  const st={corp:1000,g:48,d:40,e:8,a:2,yg:7.40,yd:7.85,ym:6.00,ye:12,ya:8.5,hur:8.25,shock:25,acc:"htm"};
+  box.innerHTML=`<div class="dh"><div><h3>PF trust: investment pattern, yield and the 8.25% hurdle</h3><p>Build a retirement fund's portfolio, check it against the investment pattern, and see whether it earns enough to credit EPFO's rate, what the employer must top up, and what a rate shock does.</p></div><span class="tag">Illustrative trust</span></div>
+  <div class="kpis" id="rK"></div>
+  <div class="dg"><div><div class="panel"><p class="pt">Accounting</p><div class="chips" id="rA"><button data-a="htm" aria-pressed="true">Hold to maturity</button><button data-a="mtm" aria-pressed="false">Mark to market</button></div><div id="rIn1"></div></div>
+    <div class="panel" id="rIn2" style="margin-top:12px"><p class="pt">Allocation, % of corpus</p><p class="ps">Money market takes the balance</p></div>
+    <div class="panel" id="rIn3" style="margin-top:12px"><p class="pt">Yields, % a year</p><p class="ps">Equity is an expected return, not income</p></div></div>
+  <div><div class="panel"><p class="pt">Pattern check</p><p class="ps">Shaded band = allowed range; bar = this portfolio (red if outside the band)</p><svg class="chart" id="rC" viewBox="0 0 720 230"></svg></div>
+    <div class="g2"><div class="panel"><p class="pt">Where the yield comes from</p><div class="tw"><table class="t" id="rT"></table></div></div><div class="panel"><p class="pt">What closes the gap</p><div id="rL"></div></div></div></div></div>
+  <p class="nt">Bands: Ministry of Finance pattern for non-government PF, superannuation and gratuity funds (2015; AIFs added 2021; rupee bonds of IBRD, IFC, ADB and NDB allowed in September 2026). Budget 2026 removed the tax rules' 50% cap on government securities for PF trusts, so confirm which bands a trust now follows. Trusts must credit at least EPFO's rate (8.25% for 2025-26) and may not declare more than 2 points above it.</p>`;
+  $$("#rA button").forEach(b=>b.addEventListener("click",()=>{st.acc=b.dataset.a;$$("#rA button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  sliders($("#rIn1"),[["corp","Corpus",100,10000,50,v=>crs(v)],["hur","Rate to credit (EPFO)",7.5,9,.05,v=>grp(v,2)+"%"],["shock","Rate shock",-100,100,5,v=>(v>0?"+":"")+v+" bps"]],st,draw);
+  sliders($("#rIn2"),[["g","Government securities",30,65,1,v=>v+"%"],["d","Debt and bank deposits",15,55,1,v=>v+"%"],["e","Equity",0,20,1,v=>v+"%"],["a","Asset-backed, REITs, InvITs, AIFs",0,8,1,v=>v+"%"]],st,draw);
+  sliders($("#rIn3"),[["yg","Government securities",6,9,.05,v=>grp(v,2)+"%"],["yd","Debt and bank deposits",6.5,10,.05,v=>grp(v,2)+"%"],["ym","Money market",4,8,.05,v=>grp(v,2)+"%"],["ye","Equity (expected)",0,18,.5,v=>grp(v,1)+"%"],["ya","Asset-backed, InvITs, AIFs",6,12,.1,v=>grp(v,1)+"%"]],st,draw);
+  function draw(){const m=100-st.g-st.d-st.e-st.a;const W={g:st.g,d:st.d,m:m,e:st.e,a:st.a},Yd={g:st.yg,d:st.yd,m:st.ym,e:st.ye,a:st.ya};
+    const over=m<0,tw=CAT.reduce((s,c)=>s+Math.max(0,W[c[0]]),0)||1;const bl=CAT.reduce((s,c)=>s+Math.max(0,W[c[0]])/tw*Yd[c[0]],0);const gap=(bl-st.hur)*100;const top=Math.max(0,st.hur-bl)/100*st.corp;
+    const dur=CAT.reduce((s,c)=>s+Math.max(0,W[c[0]])/tw*c[5],0);const hit=-dur*st.shock/10000*st.corp;
+    const br=CAT.filter(c=>W[c[0]]<c[3]-1e-9||W[c[0]]>c[4]+1e-9);
+    kpis($("#rK"),[["Blended yield",grp(bl,2)+"%","on the whole corpus"],["Gap to "+grp(st.hur,2)+"%",(gap>=0?"+":"−")+grp(Math.abs(gap),0)+" bps",gap>=0?"covers the credit":"short of the credit",gap>=0?"u":"d"],["Employer top-up",top>0?crs(top,1):"None",top>0?"a year, to credit "+grp(st.hur,2)+"%":"income covers the rate",top>0?"d":"u"],["Portfolio duration",grp(dur,2)+" yrs","fixed-income weighted"],["Shock of "+(st.shock>0?"+":"")+st.shock+" bps",(hit>=0?"+":"−")+crs(Math.abs(hit),1),st.acc==="htm"?"not booked unless sold":"marked through the fund",st.acc==="mtm"&&hit<0?"d":""],["Pattern check",over?"Over 100%":br.length?br.length+" breach"+(br.length>1?"es":""):"Compliant",over?"weights scaled to 100% for the yield":br.length?br.map(c=>c[1]).join(", "):"all five bands met",over||br.length?"d":"u"]]);
+    const s=$("#rC");s.innerHTML="";const nar=(s.getBoundingClientRect().width||720)<520,max=70;
+    if(nar){const Wn=360,L=6,RX=354,T=4,rh=58,X=v=>L+v/max*(RX-L);s.setAttribute("viewBox",`0 0 ${Wn} ${T+rh*5+22}`);
+      [0,10,20,30,40,50,60,70].forEach(v=>{el("line",{x1:X(v),x2:X(v),y1:T+20,y2:T+rh*5,stroke:"var(--dl)"},s);if(v%20===0)tx(s,X(v),T+rh*5+16,v+"%",{"text-anchor":v===0?"start":"middle","font-size":"11"})});
+      CAT.forEach((c,i)=>{const y=T+i*rh,w=W[c[0]],bad=w<c[3]-1e-9||w>c[4]+1e-9;tx(s,L,y+15,c[6],{fill:"var(--dt)","font-size":"13","font-weight":"600"});
+        tx(s,RX,y+15,grp(w,0)+"%  ·  band "+c[3]+"–"+c[4]+"%",{"text-anchor":"end",fill:bad?"var(--dn)":"var(--dt)","font-weight":"700","font-size":"12"});
+        el("rect",{x:X(c[3]),y:y+22,width:Math.max(2,X(c[4])-X(c[3])),height:24,fill:"var(--goldt)",stroke:"var(--gold2)","stroke-dasharray":"3 3"},s);
+        el("rect",{x:X(0),y:y+29,width:Math.max(0,X(Math.min(max,Math.max(0,w)))-X(0)),height:10,rx:3,fill:bad?"var(--dn)":"var(--up)"},s)})}
+    else{const H=230,L=170,RX=560,T=10,rh=38,X=v=>L+v/max*(RX-L);s.setAttribute("viewBox","0 0 720 230");
+
+    [0,10,20,30,40,50,60,70].forEach(v=>{el("line",{x1:X(v),x2:X(v),y1:T,y2:T+rh*5,stroke:"var(--dl)"},s);tx(s,X(v),H-10,v+"%",{"text-anchor":"middle","font-size":"10"})});
+    tx(s,RX+16,H-10,"This portfolio · allowed band",{"font-size":"10"});
+    CAT.forEach((c,i)=>{const y=T+i*rh,w=W[c[0]],bad=w<c[3]-1e-9||w>c[4]+1e-9;tx(s,L-10,y+rh/2+4,c[6],{"text-anchor":"end",fill:"var(--dt)","font-size":"11.5"});
+      el("rect",{x:X(c[3]),y:y+5,width:Math.max(2,X(c[4])-X(c[3])),height:rh-10,fill:"var(--goldt)",stroke:"var(--gold2)","stroke-dasharray":"3 3"},s);
+      el("rect",{x:X(0),y:y+rh/2-5,width:Math.max(0,X(Math.min(max,Math.max(0,w)))-X(0)),height:10,rx:3,fill:bad?"var(--dn)":"var(--up)"},s);
+      tx(s,RX+16,y+rh/2+4,grp(w,0)+"%  ·  "+c[3]+"–"+c[4]+"%",{fill:bad?"var(--dn)":"var(--dt)","font-weight":"700","font-size":"11.5"})});}
+    $("#rT").innerHTML=`<thead><tr><th>Bucket</th><th>Weight</th><th>Yield</th><th>Adds</th></tr></thead><tbody>`+CAT.map(c=>`<tr><td>${c[7]}</td><td>${grp(W[c[0]],0)}%</td><td>${grp(Yd[c[0]],2)}%</td><td>${grp(Math.max(0,W[c[0]])*Yd[c[0]],0)} bps</td></tr>`).join("")+`<tr class="tot"><td>Portfolio</td><td>${grp(st.g+st.d+st.e+st.a+Math.max(0,m),0)}%</td><td>${grp(bl,2)}%</td><td>${grp(bl*100,0)} bps</td></tr></tbody>`;
+    const need=st.d>0?(st.hur-(bl-st.d/100*st.yd))/(st.d/100):NaN;const sh5=5*(st.yd-st.yg),eq=Math.max(0,15-st.e)*(st.ye-st.yg);
+    $("#rL").innerHTML=`<table class="t"><tbody><tr><td>+10 bps on the debt bucket</td><td>+${grp(st.d/10,1)} bps</td></tr><tr><td>Move 5 points from G-secs to debt</td><td>${sh5>=0?"+":"−"}${grp(Math.abs(sh5),1)} bps</td></tr><tr><td>Raise equity to 15%, from G-secs</td><td>${eq>=0?"+":"−"}${grp(Math.abs(eq),1)} bps</td></tr><tr class="tot"><td>Debt yield needed at this mix</td><td>${isFinite(need)?grp(need,2)+"%":"n/a"}</td></tr></tbody></table><p class="nt">Highest rate the trust may declare: ${grp(st.hur+2,2)}% (EPFO rate + 2 points). Shifting into debt or equity must stay inside the bands, and higher yield usually means more credit or market risk.</p>`}
+  draw()};
+
+
+/* ===== Desk: Technical research lab (practice series or your own prices) ===== */
+DESKS.ta=function(box){
+  const SER={up:{n:"Uptrend",p0:1000,mu:.0009,vol:.011},down:{n:"Downtrend",p0:1000,mu:-.0008,vol:.012},range:{n:"Range",p0:1000,mu:0,vol:.009,mr:.06},brk:{n:"Breakout",p0:1000,mu:0,vol:.006,mr:.08,brk:200}};
+  const st={k:"up",seed:5,on:{s20:1,s50:1,s200:1,bb:1},yld:0,user:null};
+  box.innerHTML=`<div class="dh"><div><h3>Technical research lab: trend, levels, momentum</h3><p>Read a chart the way a research desk does: moving averages, Bollinger Bands, RSI and MACD, then a written call with a stop-loss. Practise on generated series, or paste real closing prices from any chart.</p></div><span class="tag">Practice data</span></div>
+  <div class="kpis" id="tK"></div>
+  <div class="dg"><div><div class="panel"><p class="pt">Series</p><div class="chips" id="tS">${Object.keys(SER).map(k=>`<button data-k="${k}" aria-pressed="${k==="up"}">${SER[k].n}</button>`).join("")}<button data-k="user" aria-pressed="false">My prices</button></div>
+      <p class="pt">Show</p><div class="chips" id="tO"><button data-o="s20" aria-pressed="true">20-day</button><button data-o="s50" aria-pressed="true">50-day</button><button data-o="s200" aria-pressed="true">200-day</button><button data-o="bb" aria-pressed="true">Bollinger</button></div>
+      <p class="pt">This series is</p><div class="chips" id="tY"><button data-y="0" aria-pressed="true">A price</button><button data-y="1" aria-pressed="false">A yield</button></div>
+      <button class="btn" id="tNew" style="width:100%;justify-content:center">New practice series</button></div>
+    <div class="panel" style="margin-top:12px"><p class="pt">Paste closing prices</p><p class="ps">Oldest first, one per line or separated by spaces; at least 40 values (200 for the 200-day average)</p><textarea id="tP" rows="5" style="width:100%;box-sizing:border-box;background:var(--d0);color:var(--dt);border:1px solid var(--dl);border-radius:8px;padding:8px;font:inherit;font-size:.82rem" placeholder="e.g. 22510, 22648, 22590, ..."></textarea><button class="btn ghost" id="tGo" style="width:100%;justify-content:center;margin-top:8px;color:var(--dt);border-color:var(--dl)">Analyse my prices</button><p class="nt" id="tPm"></p></div></div>
+  <div><div class="panel"><p class="pt" id="tTitle">Price, moving averages and Bollinger Bands</p><svg class="chart" id="tC" viewBox="0 0 720 280"></svg></div>
+    <div class="g2"><div class="panel"><p class="pt">RSI (14)</p><svg class="chart" id="tR" viewBox="0 0 360 130"></svg></div><div class="panel"><p class="pt">MACD (12, 26, 9)</p><svg class="chart" id="tM" viewBox="0 0 360 130"></svg></div></div>
+    <div class="panel" style="margin-top:12px"><p class="pt">The reading, in the desk's order</p><div id="tTxt" style="font-size:.9rem;line-height:1.55;color:var(--dt)"></div></div></div></div>`;
+  function gen(k,seed){const c=SER[k],R=mulberry32(seed*131+7),n=260,out=[];let p=c.p0,anchor=c.p0;
+    for(let i=0;i<n;i++){let mu=c.mu,vol=c.vol;if(c.brk&&i>=c.brk){mu=.004;vol=.013}
+      const pull=c.mr&&(!c.brk||i<c.brk)?c.mr*(Math.log(anchor)-Math.log(p)):0;p=p*Math.exp(mu+pull+vol*gauss(R));out.push(p)}return out}
+  const sma=(a,n)=>a.map((_,i)=>i<n-1?null:a.slice(i-n+1,i+1).reduce((x,y)=>x+y,0)/n);
+  const ema=(a,n)=>{const k=2/(n+1),o=[];let e=null;a.forEach((v,i)=>{if(v==null){o.push(null);return}e=e==null?v:v*k+e*(1-k);o.push(e)});return o};
+  function rsi(a,n){const o=Array(a.length).fill(null);let g=0,l=0;for(let i=1;i<a.length;i++){const d=a[i]-a[i-1],up=Math.max(d,0),dn=Math.max(-d,0);
+      if(i<=n){g+=up;l+=dn;if(i===n){g/=n;l/=n;o[i]=l===0?100:100-100/(1+g/l)}}else{g=(g*(n-1)+up)/n;l=(l*(n-1)+dn)/n;o[i]=l===0?100:100-100/(1+g/l)}}return o}
+  function sd(a,n){return a.map((_,i)=>{if(i<n-1)return null;const w=a.slice(i-n+1,i+1),m=w.reduce((x,y)=>x+y,0)/n;return Math.sqrt(w.reduce((x,y)=>x+(y-m)*(y-m),0)/n)})}
+  const dec=v=>v<20?2:v<1000?1:0;
+  function series(){return st.k==="user"&&st.user?st.user:gen(st.k==="user"?"up":st.k,st.seed)}
+  function line(svg,arr,X,Y,attrs){const pts=[];arr.forEach((v,i)=>{if(v!=null&&isFinite(v))pts.push(X(i).toFixed(1)+","+Y(v).toFixed(1))});if(pts.length>1)el("polyline",Object.assign({points:pts.join(" "),fill:"none"},attrs),svg)}
+  function draw(){const P=series(),n=P.length,s20=sma(P,20),s50=sma(P,50),s200=n>=200?sma(P,200):P.map(()=>null),sd20=sd(P,20);
+    const up=s20.map((m,i)=>m==null?null:m+2*sd20[i]),lo=s20.map((m,i)=>m==null?null:m-2*sd20[i]),r=rsi(P,14);
+    const e12=ema(P,12),e26=ema(P,26),mac=P.map((_,i)=>i<25?null:e12[i]-e26[i]),sig=ema(mac,9),hist=mac.map((v,i)=>v==null||sig[i]==null?null:v-sig[i]);
+    const last=P[n-1],d=dec(last),f=v=>grp(v,d);const w20=P.slice(-20),sup=Math.min(...w20),res=Math.max(...w20);
+    const bw=s20.map((m,i)=>m==null?null:(up[i]-lo[i])/m),bwl=bw.slice(-120).filter(v=>v!=null),bwp=bwl.length?bwl.filter(v=>v<=bw[n-1]).length/bwl.length*100:NaN;
+    const ch20=(last/P[n-21]-1)*100,v50=s50[n-1]!=null?(last/s50[n-1]-1)*100:NaN,v200=s200[n-1]!=null?(last/s200[n-1]-1)*100:NaN,R=r[n-1],mUp=mac[n-1]!=null&&sig[n-1]!=null?mac[n-1]>sig[n-1]:null;
+    kpis($("#tK"),[["Last",f(last),n+" closes"],["20-day change",pc(ch20),"",ch20>=0?"u":"d"],["vs 50-day average",isFinite(v50)?pc(v50):"n/a",isFinite(v50)?(v50>=0?"above":"below"):"needs 50 closes",isFinite(v50)?(v50>=0?"u":"d"):""],["vs 200-day average",isFinite(v200)?pc(v200):"n/a",isFinite(v200)?(v200>=0?"above":"below"):"needs 200 closes",isFinite(v200)?(v200>=0?"u":"d"):""],["RSI (14)",grp(R,0),R>=70?"overbought":R<=30?"oversold":"neutral",R>=70||R<=30?"g":""],["MACD",mUp==null?"n/a":mUp?"Above signal":"Below signal",mUp==null?"":"histogram "+(hist[n-1]>=hist[n-2]?"rising":"falling"),mUp?"u":"d"],["Band width",isFinite(bwp)?grp(bwp,0)+"th pct":"n/a",isFinite(bwp)&&bwp<=20?"squeeze":"of the last 120 days"]]);
+    const c=$("#tC");c.innerHTML="";const nar=(c.getBoundingClientRect().width||720)<520,W=nar?400:720,H=nar?300:280,L=nar?50:58,Rr=10,T=10,B=H-24;c.setAttribute("viewBox",`0 0 ${W} ${H}`);const vis=[...P,...(st.on.bb?up.filter(v=>v!=null):[]),...(st.on.bb?lo.filter(v=>v!=null):[])];
+    const Y=axisY(c,Math.min(...vis)*.995,Math.max(...vis)*1.005,L,Rr,T,B,W,v=>grp(v,d));const X=i=>L+i/(n-1)*(W-L-Rr);
+    if(st.on.bb){const top=[],bot=[];up.forEach((v,i)=>{if(v!=null){top.push(X(i).toFixed(1)+","+Y(v).toFixed(1));bot.unshift(X(i).toFixed(1)+","+Y(lo[i]).toFixed(1))}});
+      if(top.length)el("polygon",{points:top.concat(bot).join(" "),fill:"var(--goldt)",stroke:"none"},c);line(c,up,X,Y,{stroke:"var(--gold2)","stroke-width":1,"stroke-dasharray":"4 3"});line(c,lo,X,Y,{stroke:"var(--gold2)","stroke-width":1,"stroke-dasharray":"4 3"})}
+    line(c,P,X,Y,{stroke:"var(--dt)","stroke-width":1.6});if(st.on.s20)line(c,s20,X,Y,{stroke:"var(--gold2)","stroke-width":1.6});if(st.on.s50)line(c,s50,X,Y,{stroke:"var(--blue)","stroke-width":1.8});if(st.on.s200)line(c,s200,X,Y,{stroke:"var(--violet)","stroke-width":1.8});
+    const sx=Math.max(Math.round(n*.45),n-60);[[sup,"support (20-day low)"],[res,"resistance (20-day high)"]].forEach(([v,l])=>{el("line",{x1:X(sx),x2:W-Rr,y1:Y(v),y2:Y(v),stroke:"var(--dm)","stroke-dasharray":"2 3"},c);tx(c,X(sx)-4,Y(v)+4,l+" "+f(v),{"text-anchor":"end","font-size":"10",stroke:"var(--d1)","stroke-width":3,"paint-order":"stroke"})});
+    let lx=L+6;[["Price","var(--dt)",1],["20-day","var(--gold2)",st.on.s20],["50-day","var(--blue)",st.on.s50],["200-day","var(--violet)",st.on.s200&&n>=200]].forEach(([l,col,on])=>{if(!on)return;el("rect",{x:lx,y:T+2,width:14,height:3,fill:col},c);tx(c,lx+18,T+7,l,{"font-size":"10"});lx+=l.length*6+34});
+    const rs_=$("#tR");rs_.innerHTML="";const w2=360,h2=130,L2=30,B2=h2-18,Yr=v=>8+(100-v)/100*(B2-8),Xr=i=>L2+i/(n-1)*(w2-L2-6);
+    [30,50,70].forEach(v=>{el("line",{x1:L2,x2:w2-6,y1:Yr(v),y2:Yr(v),stroke:v===50?"var(--dl)":"var(--dm)","stroke-dasharray":v===50?"":"4 3"},rs_);tx(rs_,L2-4,Yr(v)+4,v,{"text-anchor":"end","font-size":"10"})});
+    line(rs_,r,Xr,Yr,{stroke:"var(--blue)","stroke-width":1.5});
+    const ms=$("#tM");ms.innerHTML="";const mv=[...mac,...sig,...hist].filter(v=>v!=null&&isFinite(v)),mlo=Math.min(...mv,0),mhi=Math.max(...mv,0),Ym=v=>8+(mhi-v)/((mhi-mlo)||1)*(B2-8);
+    el("line",{x1:L2,x2:w2-6,y1:Ym(0),y2:Ym(0),stroke:"var(--dm)"},ms);const bwid=Math.max(1,(w2-L2-6)/n-.4);
+    hist.forEach((v,i)=>{if(v==null)return;el("rect",{x:Xr(i)-bwid/2,y:Math.min(Ym(v),Ym(0)),width:bwid,height:Math.max(.5,Math.abs(Ym(v)-Ym(0))),fill:v>=0?"var(--up)":"var(--dn)",opacity:.55},ms)});
+    line(ms,mac,Xr,Ym,{stroke:"var(--dt)","stroke-width":1.3});line(ms,sig,Xr,Ym,{stroke:"var(--gold2)","stroke-width":1.3});
+    const s50up=s50[n-1]!=null&&s50[n-11]!=null?s50[n-1]>s50[n-11]:null;
+    const trendUp=isFinite(v50)&&v50>0&&(!isFinite(v200)||v200>0),trendDn=isFinite(v50)&&v50<0&&(!isFinite(v200)||v200<0);
+    const trend=trendUp?"an uptrend: price is above its 50-day"+(isFinite(v200)?" and 200-day":"")+" average"+(s50up?", and the 50-day is rising":""):trendDn?"a downtrend: price is below its 50-day"+(isFinite(v200)?" and 200-day":"")+" average"+(s50up===false?", and the 50-day is falling":""):"no clear trend: price sits between its averages";
+    const mom=(R>=70?"RSI "+grp(R,0)+" is overbought, so chasing here is risky":R<=30?"RSI "+grp(R,0)+" is oversold, so a bounce is possible":"RSI "+grp(R,0)+" is neutral")+"; MACD is "+(mUp?"above":"below")+" its signal line and the histogram is "+(hist[n-1]>=hist[n-2]?"rising":"falling")+".";
+    const vol=isFinite(bwp)?(bwp<=20?"Bollinger Bands are in a squeeze (width in the bottom fifth of the last 120 days), which often comes before a sharp move.":"Band width is at the "+grp(bwp,0)+"th percentile of the last 120 days."):"";
+    let call;if(trendUp&&R<70){const stop=sup*.99,tgt=last+2*(last-stop);call="Buy dips towards "+f(Math.max(sup,s20[n-1]||sup))+" with a stop-loss below "+f(stop)+"; first target "+f(tgt)+" (twice the risk). A close below "+f(stop)+" negates the view."}
+    else if(trendDn&&R>30){const stop=res*1.01,tgt=last-2*(stop-last);call="Sell rallies towards "+f(Math.min(res,s20[n-1]||res))+" with a stop-loss above "+f(stop)+"; first target "+f(tgt)+". A close above "+f(stop)+" negates the view."}
+    else{call="Stay neutral: trade the range between "+f(sup)+" and "+f(res)+", and act on a close outside it."}
+    const yl=st.yld?(" Because this is a yield, "+(trendUp?"a rising yield means bond prices are falling: stay short duration.":trendDn?"a falling yield means bond prices are rising: duration pays.":"bond prices are range-bound too.")):"";
+    $("#tTxt").innerHTML=`<p style="margin:0 0 6px"><b>1. Trend:</b> ${trend}.</p><p style="margin:0 0 6px"><b>2. Levels:</b> support ${f(sup)} (20-day low), resistance ${f(res)} (20-day high).</p><p style="margin:0 0 6px"><b>3. Momentum:</b> ${mom}</p>${vol?`<p style="margin:0 0 6px"><b>4. Volatility:</b> ${vol}</p>`:""}<p style="margin:0"><b>The call:</b> ${call}${yl}</p><p class="nt">Practice output from simple rules, not investment advice.</p>`;
+    $("#tTitle").textContent=(st.k==="user"&&st.user?"Your prices":SER[st.k==="user"?"up":st.k].n+" (practice series)")+": moving averages and Bollinger Bands"}
+  $$("#tS button").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.k==="user"&&!st.user){$("#tPm").textContent="Paste at least 40 closing prices first.";$("#tP").focus();return}st.k=b.dataset.k;$$("#tS button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  $$("#tO button").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.o;st.on[k]=st.on[k]?0:1;b.setAttribute("aria-pressed",st.on[k]?"true":"false");draw()}));
+  $$("#tY button").forEach(b=>b.addEventListener("click",()=>{st.yld=+b.dataset.y;$$("#tY button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));draw()}));
+  $("#tNew").addEventListener("click",()=>{st.seed++;if(st.k==="user"){st.k="up";$$("#tS button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k==="up"?"true":"false"))}draw()});
+  $("#tGo").addEventListener("click",()=>{const raw=$("#tP").value.trim(),toks=/[\s;]/.test(raw)?raw.split(/[\s;]+/):raw.split(",");const v=toks.map(t=>parseFloat(t.replace(/[^0-9.\-]/g,""))).filter(x=>isFinite(x)&&x>0);
+    if(v.length<40){$("#tPm").textContent="Found "+v.length+" prices; at least 40 are needed.";return}
+    st.user=v;st.k="user";$$("#tS button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k==="user"?"true":"false"));$("#tPm").textContent="Analysing "+v.length+" closes"+(v.length<200?"; the 200-day average needs 200.":".");draw()});
+  draw()};
+
+
+/* ===== Credentials ledger, pipeline and deal notes =====
+   To update: change status to "earned" and paste the verification link in url once you finish an item. */
+const CREDS=[
+ {g:"Markets and credit",n:"Markets Sales and Trading job simulation",by:"Citi, Forage · 2026",p:"Morning meeting, weekly wrap, trade pitch and hedging risk",status:"earned",url:""},
+ {g:"Markets and credit",n:"Credit Analyst job simulation",by:"Standard Chartered, Forage · 2026",p:"Credit analysis and lending decisions",status:"earned",url:""},
+ {g:"Markets and credit",n:"Financial Markets",by:"Yale University, Coursera · 2026 · 3 weeks",p:"Markets, instruments, risk and institutions",status:"earned",url:""},
+ {g:"Markets and credit",n:"Investment Banking job simulation",by:"Bank of America, Forage · 2026",p:"Company analysis, strategic alternatives, financial modelling and client communication",status:"earned",url:""},
+ {g:"Valuation and research",n:"Equity Research and Financial Modeling Analyst",by:"Live project: Dabur India · 2025 · 12 weeks",p:"Three statements, DCF and comparables; initiation report",status:"earned",url:""},
+ {g:"Valuation and research",n:"Valuation Modeling Specialization",by:"Corporate Finance Institute, Coursera · 2026 · 4 weeks",p:"Valuation methods and model building",status:"earned",url:""},
+ {g:"Clients and sales",n:"Advanced Customer Relationship Management",by:"Coursera · 2026 · 2 weeks",p:"Client relationships, retention and engagement",status:"earned",url:""},
+ {g:"Clients and sales",n:"Sales and Marketing Leadership Program",by:"Live project · 2025 · 12 weeks",p:"Sales and marketing leadership",status:"progress",url:""},
+ {g:"Data and process",n:"Power BI Data Analyst Professional Certificate",by:"Microsoft · 2026 · 20 weeks",p:"Data modelling, DAX and dashboards",status:"earned",url:""},
+ {g:"Data and process",n:"Google Data Analytics Professional Certificate",by:"Google · 2026 · 26 weeks",p:"Data cleaning, analysis and visualisation",status:"earned",url:""},
+ {g:"Data and process",n:"Six Sigma Green Belt Specialization",by:"Kennesaw State University, Coursera · 2026 · 4 weeks",p:"Process improvement, DMAIC and root cause analysis",status:"earned",url:""}];
+/* Add deal notes like this: {date:"6 Oct 2026",title:"...",deal:"Buyer / target, size",body:"Two or three lines",url:"link to your LinkedIn post"} */
+const NOTES=[
+ {date:"October 2026",title:"RBI turns: the first rate hike since 2023",deal:"Repo 5.25% → 5.50% on 7 October; stance moved to \"calibrated tightening\"",body:"The MPC acted as crude above $100 and a weak monsoon pushed inflation up; September CPI then came in at 5.54% and WPI at 11.39%. The 10-year yield reached about 7.40% on 12 October, its highest since December 2023, as the RBI also raised banks' daily CRR maintenance to 99% from 16 October.",take:"Long-term money such as PF trusts now buys 10-year paper about 90 bps higher than a year ago, while issuers shorten tenors or wait. I would stay short to medium in duration until the December policy."},
+ {date:"October 2026",title:"Oil above $100 is the swing factor for rates",deal:"Brent about $106 a barrel and 24-carat gold ₹1,47,825 per 10 grams on 14 October",body:"Brent peaked near $118 in late March after the Iran war shut the Strait of Hormuz, fell to about $70 by July after the April ceasefire, and was back above $100 from late July as attacks on Gulf shipping resumed. India imports about 89% of its crude, so oil feeds straight into inflation, the rupee and the budget; the government cut excise on petrol and diesel by ₹10 a litre in March. Gold reflects safe-haven demand in a war year, even with the import duty raised to 15% in May.",take:"Crude decides how long the RBI stays tight and where long yields settle. I read Brent, gold, USD/INR and the 10-year together; this year they tell one story."},
+ {date:"October 2026",title:"The India–US yield gap is near a 22-year low",deal:"194 bps on 8 October: India's 10-year at 7.29%, the US at about 5.35%",body:"US yields have risen faster than India's as investors price higher US inflation and federal borrowing. The rupee hit a record closing low of 96.88 per dollar on 8 October before RBI measures on 10 October.",take:"A thin gap caps foreign buying of index-eligible G-secs, so domestic institutions, PF trusts and insurers set prices at the long end."},
+ {date:"September 2026",title:"PF trusts can now buy World Bank and ADB rupee bonds",deal:"Rupee bonds of IBRD, IFC, ADB and NDB with at least three years left",body:"The finance ministry widened the options for about 1,000 exempted PF trusts with nearly 30 lakh members, mostly in public sector companies. Trusts still may not declare interest more than 2 points above EPFO's rate.",take:"New AAA paper for retirement-fund books; demand will depend on pricing against PSU bonds, which is where an adviser earns its fee."},
+ {date:"July 2026",title:"EPFO opens a six-month amnesty for PF trusts",deal:"Notified 29 June 2026, open until about late December",body:"Trusts recognised for tax but without a Section 17 exemption can regularise retrospectively, with CA-audited accounts and interest at least at statutory rates. Budget 2026 had already limited tax recognition to Section 17 trusts and removed the tax rules' 50% cap on government securities.",take:"A compliance clean-up that brings audit, regularisation and portfolio work to firms that know trusts well."},
+ {date:"Q1 FY27",title:"Corporate bonds: slower start, then a rush to lock in",deal:"Private placements of ₹2.37 trillion in April to June 2026",body:"34% below the record first quarter a year earlier; then three-year AAA yields fell from about 7.80% to about 7.35% by mid-June and issuers such as SIDBI, NaBFID and REC returned. Outstanding corporate bonds passed ₹60 lakh crore by July.",take:"Opportunistic, high-grade issuance came back when yields dipped; after October's hike, the next window depends on how fast yields settle."},
+ {date:"April 2026",title:"Higher STT on derivatives",deal:"Futures 0.02% → 0.05%; options 0.10% → 0.15% of premium, from 1 April",body:"Announced in Budget 2026 to cool speculative F&O trading; the cash market is unchanged. NSE's weekly expiry is now Tuesday and BSE's Thursday.",take:"Higher costs fall hardest on high-turnover strategies; for institutional desks, execution quality matters even more."},
+ {date:"May 2025",title:"EBP compulsory from ₹20 crore",deal:"SEBI cut the threshold from ₹50 crore and allowed anchor investors",body:"Anchors can take up to 30% of an AAA to AA- issue (40% for A, 50% below), green shoes are capped at five times the base issue, and bids at the cut-off are allotted pro rata.",take:"More issues are priced on screen, so an arranger who can line up anchor demand early wins the mandate."}];
+const IND=[["PSU financiers (PFC, REC, NABARD)","Government ownership and support, asset-liability match, sector exposure","AAA; a spread over the G-sec of the same tenor","PFC's ₹5,000 crore retail bond issue, January 2026"],
+ ["NBFCs and housing finance companies","Capital, asset quality, funding mix, parent strength","AA to AA+ coupons of about 8.4% to 9.25% in 2026","Public NCD issues by Muthoot Fincorp and IIFL Finance"],
+ ["Banks: AT1, Tier 2 and infrastructure bonds","Capital ratios, asset quality, deposit franchise","AT1 pays a premium for coupon and write-off risk","Darashaw's ₹5,000 crore of Basel III Tier 1 placements"],
+ ["State governments (SDLs)","Fiscal deficit, debt and the weekly borrowing calendar","A spread over central government securities","Weekly SDL auctions"],
+ ["Multilateral lenders","AAA supranational credit","Against G-secs and AAA PSU bonds","IBRD, IFC, ADB and NDB rupee bonds opened to PF trusts, September 2026"],
+ ["InvITs and REITs","Contracted cash flows, leverage, debt service cover","Distribution yield","Allowed in the retirement-fund 5% bucket"]];
+
+(function(){
+  let lastG="";$("#ledger").innerHTML=`<div class="row hd"><span>Certification or simulation</span><span>What it covers</span><span>Status</span><span></span></div>`+CREDS.map(c=>`${c.g!==lastG?(lastG=c.g,`<div class="row gh">${c.g}</div>`):""}<div class="row"><div><b>${c.n}</b><small>${c.by}</small></div><div style="color:var(--ink2);font-size:.9rem">${c.p}</div><span class="st ${c.status==="earned"?"e":"p"}">${c.status==="earned"?"Earned":"In progress"}</span><span>${c.status==="earned"&&c.url?`<a class="vf" href="${c.url}" target="_blank" rel="noopener">Verify →</a>`:""}</span></div>`).join("");
+  if(NOTES.length){if(FOR&&FOR.notes){const re=FOR.notes;NOTES.sort((x,y)=>(re.test(y.title)?1:0)-(re.test(x.title)?1:0))}$("#notesWrap").hidden=false;$("#notes").innerHTML=NOTES.map(n=>`<article class="note"><span class="dt">${n.date}</span><h3>${n.title}</h3><p><b>${n.deal}</b></p><p>${n.body}</p><p class="tk"><b>My view:</b> ${n.take}</p></article>`).join("");
+    $("#ind").innerHTML=`<thead><tr><th>Issuer group</th><th>What drives credit</th><th>How it is priced</th><th>Example</th></tr></thead><tbody>`+IND.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${x[3]}</td></tr>`).join("")+`</tbody>`}
+})();
+$$("[data-open]").forEach(b=>b.addEventListener("click",()=>{openDesk(b.dataset.open);$("#studio").scrollIntoView({behavior:RM?"auto":"smooth"})}));
+(function(){const cv=$$('[data-file="resume"]');if(!cv.length||location.protocol==="file:")return;const hide=()=>cv.forEach(a=>a.hidden=true);fetch(cv[0].getAttribute("href"),{method:"HEAD",cache:"no-store"}).then(r=>{if(!r.ok)hide()}).catch(hide)})();
+openDesk(FOR?FOR.d:"dcm");
+
+</script>
+</body>
+</html>
