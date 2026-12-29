@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const h=x.getAttribute('href')||'';if(!/^[\w-]+\.(pdf|pptx|xlsx)$/i.test(h))return;e.preventDefault();e.stopImmediatePropagation();const u=new URL(h,location.href).href;location.href=(/pdf$/i.test(h)||!u.startsWith('http'))?u:'https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(u)},true)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ORVELLE store and studio</title>

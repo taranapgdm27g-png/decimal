@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const h=x.getAttribute('href')||'';if(!/^[\w-]+\.(pdf|pptx|xlsx)$/i.test(h))return;e.preventDefault();e.stopImmediatePropagation();const u=new URL(h,location.href).href;location.href=(/pdf$/i.test(h)||!u.startsWith('http'))?u:'https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(u)},true)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarana Bansal | Financial modelling, valuation and advisory</title>
@@ -330,7 +330,7 @@ section[hidden]{display:none!important}
     <li><a class="nl" href="#more">More models</a></li>
     <li><a class="nl" href="#contact">Contact</a></li>
   </ul>
-  <a class="btn cvb" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
+  <a class="btn cvb" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
   <button class="tt" id="tt" aria-label="Switch between light and dark mode"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg><span id="ttL">Dark</span></button>
 </div></header>
 
@@ -341,7 +341,7 @@ section[hidden]{display:none!important}
     <h1>Tarana Bansal</h1>
     <div class="rot" id="rot" aria-live="polite"><span class="on">I build the model.</span><span>I find the driver.</span><span>I write the recommendation.</span><span>I automate the grind.</span></div>
     <p class="sub">Valuation, due diligence, business plans and investor materials, built as working tools you can open right here: a Dabur India initiation, a D2C brand modelled end to end, and nine live deal desks. Every number on this page moves when you do.</p>
-    <div class="ctas"><a class="btn" href="#studio">Enter the Deal Studio</a><a class="btn ghost" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
+    <div class="ctas"><a class="btn" href="#studio">Enter the Deal Studio</a><a class="btn ghost" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
     <div class="fortag" id="forTag" hidden></div></div>
     <button class="live" id="live" aria-label="Open this desk in the Deal Studio"><span class="lh"><i></i>Live from the Deal Studio</span><span class="ld" id="lvD"></span><b class="lv" id="lvV"></b><span class="ls" id="lvS"></span><span class="lb" id="lvB"></span><span class="lc">Open this desk →</span></button></div>
     <div class="hstats">
@@ -494,7 +494,7 @@ section[hidden]{display:none!important}
   <p class="eb"><span class="ln"></span>Contact</p>
   <h2>Let's talk numbers.</h2>
   <p class="lede">Happy to walk you through any model on this page, or build the next one with you.</p>
-  <div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume.pdf" download data-file="resume">Download résumé</a></div>
+  <div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume">Download résumé</a></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>Tarana Bansal</span><span>Dabur and L&T figures come from my own models and public filings; other desks use illustrative inputs. Educational content, not investment advice.</span></div></footer>
@@ -543,7 +543,7 @@ const FORS={jpmorgan:{n:"J.P. Morgan",d:"val",l:"Valuation and deal work first: 
 FORS.gstreasury=FORS.goldmansachs;
 const FOR=FORS[(new URLSearchParams(location.search).get("for")||"").toLowerCase().replace(/[^a-z]/g,"")]||null;
 const DESKNAME={val:"Valuation",ma:"M&A",lbo:"LBO",ipo:"IPO",dcm:"Bonds and credit",pf:"Project finance",rx:"Restructuring",wealth:"Wealth",port:"Portfolio"};
-const FILES={ccm_nb:"CCM_Controls_Testing.ipynb",pmo:"CareerCompass_PMO_Deck.pptx",er_dabur:"Dabur_India_Initiation_Report.pdf",teaser:"Project_Orvelle_Teaser.pdf",xl_pf:"Project_Finance_Model_Solar.xlsx",xl_bond:"Bond_and_Credit_Model.xlsx",resume:"Tarana_Bansal_Resume.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",dabur:"Dabur_Financial_Model.xlsx",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",gt:"Healthcare_Transport_Case.pptx",lt:"Larsen_Toubro_FSAV_Model.xlsx",fdd:"LT_Financial_Due_Diligence_Memo.pdf",pl:"Financial_Research_Prompt_Library.pdf",feas:"NCR_Warehousing_Park_Feasibility.pdf"};
+const FILES={ccm_nb:"CCM_Controls_Testing.ipynb",pmo:"CareerCompass_PMO_Deck.pptx",er_dabur:"Dabur_India_Initiation_Report.pdf",teaser:"Project_Orvelle_Teaser.pdf",xl_pf:"Project_Finance_Model_Solar.xlsx",xl_bond:"Bond_and_Credit_Model.xlsx",resume:"Tarana_Bansal_Resume_Decimal.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",dabur:"Dabur_Financial_Model.xlsx",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",gt:"Healthcare_Transport_Case.pptx",lt:"Larsen_Toubro_FSAV_Model.xlsx",fdd:"LT_Financial_Due_Diligence_Memo.pdf",pl:"Financial_Research_Prompt_Library.pdf",feas:"NCR_Warehousing_Park_Feasibility.pdf"};
 const MIME={pdf:"application/pdf",xlsx:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",pptx:"application/vnd.openxmlformats-officedocument.presentationml.presentation"};
 let cap;function getCap(){if(cap!==undefined)return cap;cap=(window.claude&&typeof window.claude.use==="function")?window.claude.use("downloads").catch(()=>null):Promise.resolve(null);return cap}
 async function save(name,blob){const c=await getCap();if(c){try{await c.save({filename:name,data:blob});toast("Saved "+name);return}catch(e){if(e&&e.code==="declined")return}}

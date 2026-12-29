@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const h=x.getAttribute('href')||'';if(!/^[\w-]+\.(pdf|pptx|xlsx)$/i.test(h))return;e.preventDefault();e.stopImmediatePropagation();const u=new URL(h,location.href).href;location.href=(/pdf$/i.test(h)||!u.startsWith('http'))?u:'https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(u)},true)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarana Bansal | Client advisory desk</title>
@@ -198,7 +198,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
     <li><a class="nl back" href="index.html">← Main portfolio</a></li>
     <li><a class="nl" href="#desk">Advisory desk</a></li>
   </ul>
-  <a class="btn cvb" href="Tarana_Bansal_Resume.pdf" download data-file="resume" style="padding:.5em 1em;font-size:.86rem"><svg><use href="#i-dl"/></svg>Résumé</a>
+  <a class="btn cvb" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume" style="padding:.5em 1em;font-size:.86rem"><svg><use href="#i-dl"/></svg>Résumé</a>
   <button class="tt" id="tt" aria-label="Switch between light and dark mode"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg><span id="ttL">Dark</span></button>
 </div></header>
 
@@ -208,7 +208,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   <h1>Tarana Bansal</h1>
   <p class="st">Listen like a friend.<br>Advise like an analyst.</p>
   <p class="sub">From a retail counter in 2021 to client accounts at Paytm in 2026, one lesson has held: <b>clients stay for the follow-up, and grow with the right advice.</b> I'm a PGDM Finance and Analytics candidate at Great Lakes Gurgaon, and I bring both: the patience to understand people and the numbers to back every recommendation.</p>
-  <div class="ctas"><a class="btn" href="#desk">Try the advisory desk</a><a class="btn ghost" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
+  <div class="ctas"><a class="btn" href="#desk">Try the advisory desk</a><a class="btn ghost" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
   <div class="proof">
     <div class="rv"><b>12%</b><span>higher customer retention</span><small>CRM & Accounts Manager, Perfect Solutions, 2024</small></div>
     <div class="rv"><b>99.6%</b><span>faster management reporting</span><small>Excel VBA automation, Paytm, 2026</small></div>
@@ -324,7 +324,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 <section class="sec contact" id="contact"><div class="wrap">
   <p class="eb">Contact</p><h2>Let's talk.</h2>
   <p class="lede">I'd be glad to walk you through any of the tools on this page.</p>
-  <div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume.pdf" download data-file="resume">Download résumé</a></div>
+  <div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume">Download résumé</a></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>Tarana Bansal</span><span>Advisory desk tools use illustrative data and are not investment advice.</span></div></footer>
@@ -350,7 +350,7 @@ setTL();$("#tt").addEventListener("click",()=>{const n=cur()==="dark"?"light":"d
 addEventListener("scroll",()=>$("#nav").classList.toggle("s",scrollY>8),{passive:true});
 const nl=$$(".nav a.nl");const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(x=>x.classList.toggle("on",x.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("main section[id]").forEach(s=>nio.observe(s));
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.1});$$(".rv").forEach(x=>ro.observe(x));
-const FILES={wm_deck:"Portfolio_Optimisation_Deck.pptx",resume:"Tarana_Bansal_Resume.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",wm_model:"Portfolio_Optimisation_Model.xlsx",er_dabur:"Dabur_India_Initiation_Report.pdf"};
+const FILES={wm_deck:"Portfolio_Optimisation_Deck.pptx",resume:"Tarana_Bansal_Resume_Decimal.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",wm_model:"Portfolio_Optimisation_Model.xlsx",er_dabur:"Dabur_India_Initiation_Report.pdf"};
 const MIME={pptx:"application/vnd.openxmlformats-officedocument.presentationml.presentation",pdf:"application/pdf",xlsx:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"};
 let cap;function getCap(){if(cap!==undefined)return cap;cap=(window.claude&&typeof window.claude.use==="function")?window.claude.use("downloads").catch(()=>null):Promise.resolve(null);return cap}
 document.addEventListener("click",async e=>{const a=e.target.closest("[data-file]");if(!a)return;const n=document.getElementById("blob-"+a.dataset.file);if(!n)return;e.preventDefault();

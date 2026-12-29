@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const h=x.getAttribute('href')||'';if(!/^[\w-]+\.(pdf|pptx|xlsx)$/i.test(h))return;e.preventDefault();e.stopImmediatePropagation();const u=new URL(h,location.href).href;location.href=(/pdf$/i.test(h)||!u.startsWith('http'))?u:'https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(u)},true)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarana Bansal | Markets operations workbench</title>
@@ -341,7 +341,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
     <li><a class="nl" href="#t1">Markets</a></li>
     <li><a class="nl" href="#work">Projects</a></li>
   </ul>
-  <a class="btn sm cvb" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
+  <a class="btn sm cvb" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
   <button class="tt" id="tt" aria-label="Switch between light and dark mode"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg><span id="ttL">Dark</span></button>
 </div></header>
 
@@ -354,7 +354,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
       <div class="rule"></div>
       <p class="st1">Every trade explained. Every break closed. Every number right before the open.</p>
       <p class="sub">A bank's markets back office rebuilt as seven working models, from the morning collateral run to the evening governance pack. All data is synthetic; select any step of the day to open it.</p>
-      <div class="ctas"><a class="btn" href="#workbench">Open the live models</a><a class="btn ghost" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
+      <div class="ctas"><a class="btn" href="#workbench">Open the live models</a><a class="btn ghost" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a></div>
     </div>
     <div class="dayc rv">
       <h3>An operating day <small>IST, across Asian, London and New York hours</small></h3>
@@ -452,7 +452,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 <section class="sec contact" id="contact"><div class="wrap">
   <p class="eb">CONTACT</p><h2>Let's talk.</h2>
   <p class="lede">I would be glad to walk you through any tool on this page, or the reconciliations behind my internship.</p>
-  <div class="cq"><div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume.pdf" download data-file="resume">Download résumé</a></div></div>
+  <div class="cq"><div class="ways"><a class="p" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a><a href="tel:+919958262885">+91 99582 62885</a><a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a><a href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume">Download résumé</a></div></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>Tarana Bansal</span><span>All workbench data is synthetic and for demonstration. Company and counterparty names are fictional.</span></div></footer>
@@ -482,7 +482,7 @@ function axisY(svg,min,max,L,R,T,B,W,f){const span=max-min||1;const st=(()=>{con
 function tag(t,c){return `<span class="st ${c}">${t}</span>`}
 
 /* downloads */
-const FILES={resume:"Tarana_Bansal_Resume.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",xl_col:"Collateral_Margin_Call_Tracker.xlsx",xl_pnl:"PnL_Attribution_Model.xlsx",xl_rec:"Trade_Break_Reconciliation.xlsx"};
+const FILES={resume:"Tarana_Bansal_Resume_Decimal.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",xl_col:"Collateral_Margin_Call_Tracker.xlsx",xl_pnl:"PnL_Attribution_Model.xlsx",xl_rec:"Trade_Break_Reconciliation.xlsx"};
 const MIME={pdf:"application/pdf",xlsx:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",pptx:"application/vnd.openxmlformats-officedocument.presentationml.presentation"};
 let cap;function getCap(){if(cap!==undefined)return cap;cap=(window.claude&&typeof window.claude.use==="function")?window.claude.use("downloads").catch(()=>null):Promise.resolve(null);return cap}
 async function save(name,blob){const c=await getCap();if(c){try{await c.save({filename:name,data:blob});toast("Saved "+name);return}catch(e){if(e&&e.code==="declined")return}}

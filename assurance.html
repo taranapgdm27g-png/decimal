@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const m=(x.getAttribute('href')||'').match(/^([\w-]+)\.(pdf|pptx|xlsx)$/i);if(m){e.preventDefault();e.stopImmediatePropagation();location.href='view/'+m[1]+'_'+m[2]+'.html'}},true)</script>
+<head><script>addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('a[href]');if(!x)return;const h=x.getAttribute('href')||'';if(!/^[\w-]+\.(pdf|pptx|xlsx)$/i.test(h))return;e.preventDefault();e.stopImmediatePropagation();const u=new URL(h,location.href).href;location.href=(/pdf$/i.test(h)||!u.startsWith('http'))?u:'https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(u)},true)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarana Bansal | Assurance Command Centre</title>
@@ -547,7 +547,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <li><a class="nl back" href="index.html">← Main portfolio</a></li>
       <li><a class="nl" href="#app">Controls lab</a></li>
     </ul>
-    <a class="btn sm cvbtn" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
+    <a class="btn sm cvbtn" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Résumé</a>
     <button class="theme-t" id="themeT" aria-label="Switch colour theme"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg></button>
   </div>
 </header>
@@ -564,7 +564,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
         <p class="sub">Curious, perceptive and naturally cheerful. I work where finance, controls and data meet: finding what doesn't add up, fixing the process behind it, and automating the check so it runs every day. Revenue Assurance at Paytm; builder of Orvelle, a fashion brand run end to end on a finance stack I designed.</p>
         <div class="ctas">
           <a class="btn" href="#orvelle"><svg><use href="#i-play"/></svg>Explore Orvelle</a>
-          <a class="btn line" href="Tarana_Bansal_Resume.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Download résumé</a>
+          <a class="btn line" href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume"><svg><use href="#i-dl"/></svg>Download résumé</a>
         </div>
         <div class="chips">
           <span class="chip">SAP</span><span class="chip">Power BI</span><span class="chip">Excel and VBA</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Apps Script</span><span class="chip">Gen AI workflows</span><span class="chip">COBIT 2019</span>
@@ -1001,7 +1001,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <a class="primary" href="mailto:tarana.pgdm27g@greatlakes.edu.in">tarana.pgdm27g@greatlakes.edu.in</a>
       <a href="tel:+919958262885">+91 99582 62885</a>
       <a href="https://www.linkedin.com/in/tarana-bansal-030769209" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="Tarana_Bansal_Resume.pdf" download data-file="resume">Download résumé</a>
+      <a href="Tarana_Bansal_Resume_Decimal.pdf" download data-file="resume">Download résumé</a>
       <button data-copy="tarana.pgdm27g@greatlakes.edu.in">Copy email</button>
     </div>
   </div>
@@ -1187,7 +1187,7 @@ function ffChart(svg,rows,dom,marker,opts){
 $$("[data-target]").forEach(n=>{const k=n.dataset.target;if(TARGET[k])n.textContent=TARGET[k]});
 
 /* ===== Downloads ===== */
-const FILES={resume:"Tarana_Bansal_Resume.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",ccm_deck:"CCM_Project_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",ccm_nb:"CCM_Controls_Testing.ipynb",
+const FILES={resume:"Tarana_Bansal_Resume_Decimal.pdf",report:"Tarana_Bansal_Paytm_Internship_Report.pdf",ccm_deck:"CCM_Project_Deck.pptx",ccm_pdf:"CCM_Project_Deck.pdf",ccm_nb:"CCM_Controls_Testing.ipynb",
   dabur:"Dabur_Financial_Model.xlsx",wm_model:"Portfolio_Optimisation_Model.xlsx",wm_deck:"Portfolio_Optimisation_Deck.pptx",pmo:"CareerCompass_PMO_Deck.pptx",gt:"Healthcare_Transport_Case.pptx"};
 const MIME={ipynb:"application/x-ipynb+json",pdf:"application/pdf",xlsx:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",pptx:"application/vnd.openxmlformats-officedocument.presentationml.presentation",csv:"text/csv"};
 let dlCap;function getCap(){if(dlCap!==undefined)return dlCap;dlCap=(window.claude&&typeof window.claude.use==="function")?window.claude.use("downloads").catch(()=>null):Promise.resolve(null);return dlCap}
